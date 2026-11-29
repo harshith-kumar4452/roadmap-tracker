@@ -54250,6 +54250,781 @@
     ]
   },
   {
+    "id": "GA6uVcTC",
+    "title": "System Design (LLD) Roadmap (Coder Army)",
+    "intro": "Low level design from zero to machine-coding rounds: OOP, UML and SOLID, then every creational, structural and behavioural design pattern with code, and 12 real build projects (Google Docs, Zomato, Spotify, Splitwise, Chess and more). Covers all 40 videos of Coder Army's System Design Full Course (Hindi), grouped by topic; the number on each video is its place in the playlist. Topics with a TUF badge also link to the same lesson in takeUforward's LLD course.",
+    "notionUrl": null,
+    "resources": [
+      {
+        "title": "Coder Army: System Design Full Course playlist (40 videos, Hindi)",
+        "url": "https://www.youtube.com/playlist?list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT"
+      },
+      {
+        "title": "takeUforward: Low Level Design course",
+        "url": "https://takeuforward.org/prep-hub/low-level-design"
+      },
+      {
+        "title": "Refactoring.Guru: Design Patterns",
+        "url": "https://refactoring.guru/design-patterns"
+      }
+    ],
+    "notes": [
+      {
+        "heading": "How to use this roadmap",
+        "lines": [
+          "Watch the videos in playlist order (the numbers); the sections group them by topic so you can revise one pattern family at a time.",
+          "After each pattern, write the code yourself without the video, then do the matching TUF lesson.",
+          "For each build project, give yourself 45 minutes to write the class diagram and core classes before watching the solution."
+        ]
+      },
+      {
+        "heading": "Pair it with",
+        "lines": [
+          "OOPS Roadmap (takeUforward) for the language-level OOP basics.",
+          "System Design Roadmap – HLD & LLD for high level design (scaling, caching, databases).",
+          "OOPS, LLD & Concurrency Practice for coding problems."
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "thtGaUVF",
+        "title": "01. Foundations: OOP, UML and SOLID",
+        "items": [
+          {
+            "id": "jeFlJdxp",
+            "title": "1. Introduction to System Design",
+            "url": "https://www.youtube.com/watch?v=AK0hu0Zxua4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=1",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/introduction-to-low-level-design?category=introduction-to-lld&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "yj-p6hvk",
+            "title": "2. OOP with real-world examples: the pillars and abstraction",
+            "url": "https://www.youtube.com/watch?v=QbGoqAgP_zg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=2",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/abstraction?category=advance-oops-features&source=oops"
+              }
+            ]
+          },
+          {
+            "id": "GkM4iS6j",
+            "title": "3. Inheritance and polymorphism",
+            "url": "https://www.youtube.com/watch?v=KGOEK0-XBIg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=3",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/inheritance?category=core-principles-of-oops&source=oops"
+              }
+            ]
+          },
+          {
+            "id": "Jnr4Ojjf",
+            "title": "4. UML: class and sequence diagrams",
+            "url": "https://www.youtube.com/watch?v=nPJyyO9pb5s&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=4",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/class-uml-diagrams?category=uml&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "HZfRQSqO",
+            "title": "5. SOLID principles, part 1",
+            "url": "https://www.youtube.com/watch?v=UsNl8kcU4UA&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=5",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/single-responsibility-principle?category=solid-principles&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "mTPl9fmy",
+            "title": "6. SOLID principles, part 2",
+            "url": "https://www.youtube.com/watch?v=hU9koy6A2I0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=6",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/dependency-inversion-principle?category=solid-principles&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "4B9OAdaB",
+            "title": "What is the difference between abstraction and encapsulation? Give a code example of each.",
+            "url": null,
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "yqPnyrSx",
+            "title": "Composition or inheritance: which do you prefer and why? Show a case where inheritance breaks Liskov substitution.",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "Frczt9iS",
+            "title": "Explain the dependency inversion principle and how it makes a class easier to unit-test.",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          }
+        ]
+      },
+      {
+        "id": "9EahUOTF",
+        "title": "02. Creational Patterns",
+        "items": [
+          {
+            "id": "vT4ZjT33",
+            "title": "9. Factory pattern: simple factory, factory method and abstract factory",
+            "url": "https://www.youtube.com/watch?v=dMK4TbG29fk&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=9",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/factory-method?category=creational-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "wHmwlw6p",
+            "title": "10. Singleton pattern: thread-safe, lazy and eager",
+            "url": "https://www.youtube.com/watch?v=CD3meit-WDc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=10",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/singleton-design-pattern?category=creational-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "hU7J4_Sq",
+            "title": "28. Builder pattern: classic and step builder",
+            "url": "https://www.youtube.com/watch?v=G4Ntl9KzIxY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=28",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/builder-pattern?category=creational-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "95zkO8rO",
+            "title": "36. Prototype pattern",
+            "url": "https://www.youtube.com/watch?v=KMQFNV8LFec&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=36",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/prototype-pattern?category=creational-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "XCvN5Z1A",
+            "title": "How do you make a singleton thread-safe in Java, and what are the drawbacks of singletons?",
+            "url": null,
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "SYm67MvA",
+            "title": "Factory method vs abstract factory: when does a simple factory stop being enough?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "AsgtR45v",
+            "title": "When would you use the builder pattern instead of a constructor with many parameters?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          }
+        ]
+      },
+      {
+        "id": "Rj1ar2kW",
+        "title": "03. Structural Patterns",
+        "items": [
+          {
+            "id": "ZAeashnL",
+            "title": "13. Decorator pattern",
+            "url": "https://www.youtube.com/watch?v=Z9rFlZClYNI&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=13",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/decorator-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "4EAi8QIl",
+            "title": "16. Adapter pattern",
+            "url": "https://www.youtube.com/watch?v=FV3x69rpwm0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=16",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/adapter-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "yqUp1IyI",
+            "title": "17. Facade pattern",
+            "url": "https://www.youtube.com/watch?v=0KlnSdvsojc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=17",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/facade-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "4ayJWjzU",
+            "title": "19. Composite pattern: build a file system",
+            "url": "https://www.youtube.com/watch?v=xaaiMGmyDJk&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=19",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/composite-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "V07XX4PH",
+            "title": "21. Proxy pattern: virtual and protection proxy",
+            "url": "https://www.youtube.com/watch?v=xuT6OOYVJTQ&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=21",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/proxy-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "XqEESTrt",
+            "title": "25. Bridge pattern",
+            "url": "https://www.youtube.com/watch?v=KVf8dwgTbiM&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=25",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/bridge-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "IvZNfJgi",
+            "title": "30. Flyweight pattern",
+            "url": "https://www.youtube.com/watch?v=vNSRcegCO8E&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=30",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/flyweight-pattern?category=structural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "3NO5ERQX",
+            "title": "Decorator vs inheritance for adding behaviour: what problem does decorator solve?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "CnaeRQxS",
+            "title": "Adapter vs facade vs proxy: what does each one wrap, and why?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "d1btoXq1",
+            "title": "How does the flyweight pattern save memory? Where is it used in practice (e.g. text editors, game particles)?",
+            "url": null,
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          }
+        ]
+      },
+      {
+        "id": "BXs1Vpp0",
+        "title": "04. Behavioural Patterns",
+        "items": [
+          {
+            "id": "lU7FhV_D",
+            "title": "8. Strategy pattern",
+            "url": "https://www.youtube.com/watch?v=PpKvPrl_gRg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=8",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/strategy-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "h41-0Iv4",
+            "title": "12. Observer pattern",
+            "url": "https://www.youtube.com/watch?v=Jpmp4GY8r3Q&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=12",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/observer-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "HAARA6xk",
+            "title": "15. Command pattern",
+            "url": "https://www.youtube.com/watch?v=cnQZsN0jxEY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=15",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/command-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "k2akLMV7",
+            "title": "20. Template method pattern",
+            "url": "https://www.youtube.com/watch?v=8-vE_bmEt18&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=20",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/template-method?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "b3ByKL6y",
+            "title": "22. Chain of responsibility: build a cash dispenser",
+            "url": "https://www.youtube.com/watch?v=LXVKB6deQMo&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=22",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/chain-of-responsibility?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "WDHdKyv9",
+            "title": "29. Iterator pattern",
+            "url": "https://www.youtube.com/watch?v=30fveBRLqMw&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=29",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/iterator-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "rnpQXJwP",
+            "title": "32. State pattern: build a vending machine",
+            "url": "https://www.youtube.com/watch?v=bJPmvie_p4w&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=32",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/state-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "c0DrQo4S",
+            "title": "35. Mediator pattern: build a chat room",
+            "url": "https://www.youtube.com/watch?v=3lGIICzgyQQ&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=35",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/mediator-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "5w7amba6",
+            "title": "38. Visitor pattern",
+            "url": "https://www.youtube.com/watch?v=DnmsxnlCyl0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=38",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/visitor-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "8hgtV7mx",
+            "title": "39. Memento pattern",
+            "url": "https://www.youtube.com/watch?v=p8-ile_nWnY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=39",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/memento-pattern?category=behavioural-design-patterns&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "ZieVhi-S",
+            "title": "40. Null object pattern and anti-patterns",
+            "url": "https://www.youtube.com/watch?v=iXHlc_S3Ae4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=40",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "FJqozQjW",
+            "title": "Strategy vs state pattern: they look alike in UML, so what is the actual difference?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "ymrqhOal",
+            "title": "Design a notification system with the observer pattern. How do you avoid memory leaks from listeners that are never removed?",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "QUTws5lu",
+            "title": "How would you implement undo/redo in a text editor? Which patterns do you combine (command, memento)?",
+            "url": null,
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          }
+        ]
+      },
+      {
+        "id": "wvMEIHpU",
+        "title": "05. Build Projects (Machine Coding)",
+        "items": [
+          {
+            "id": "H1EshxRV",
+            "title": "7. Build Google Docs: document editor",
+            "url": "https://www.youtube.com/watch?v=MT9qZFGQXOU&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=7",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "V4YS0TXe",
+            "title": "11. Build Zomato: food delivery app",
+            "url": "https://www.youtube.com/watch?v=2SAUqTn3TrU&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=11",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "Dkzwz_yy",
+            "title": "14. Build a notification engine",
+            "url": "https://www.youtube.com/watch?v=t-4r2AsJz_Q&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=14",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/pubsub-system-design?category=interview-problems-part-2&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "N7vCXO-5",
+            "title": "18. Build Spotify: music player app",
+            "url": "https://www.youtube.com/watch?v=DkLwFqbCsu8&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=18",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/music-streaming-platform-design?category=interview-problems-part-3&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "5K83bcAG",
+            "title": "23. Build a payment gateway",
+            "url": "https://www.youtube.com/watch?v=36FDqIRBGRg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=23",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "TUF",
+                "url": "https://takeuforward.org/learning/design/digital-wallet-design?category=interview-problems-part-3&source=low-level-design"
+              }
+            ]
+          },
+          {
+            "id": "2PgPLbKP",
+            "title": "24. Build a discount coupon engine",
+            "url": "https://www.youtube.com/watch?v=jbVevoGN_pM&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=24",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "qz2KnS0F",
+            "title": "26. Build Zepto: 10-minute quick commerce and inventory",
+            "url": "https://www.youtube.com/watch?v=FcbsppIX0bg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=26",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "gVB1g1dG",
+            "title": "27. Build Tinder: dating app",
+            "url": "https://www.youtube.com/watch?v=IcgLSo6--ok&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=27",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "rNMlfPvR",
+            "title": "31. Build Splitwise: expense splitting app",
+            "url": "https://www.youtube.com/watch?v=cWtBZUAQpcc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=31",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "kHAumw_X",
+            "title": "33. Build Tic Tac Toe",
+            "url": "https://www.youtube.com/watch?v=BGFzYjGtRP4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=33",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "N1voH70S",
+            "title": "34. Build Snake and Ladder",
+            "url": "https://www.youtube.com/watch?v=1NJB54UB8nE&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=34",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "tJ4pZWMw",
+            "title": "37. Build Chess",
+            "url": "https://www.youtube.com/watch?v=eULHvaMZUks&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=37",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": ""
+          },
+          {
+            "id": "bnMiUPno",
+            "title": "Design a parking lot in 45 minutes: list the entities, their relationships and the pricing strategy.",
+            "url": null,
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "GSkW0NnQ",
+            "title": "Design Splitwise: how do you model expenses, splits and simplify the debts between users?",
+            "url": null,
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          },
+          {
+            "id": "czTzF21g",
+            "title": "In a machine-coding round, how do you split the time between requirements, class design, code and tests?",
+            "url": null,
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "Interview · question to answer out loud, then check yourself"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "lpvXJhSC",
     "title": "System Design: Missing Topics and Video Map",
     "intro": "Topics missing from the System Design Roadmap, plus every LLD and HLD video mapped to its topic page. Compared page titles only, so a topic may already sit inside a bigger page. Dependency Injection and Exceptions pages have no matching video.",
