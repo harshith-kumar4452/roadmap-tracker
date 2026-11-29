@@ -27934,6 +27934,5018 @@
     ]
   },
   {
+    "id": "-J9ki0Ye",
+    "title": "DSA Sheet: NeetCode 150",
+    "intro": "The NeetCode 150: the Blind 75 plus 75 more problems, grouped into 18 patterns in the order of the NeetCode roadmap, from arrays and hashing to dynamic programming and bit manipulation. Each problem opens on LeetCode and has NeetCode's video solution. Problems marked \"Blind 75\" are also on the shorter sheet.",
+    "resources": [
+      {
+        "title": "NeetCode 150 on neetcode.io",
+        "url": "https://neetcode.io/practice?tab=neetcode150"
+      },
+      {
+        "title": "NeetCode roadmap (pattern order)",
+        "url": "https://neetcode.io/roadmap"
+      },
+      {
+        "title": "NeetCode YouTube channel",
+        "url": "https://www.youtube.com/@NeetCode"
+      }
+    ],
+    "notes": [
+      {
+        "heading": "How to use this sheet",
+        "lines": [
+          "Go pattern by pattern, in order: later patterns (trees, graphs, DP) build on the earlier ones.",
+          "Give each problem 20–30 minutes on your own before opening the video; if you used the video, mark it and solve it again a week later.",
+          "Say the time and space complexity out loud for every solution, the way you would in an interview."
+        ]
+      },
+      {
+        "heading": "NeetCode 150 or Blind 75?",
+        "lines": [
+          "Short on time (4–6 weeks): do the Blind 75 sheet first.",
+          "More time, or the Blind 75 is done: do the whole NeetCode 150. Progress is tracked per sheet, so finished Blind 75 problems need ticking here too."
+        ]
+      }
+    ],
+    "notionUrl": null,
+    "sections": [
+      {
+        "id": "OL-IVwnV",
+        "title": "01. Arrays & Hashing",
+        "items": [
+          {
+            "id": "NUWuNtaU",
+            "title": "Contains Duplicate",
+            "url": "https://leetcode.com/problems/contains-duplicate/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #217 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/contains-duplicate/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=3OamzN90kPg"
+              }
+            ]
+          },
+          {
+            "id": "96Nkp5-K",
+            "title": "Valid Anagram",
+            "url": "https://leetcode.com/problems/valid-anagram/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #242 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-anagram/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=9UtInBqnCgA"
+              }
+            ]
+          },
+          {
+            "id": "pJMc9WTz",
+            "title": "Two Sum",
+            "url": "https://leetcode.com/problems/two-sum/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/two-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=KLlXCFG5TnA"
+              }
+            ]
+          },
+          {
+            "id": "WxzbMidn",
+            "title": "Group Anagrams",
+            "url": "https://leetcode.com/problems/group-anagrams/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #49 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/group-anagrams/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=vzdNOK2oB2E"
+              }
+            ]
+          },
+          {
+            "id": "1EO4XHOB",
+            "title": "Top K Frequent Elements",
+            "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #347 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=YPTqKIgVk-k"
+              }
+            ]
+          },
+          {
+            "id": "xmQMNBs9",
+            "title": "Product of Array Except Self",
+            "url": "https://leetcode.com/problems/product-of-array-except-self/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #238 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/product-of-array-except-self/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bNvIQI2wAjk"
+              }
+            ]
+          },
+          {
+            "id": "fSis6LI4",
+            "title": "Valid Sudoku",
+            "url": "https://leetcode.com/problems/valid-sudoku/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #36 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-sudoku/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=TjFXEUCMqI8"
+              }
+            ]
+          },
+          {
+            "id": "EDg18x-e",
+            "title": "Encode and Decode Strings",
+            "url": "https://leetcode.com/problems/encode-and-decode-strings/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #271 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/encode-and-decode-strings/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=B1k_sxOSgv8"
+              }
+            ]
+          },
+          {
+            "id": "7m54Pf5-",
+            "title": "Longest Consecutive Sequence",
+            "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #128 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=P6RZZMu_maU"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "JY82KN4R",
+        "title": "02. Two Pointers",
+        "items": [
+          {
+            "id": "VELY6WiX",
+            "title": "Valid Palindrome",
+            "url": "https://leetcode.com/problems/valid-palindrome/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #125 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-palindrome/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jJXJ16kPFWg"
+              }
+            ]
+          },
+          {
+            "id": "eX6VHhRp",
+            "title": "Two Sum II Input Array Is Sorted",
+            "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #167 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=cQ1Oz4ckceM"
+              }
+            ]
+          },
+          {
+            "id": "ChU_t8NF",
+            "title": "3Sum",
+            "url": "https://leetcode.com/problems/3sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #15 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/3sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jzZsG8n2R9A"
+              }
+            ]
+          },
+          {
+            "id": "jcz5sMqT",
+            "title": "Container With Most Water",
+            "url": "https://leetcode.com/problems/container-with-most-water/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #11 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/container-with-most-water/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=UuiTKBwPgAo"
+              }
+            ]
+          },
+          {
+            "id": "ITmrO84A",
+            "title": "Trapping Rain Water",
+            "url": "https://leetcode.com/problems/trapping-rain-water/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #42 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/trapping-rain-water/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ZI2z5pq0TqA"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "NfQu2tew",
+        "title": "03. Sliding Window",
+        "items": [
+          {
+            "id": "66IhCvUn",
+            "title": "Best Time to Buy And Sell Stock",
+            "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #121 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=1pkOgXD63yU"
+              }
+            ]
+          },
+          {
+            "id": "Dp8HCagz",
+            "title": "Longest Substring Without Repeating Characters",
+            "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #3 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=wiGpQwVHdE0"
+              }
+            ]
+          },
+          {
+            "id": "82Hbapby",
+            "title": "Longest Repeating Character Replacement",
+            "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #424 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gqXU1UyA8pk"
+              }
+            ]
+          },
+          {
+            "id": "3pepFjf6",
+            "title": "Permutation In String",
+            "url": "https://leetcode.com/problems/permutation-in-string/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #567 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/permutation-in-string/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=UbyhOgBN834"
+              }
+            ]
+          },
+          {
+            "id": "i0TQAqZN",
+            "title": "Minimum Window Substring",
+            "url": "https://leetcode.com/problems/minimum-window-substring/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #76 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/minimum-window-substring/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jSto0O4AJbM"
+              }
+            ]
+          },
+          {
+            "id": "4NfkXiSM",
+            "title": "Sliding Window Maximum",
+            "url": "https://leetcode.com/problems/sliding-window-maximum/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #239 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/sliding-window-maximum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=DfljaUwZsOk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1r4Li_ob",
+        "title": "04. Stack",
+        "items": [
+          {
+            "id": "kty-MVSU",
+            "title": "Valid Parentheses",
+            "url": "https://leetcode.com/problems/valid-parentheses/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #20 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-parentheses/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=WTzjTskDFMg"
+              }
+            ]
+          },
+          {
+            "id": "Xno_tUiX",
+            "title": "Min Stack",
+            "url": "https://leetcode.com/problems/min-stack/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #155 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/min-stack/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=qkLl7nAwDPo"
+              }
+            ]
+          },
+          {
+            "id": "RQAmGit-",
+            "title": "Evaluate Reverse Polish Notation",
+            "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #150 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=iu0082c4HDE"
+              }
+            ]
+          },
+          {
+            "id": "MvmJk9rm",
+            "title": "Generate Parentheses",
+            "url": "https://leetcode.com/problems/generate-parentheses/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #22 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/generate-parentheses/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s9fokUqJ76A"
+              }
+            ]
+          },
+          {
+            "id": "YKc75yz2",
+            "title": "Daily Temperatures",
+            "url": "https://leetcode.com/problems/daily-temperatures/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #739 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/daily-temperatures/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c"
+              }
+            ]
+          },
+          {
+            "id": "GAoZj1v8",
+            "title": "Car Fleet",
+            "url": "https://leetcode.com/problems/car-fleet/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #853 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/car-fleet/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Pr6T-3yB9RM"
+              }
+            ]
+          },
+          {
+            "id": "XKw5Xi2_",
+            "title": "Largest Rectangle In Histogram",
+            "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #84 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=zx5Sw9130L0"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ND8uSpwo",
+        "title": "05. Binary Search",
+        "items": [
+          {
+            "id": "SrnZhupM",
+            "title": "Binary Search",
+            "url": "https://leetcode.com/problems/binary-search/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #704 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-search/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s4DPM8ct1pI"
+              }
+            ]
+          },
+          {
+            "id": "YNMYIeqY",
+            "title": "Search a 2D Matrix",
+            "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #74 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/search-a-2d-matrix/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Ber2pi2C0j0"
+              }
+            ]
+          },
+          {
+            "id": "NXXQ5gP6",
+            "title": "Koko Eating Bananas",
+            "url": "https://leetcode.com/problems/koko-eating-bananas/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #875 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/koko-eating-bananas/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=U2SozAs9RzA"
+              }
+            ]
+          },
+          {
+            "id": "lXJ5oVMj",
+            "title": "Find Minimum In Rotated Sorted Array",
+            "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #153 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=nIVW4P8b1VA"
+              }
+            ]
+          },
+          {
+            "id": "vRockuqO",
+            "title": "Search In Rotated Sorted Array",
+            "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #33 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=U8XENwh8Oy8"
+              }
+            ]
+          },
+          {
+            "id": "l8lpK-bx",
+            "title": "Time Based Key Value Store",
+            "url": "https://leetcode.com/problems/time-based-key-value-store/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #981 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/time-based-key-value-store/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=fu2cD_6E8Hw"
+              }
+            ]
+          },
+          {
+            "id": "MJniaw6T",
+            "title": "Median of Two Sorted Arrays",
+            "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #4 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=q6IEA26hvXc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "_yzrOS_D",
+        "title": "06. Linked List",
+        "items": [
+          {
+            "id": "NKzsbzrP",
+            "title": "Reverse Linked List",
+            "url": "https://leetcode.com/problems/reverse-linked-list/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #206 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-linked-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=G0_I-ZF0S38"
+              }
+            ]
+          },
+          {
+            "id": "3IcmvZ-S",
+            "title": "Merge Two Sorted Lists",
+            "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #21 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XIdigk956u0"
+              }
+            ]
+          },
+          {
+            "id": "GYV4CS2L",
+            "title": "Reorder List",
+            "url": "https://leetcode.com/problems/reorder-list/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #143 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reorder-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=S5bfdUTrKLM"
+              }
+            ]
+          },
+          {
+            "id": "guCXvFl2",
+            "title": "Remove Nth Node From End of List",
+            "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #19 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XVuQxVej6y8"
+              }
+            ]
+          },
+          {
+            "id": "aUrWExkv",
+            "title": "Copy List With Random Pointer",
+            "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #138 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5Y2EiZST97Y"
+              }
+            ]
+          },
+          {
+            "id": "rZBFd8TD",
+            "title": "Add Two Numbers",
+            "url": "https://leetcode.com/problems/add-two-numbers/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #2 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/add-two-numbers/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=wgFPrzTjm7s"
+              }
+            ]
+          },
+          {
+            "id": "5lJibgck",
+            "title": "Linked List Cycle",
+            "url": "https://leetcode.com/problems/linked-list-cycle/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #141 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/linked-list-cycle/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gBTe7lFR3vc"
+              }
+            ]
+          },
+          {
+            "id": "HIGzCEsu",
+            "title": "Find The Duplicate Number",
+            "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #287 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/find-the-duplicate-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=wjYnzkAhcNk"
+              }
+            ]
+          },
+          {
+            "id": "Llu_cBLS",
+            "title": "LRU Cache",
+            "url": "https://leetcode.com/problems/lru-cache/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #146 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/lru-cache/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=7ABFKPK2hD4"
+              }
+            ]
+          },
+          {
+            "id": "hpZcrnyq",
+            "title": "Merge K Sorted Lists",
+            "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #23 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=q5a5OiGbT6Q"
+              }
+            ]
+          },
+          {
+            "id": "R8_gMn-R",
+            "title": "Reverse Nodes In K Group",
+            "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #25 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=1UOPsfP85V4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2zDKLIlZ",
+        "title": "07. Trees",
+        "items": [
+          {
+            "id": "rFMNlFHB",
+            "title": "Invert Binary Tree",
+            "url": "https://leetcode.com/problems/invert-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #226 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/invert-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=OnSn2XEQ4MY"
+              }
+            ]
+          },
+          {
+            "id": "hf9GDwed",
+            "title": "Maximum Depth of Binary Tree",
+            "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #104 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=hTM3phVI6YQ"
+              }
+            ]
+          },
+          {
+            "id": "wvEnqGm0",
+            "title": "Diameter of Binary Tree",
+            "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #543 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/diameter-of-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bkxqA8Rfv04"
+              }
+            ]
+          },
+          {
+            "id": "nXrDCa0q",
+            "title": "Balanced Binary Tree",
+            "url": "https://leetcode.com/problems/balanced-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #110 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/balanced-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=QfJsau0ItOY"
+              }
+            ]
+          },
+          {
+            "id": "xebBnbvQ",
+            "title": "Same Tree",
+            "url": "https://leetcode.com/problems/same-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #100 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/same-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=vRbbcKXCxOw"
+              }
+            ]
+          },
+          {
+            "id": "VWVmCQiq",
+            "title": "Subtree of Another Tree",
+            "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #572 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/subtree-of-another-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=E36O5SWp-LE"
+              }
+            ]
+          },
+          {
+            "id": "rOX81fbU",
+            "title": "Lowest Common Ancestor of a Binary Search Tree",
+            "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #235 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gs2LMfuOR9k"
+              }
+            ]
+          },
+          {
+            "id": "p3aH41mI",
+            "title": "Binary Tree Level Order Traversal",
+            "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #102 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6ZnyEApgFYg"
+              }
+            ]
+          },
+          {
+            "id": "hbXV41q3",
+            "title": "Binary Tree Right Side View",
+            "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #199 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-tree-right-side-view/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=d4zLyf32e3I"
+              }
+            ]
+          },
+          {
+            "id": "NiPQitc_",
+            "title": "Count Good Nodes In Binary Tree",
+            "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1448 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=7cp5imvDzl4"
+              }
+            ]
+          },
+          {
+            "id": "1fRI_0Sg",
+            "title": "Validate Binary Search Tree",
+            "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #98 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s6ATEkipzow"
+              }
+            ]
+          },
+          {
+            "id": "SjjAPhNM",
+            "title": "Kth Smallest Element In a Bst",
+            "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #230 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5LUXSvjmGCw"
+              }
+            ]
+          },
+          {
+            "id": "83vZ_0Jb",
+            "title": "Construct Binary Tree From Preorder And Inorder Traversal",
+            "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #105 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ihj4IQGZ2zc"
+              }
+            ]
+          },
+          {
+            "id": "v2cMm7x4",
+            "title": "Binary Tree Maximum Path Sum",
+            "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #124 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Hr5cWUld4vU"
+              }
+            ]
+          },
+          {
+            "id": "z5Z4SPAw",
+            "title": "Serialize And Deserialize Binary Tree",
+            "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #297 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=u4JAi2JJhI8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ffp_BisL",
+        "title": "08. Tries",
+        "items": [
+          {
+            "id": "3uj8PoT-",
+            "title": "Implement Trie Prefix Tree",
+            "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #208 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=oobqoCJlHA0"
+              }
+            ]
+          },
+          {
+            "id": "PUMKjrqf",
+            "title": "Design Add And Search Words Data Structure",
+            "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #211 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=BTf05gs_8iU"
+              }
+            ]
+          },
+          {
+            "id": "Ix9FIs0T",
+            "title": "Word Search II",
+            "url": "https://leetcode.com/problems/word-search-ii/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #212 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-search-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=asbcE9mZz_U"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "QDfoOcLJ",
+        "title": "09. Heap / Priority Queue",
+        "items": [
+          {
+            "id": "rNP0aG9p",
+            "title": "Kth Largest Element In a Stream",
+            "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #703 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=hOjcdrqMoQ8"
+              }
+            ]
+          },
+          {
+            "id": "6l6bUdjL",
+            "title": "Last Stone Weight",
+            "url": "https://leetcode.com/problems/last-stone-weight/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1046 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/last-stone-weight/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=B-QCq79-Vfw"
+              }
+            ]
+          },
+          {
+            "id": "OW9LhK7L",
+            "title": "K Closest Points to Origin",
+            "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #973 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=rI2EBUEMfTk"
+              }
+            ]
+          },
+          {
+            "id": "nc8DReEH",
+            "title": "Kth Largest Element In An Array",
+            "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #215 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XEmy13g1Qxc"
+              }
+            ]
+          },
+          {
+            "id": "J_Isw_pS",
+            "title": "Task Scheduler",
+            "url": "https://leetcode.com/problems/task-scheduler/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #621 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/task-scheduler/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s8p8ukTyA2I"
+              }
+            ]
+          },
+          {
+            "id": "9tWBu5UX",
+            "title": "Design Twitter",
+            "url": "https://leetcode.com/problems/design-twitter/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #355 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/design-twitter/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=pNichitDD2E"
+              }
+            ]
+          },
+          {
+            "id": "5Wvsn7gj",
+            "title": "Find Median From Data Stream",
+            "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #295 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=itmhHWaHupI"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cz5AJYJG",
+        "title": "10. Backtracking",
+        "items": [
+          {
+            "id": "JjDSTlEp",
+            "title": "Subsets",
+            "url": "https://leetcode.com/problems/subsets/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #78 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/subsets/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=REOH22Xwdkk"
+              }
+            ]
+          },
+          {
+            "id": "9Tfw9qOG",
+            "title": "Combination Sum",
+            "url": "https://leetcode.com/problems/combination-sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #39 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/combination-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=GBKI9VSKdGg"
+              }
+            ]
+          },
+          {
+            "id": "c7UcqLE3",
+            "title": "Permutations",
+            "url": "https://leetcode.com/problems/permutations/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #46 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/permutations/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s7AvT7cGdSo"
+              }
+            ]
+          },
+          {
+            "id": "vYpWgB2Z",
+            "title": "Subsets II",
+            "url": "https://leetcode.com/problems/subsets-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #90 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/subsets-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Vn2v6ajA7U0"
+              }
+            ]
+          },
+          {
+            "id": "p0i-YIAS",
+            "title": "Combination Sum II",
+            "url": "https://leetcode.com/problems/combination-sum-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #40 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/combination-sum-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=rSA3t6BDDwg"
+              }
+            ]
+          },
+          {
+            "id": "OrrRgRkq",
+            "title": "Word Search",
+            "url": "https://leetcode.com/problems/word-search/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #79 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-search/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=pfiQ_PS1g8E"
+              }
+            ]
+          },
+          {
+            "id": "38bSDTNh",
+            "title": "Palindrome Partitioning",
+            "url": "https://leetcode.com/problems/palindrome-partitioning/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #131 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/palindrome-partitioning/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=3jvWodd7ht0"
+              }
+            ]
+          },
+          {
+            "id": "g0E7m4BN",
+            "title": "Letter Combinations of a Phone Number",
+            "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #17 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=0snEunUacZY"
+              }
+            ]
+          },
+          {
+            "id": "qhpcfyU2",
+            "title": "N Queens",
+            "url": "https://leetcode.com/problems/n-queens/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #51 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/n-queens/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Ph95IHmRp5M"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "OvRyD69o",
+        "title": "11. Graphs",
+        "items": [
+          {
+            "id": "47XUEGIv",
+            "title": "Number of Islands",
+            "url": "https://leetcode.com/problems/number-of-islands/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #200 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-islands/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=pV2kpPD66nE"
+              }
+            ]
+          },
+          {
+            "id": "6We6CGXI",
+            "title": "Clone Graph",
+            "url": "https://leetcode.com/problems/clone-graph/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #133 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/clone-graph/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=mQeF6bN8hMk"
+              }
+            ]
+          },
+          {
+            "id": "vtD6ZkKA",
+            "title": "Max Area of Island",
+            "url": "https://leetcode.com/problems/max-area-of-island/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #695 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/max-area-of-island/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=iJGr1OtmH0c"
+              }
+            ]
+          },
+          {
+            "id": "4yYYHL7H",
+            "title": "Pacific Atlantic Water Flow",
+            "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #417 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s-VkcjHqkGI"
+              }
+            ]
+          },
+          {
+            "id": "ywEil4MA",
+            "title": "Surrounded Regions",
+            "url": "https://leetcode.com/problems/surrounded-regions/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #130 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/surrounded-regions/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=9z2BunfoZ5Y"
+              }
+            ]
+          },
+          {
+            "id": "tuMagGkS",
+            "title": "Rotting Oranges",
+            "url": "https://leetcode.com/problems/rotting-oranges/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #994 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/rotting-oranges/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=y704fEOx0s0"
+              }
+            ]
+          },
+          {
+            "id": "IFmMo0gM",
+            "title": "Walls And Gates",
+            "url": "https://leetcode.com/problems/walls-and-gates/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #286 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/walls-and-gates/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=e69C6xhiSQE"
+              }
+            ]
+          },
+          {
+            "id": "z392yGjZ",
+            "title": "Course Schedule",
+            "url": "https://leetcode.com/problems/course-schedule/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #207 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/course-schedule/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=EgI5nU9etnU"
+              }
+            ]
+          },
+          {
+            "id": "oJ8ZsvIv",
+            "title": "Course Schedule II",
+            "url": "https://leetcode.com/problems/course-schedule-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #210 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/course-schedule-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Akt3glAwyfY"
+              }
+            ]
+          },
+          {
+            "id": "ezkpB-ng",
+            "title": "Redundant Connection",
+            "url": "https://leetcode.com/problems/redundant-connection/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #684 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/redundant-connection/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=FXWRE67PLL0"
+              }
+            ]
+          },
+          {
+            "id": "JTFiDCfX",
+            "title": "Number of Connected Components In An Undirected Graph",
+            "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #323 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=8f1XPm4WOUc"
+              }
+            ]
+          },
+          {
+            "id": "EuBzNc3a",
+            "title": "Graph Valid Tree",
+            "url": "https://leetcode.com/problems/graph-valid-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #261 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/graph-valid-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bXsUuownnoQ"
+              }
+            ]
+          },
+          {
+            "id": "t7GkGSWV",
+            "title": "Word Ladder",
+            "url": "https://leetcode.com/problems/word-ladder/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #127 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-ladder/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=h9iTnkgv05E"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tz-te7SI",
+        "title": "12. Advanced Graphs",
+        "items": [
+          {
+            "id": "4csrXKhv",
+            "title": "Reconstruct Itinerary",
+            "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #332 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reconstruct-itinerary/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ZyB_gQ8vqGA"
+              }
+            ]
+          },
+          {
+            "id": "6AvMQubl",
+            "title": "Min Cost to Connect All Points",
+            "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1584 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=f7JOBJIC-NA"
+              }
+            ]
+          },
+          {
+            "id": "QwSRzDKG",
+            "title": "Network Delay Time",
+            "url": "https://leetcode.com/problems/network-delay-time/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #743 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/network-delay-time/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=EaphyqKU4PQ"
+              }
+            ]
+          },
+          {
+            "id": "06A0q-2T",
+            "title": "Swim In Rising Water",
+            "url": "https://leetcode.com/problems/swim-in-rising-water/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #778 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/swim-in-rising-water/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=amvrKlMLuGY"
+              }
+            ]
+          },
+          {
+            "id": "VImRq3jG",
+            "title": "Alien Dictionary",
+            "url": "https://leetcode.com/problems/alien-dictionary/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #269 · Hard · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/alien-dictionary/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6kTZYvNNyps"
+              }
+            ]
+          },
+          {
+            "id": "r9_YgT3q",
+            "title": "Cheapest Flights Within K Stops",
+            "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #787 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5eIK3zUdYmE"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "VSah49qW",
+        "title": "13. 1-D Dynamic Programming",
+        "items": [
+          {
+            "id": "oad_r--b",
+            "title": "Climbing Stairs",
+            "url": "https://leetcode.com/problems/climbing-stairs/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #70 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/climbing-stairs/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Y0lT9Fck7qI"
+              }
+            ]
+          },
+          {
+            "id": "trBGw7H9",
+            "title": "Min Cost Climbing Stairs",
+            "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #746 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ktmzAZWkEZ0"
+              }
+            ]
+          },
+          {
+            "id": "xoS_9W6A",
+            "title": "House Robber",
+            "url": "https://leetcode.com/problems/house-robber/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #198 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/house-robber/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=73r3KWiEvyk"
+              }
+            ]
+          },
+          {
+            "id": "QRgbNjfe",
+            "title": "House Robber II",
+            "url": "https://leetcode.com/problems/house-robber-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #213 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/house-robber-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=rWAJCfYYOvM"
+              }
+            ]
+          },
+          {
+            "id": "ONRrVQ-o",
+            "title": "Longest Palindromic Substring",
+            "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #5 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-palindromic-substring/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XYQecbcd6_c"
+              }
+            ]
+          },
+          {
+            "id": "Cqo-b3pn",
+            "title": "Palindromic Substrings",
+            "url": "https://leetcode.com/problems/palindromic-substrings/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #647 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/palindromic-substrings/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=4RACzI5-du8"
+              }
+            ]
+          },
+          {
+            "id": "IhxYukwk",
+            "title": "Decode Ways",
+            "url": "https://leetcode.com/problems/decode-ways/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #91 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/decode-ways/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6aEyTjOwlJU"
+              }
+            ]
+          },
+          {
+            "id": "bpKjcO-9",
+            "title": "Coin Change",
+            "url": "https://leetcode.com/problems/coin-change/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #322 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/coin-change/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=H9bfqozjoqs"
+              }
+            ]
+          },
+          {
+            "id": "cVzmhlEI",
+            "title": "Maximum Product Subarray",
+            "url": "https://leetcode.com/problems/maximum-product-subarray/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #152 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-product-subarray/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=lXVy6YWFcRM"
+              }
+            ]
+          },
+          {
+            "id": "TcKNFiS_",
+            "title": "Word Break",
+            "url": "https://leetcode.com/problems/word-break/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #139 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-break/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Sx9NNgInc3A"
+              }
+            ]
+          },
+          {
+            "id": "jHTbTP3Z",
+            "title": "Longest Increasing Subsequence",
+            "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #300 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=cjWnW0hdF1Y"
+              }
+            ]
+          },
+          {
+            "id": "UAWLrNW6",
+            "title": "Partition Equal Subset Sum",
+            "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #416 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/partition-equal-subset-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=IsvocB5BJhw"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "qKvBPdnN",
+        "title": "14. 2-D Dynamic Programming",
+        "items": [
+          {
+            "id": "oL2K4Nq4",
+            "title": "Unique Paths",
+            "url": "https://leetcode.com/problems/unique-paths/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #62 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/unique-paths/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=IlEsdxuD4lY"
+              }
+            ]
+          },
+          {
+            "id": "PF8f0j0V",
+            "title": "Longest Common Subsequence",
+            "url": "https://leetcode.com/problems/longest-common-subsequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1143 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-common-subsequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Ua0GhsJSlWM"
+              }
+            ]
+          },
+          {
+            "id": "qAmuuZvX",
+            "title": "Best Time to Buy And Sell Stock With Cooldown",
+            "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #309 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=I7j0F7AHpb8"
+              }
+            ]
+          },
+          {
+            "id": "NT6J55U0",
+            "title": "Coin Change II",
+            "url": "https://leetcode.com/problems/coin-change-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #518 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/coin-change-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Mjy4hd2xgrs"
+              }
+            ]
+          },
+          {
+            "id": "vtfTuRYX",
+            "title": "Target Sum",
+            "url": "https://leetcode.com/problems/target-sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #494 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/target-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=g0npyaQtAQM"
+              }
+            ]
+          },
+          {
+            "id": "oN0ODoiX",
+            "title": "Interleaving String",
+            "url": "https://leetcode.com/problems/interleaving-string/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #97 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/interleaving-string/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=3Rw3p9LrgvE"
+              }
+            ]
+          },
+          {
+            "id": "jzQ0ErgH",
+            "title": "Longest Increasing Path In a Matrix",
+            "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #329 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=wCc_nd-GiEc"
+              }
+            ]
+          },
+          {
+            "id": "TWQ3g1Bt",
+            "title": "Distinct Subsequences",
+            "url": "https://leetcode.com/problems/distinct-subsequences/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #115 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/distinct-subsequences/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=-RDzMJ33nx8"
+              }
+            ]
+          },
+          {
+            "id": "4OHOSZpy",
+            "title": "Edit Distance",
+            "url": "https://leetcode.com/problems/edit-distance/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #72 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/edit-distance/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XYi2-LPrwm4"
+              }
+            ]
+          },
+          {
+            "id": "Yk0s73T8",
+            "title": "Burst Balloons",
+            "url": "https://leetcode.com/problems/burst-balloons/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #312 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/burst-balloons/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=VFskby7lUbw"
+              }
+            ]
+          },
+          {
+            "id": "URn6WwrC",
+            "title": "Regular Expression Matching",
+            "url": "https://leetcode.com/problems/regular-expression-matching/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #10 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/regular-expression-matching/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=HAA8mgxlov8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iPxYsiUo",
+        "title": "15. Greedy",
+        "items": [
+          {
+            "id": "xnw7Vxqy",
+            "title": "Maximum Subarray",
+            "url": "https://leetcode.com/problems/maximum-subarray/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #53 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-subarray/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5WZl3MMT0Eg"
+              }
+            ]
+          },
+          {
+            "id": "zd3N1qkc",
+            "title": "Jump Game",
+            "url": "https://leetcode.com/problems/jump-game/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #55 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/jump-game/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Yan0cv2cLy8"
+              }
+            ]
+          },
+          {
+            "id": "ZGqzhJco",
+            "title": "Jump Game II",
+            "url": "https://leetcode.com/problems/jump-game-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #45 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/jump-game-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=dJ7sWiOoK7g"
+              }
+            ]
+          },
+          {
+            "id": "pVq7VwhX",
+            "title": "Gas Station",
+            "url": "https://leetcode.com/problems/gas-station/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #134 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/gas-station/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=lJwbPZGo05A"
+              }
+            ]
+          },
+          {
+            "id": "w8aVujmV",
+            "title": "Hand of Straights",
+            "url": "https://leetcode.com/problems/hand-of-straights/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #846 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/hand-of-straights/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=amnrMCVd2YI"
+              }
+            ]
+          },
+          {
+            "id": "vMzMaxR0",
+            "title": "Merge Triplets to Form Target Triplet",
+            "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1899 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=kShkQLQZ9K4"
+              }
+            ]
+          },
+          {
+            "id": "bU6LDyNO",
+            "title": "Partition Labels",
+            "url": "https://leetcode.com/problems/partition-labels/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #763 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/partition-labels/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=B7m8UmZE-vw"
+              }
+            ]
+          },
+          {
+            "id": "uJfvsyao",
+            "title": "Valid Parenthesis String",
+            "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #678 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-parenthesis-string/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=QhPdNS143Qg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gS0xS4pP",
+        "title": "16. Intervals",
+        "items": [
+          {
+            "id": "hjuXKLBU",
+            "title": "Insert Interval",
+            "url": "https://leetcode.com/problems/insert-interval/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #57 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/insert-interval/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=A8NUOmlwOlM"
+              }
+            ]
+          },
+          {
+            "id": "Q6zJXPHR",
+            "title": "Merge Intervals",
+            "url": "https://leetcode.com/problems/merge-intervals/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #56 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-intervals/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=44H3cEC2fFM"
+              }
+            ]
+          },
+          {
+            "id": "__s5y2WY",
+            "title": "Non Overlapping Intervals",
+            "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #435 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=nONCGxWoUfM"
+              }
+            ]
+          },
+          {
+            "id": "JZXIQok3",
+            "title": "Meeting Rooms",
+            "url": "https://leetcode.com/problems/meeting-rooms/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #252 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/meeting-rooms/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=PaJxqZVPhbg"
+              }
+            ]
+          },
+          {
+            "id": "oKZxKWJX",
+            "title": "Meeting Rooms II",
+            "url": "https://leetcode.com/problems/meeting-rooms-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #253 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/meeting-rooms-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=FdzJmTCVyJU"
+              }
+            ]
+          },
+          {
+            "id": "ofjey7Xl",
+            "title": "Minimum Interval to Include Each Query",
+            "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1851 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5hQ5WWW5awQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tyI5FoSR",
+        "title": "17. Math & Geometry",
+        "items": [
+          {
+            "id": "v7lnlRPH",
+            "title": "Rotate Image",
+            "url": "https://leetcode.com/problems/rotate-image/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #48 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/rotate-image/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=fMSJSS7eO1w"
+              }
+            ]
+          },
+          {
+            "id": "stVaOHkA",
+            "title": "Spiral Matrix",
+            "url": "https://leetcode.com/problems/spiral-matrix/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #54 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/spiral-matrix/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=BJnMZNwUk1M"
+              }
+            ]
+          },
+          {
+            "id": "ctLe8nQG",
+            "title": "Set Matrix Zeroes",
+            "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #73 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/set-matrix-zeroes/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=T41rL0L3Pnw"
+              }
+            ]
+          },
+          {
+            "id": "AprPadnZ",
+            "title": "Happy Number",
+            "url": "https://leetcode.com/problems/happy-number/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #202 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/happy-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ljz85bxOYJ0"
+              }
+            ]
+          },
+          {
+            "id": "uZdaKAIl",
+            "title": "Plus One",
+            "url": "https://leetcode.com/problems/plus-one/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #66 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/plus-one/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jIaA8boiG1s"
+              }
+            ]
+          },
+          {
+            "id": "q5j1nDuL",
+            "title": "Pow(x, n)",
+            "url": "https://leetcode.com/problems/powx-n/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #50 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/powx-n/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=g9YQyYi4IQQ"
+              }
+            ]
+          },
+          {
+            "id": "NQZwkaTU",
+            "title": "Multiply Strings",
+            "url": "https://leetcode.com/problems/multiply-strings/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #43 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/multiply-strings/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=1vZswirL8Y8"
+              }
+            ]
+          },
+          {
+            "id": "jHv3yl95",
+            "title": "Detect Squares",
+            "url": "https://leetcode.com/problems/detect-squares/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #2013 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/detect-squares/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bahebearrDc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uDMOgNLt",
+        "title": "18. Bit Manipulation",
+        "items": [
+          {
+            "id": "ZIj1YCld",
+            "title": "Single Number",
+            "url": "https://leetcode.com/problems/single-number/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #136 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/single-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=qMPX1AOa83k"
+              }
+            ]
+          },
+          {
+            "id": "2uiJQo4J",
+            "title": "Number of 1 Bits",
+            "url": "https://leetcode.com/problems/number-of-1-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #191 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-1-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5Km3utixwZs"
+              }
+            ]
+          },
+          {
+            "id": "4zd9Mwt5",
+            "title": "Counting Bits",
+            "url": "https://leetcode.com/problems/counting-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #338 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/counting-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=RyBM56RIWrM"
+              }
+            ]
+          },
+          {
+            "id": "eCumfXVv",
+            "title": "Reverse Bits",
+            "url": "https://leetcode.com/problems/reverse-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #190 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=UcoN6UjAI64"
+              }
+            ]
+          },
+          {
+            "id": "awV5eI6G",
+            "title": "Missing Number",
+            "url": "https://leetcode.com/problems/missing-number/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #268 · Easy · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/missing-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=WnPLSRLSANE"
+              }
+            ]
+          },
+          {
+            "id": "x8RVeZ7o",
+            "title": "Sum of Two Integers",
+            "url": "https://leetcode.com/problems/sum-of-two-integers/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #371 · Medium · Blind 75",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/sum-of-two-integers/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gVUrDV4tZfY"
+              }
+            ]
+          },
+          {
+            "id": "TJtoNn9F",
+            "title": "Reverse Integer",
+            "url": "https://leetcode.com/problems/reverse-integer/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #7 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-integer/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=HAgLH58IgJQ"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0csi36Gg",
+    "title": "DSA Sheet: Blind 75",
+    "intro": "The Blind 75: the classic short list of LeetCode problems that covers the patterns asked most in coding interviews. Grouped into the NeetCode roadmap's patterns, each problem opens on LeetCode and has NeetCode's video solution. When you finish it, move on to the NeetCode 150 for 75 more.",
+    "resources": [
+      {
+        "title": "Blind 75 on neetcode.io",
+        "url": "https://neetcode.io/practice?tab=blind75"
+      },
+      {
+        "title": "NeetCode roadmap (pattern order)",
+        "url": "https://neetcode.io/roadmap"
+      },
+      {
+        "title": "NeetCode YouTube channel",
+        "url": "https://www.youtube.com/@NeetCode"
+      }
+    ],
+    "notes": [
+      {
+        "heading": "How to use this sheet",
+        "lines": [
+          "Go pattern by pattern, in order: later patterns (trees, graphs, DP) build on the earlier ones.",
+          "Give each problem 20–30 minutes on your own before opening the video; if you used the video, mark it and solve it again a week later.",
+          "Say the time and space complexity out loud for every solution, the way you would in an interview."
+        ]
+      }
+    ],
+    "notionUrl": null,
+    "sections": [
+      {
+        "id": "YrSAzJGP",
+        "title": "01. Arrays & Hashing",
+        "items": [
+          {
+            "id": "I4wLR6Zc",
+            "title": "Contains Duplicate",
+            "url": "https://leetcode.com/problems/contains-duplicate/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #217 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/contains-duplicate/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=3OamzN90kPg"
+              }
+            ]
+          },
+          {
+            "id": "Ns1MZZLT",
+            "title": "Valid Anagram",
+            "url": "https://leetcode.com/problems/valid-anagram/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #242 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-anagram/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=9UtInBqnCgA"
+              }
+            ]
+          },
+          {
+            "id": "DSgrMbWq",
+            "title": "Two Sum",
+            "url": "https://leetcode.com/problems/two-sum/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/two-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=KLlXCFG5TnA"
+              }
+            ]
+          },
+          {
+            "id": "cpBpAtjt",
+            "title": "Group Anagrams",
+            "url": "https://leetcode.com/problems/group-anagrams/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #49 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/group-anagrams/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=vzdNOK2oB2E"
+              }
+            ]
+          },
+          {
+            "id": "WHZqxVrm",
+            "title": "Top K Frequent Elements",
+            "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #347 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=YPTqKIgVk-k"
+              }
+            ]
+          },
+          {
+            "id": "X8MElBMx",
+            "title": "Product of Array Except Self",
+            "url": "https://leetcode.com/problems/product-of-array-except-self/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #238 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/product-of-array-except-self/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bNvIQI2wAjk"
+              }
+            ]
+          },
+          {
+            "id": "2RVtuymg",
+            "title": "Encode and Decode Strings",
+            "url": "https://leetcode.com/problems/encode-and-decode-strings/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #271 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/encode-and-decode-strings/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=B1k_sxOSgv8"
+              }
+            ]
+          },
+          {
+            "id": "bKoORo6r",
+            "title": "Longest Consecutive Sequence",
+            "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #128 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=P6RZZMu_maU"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "RMShEnra",
+        "title": "02. Two Pointers",
+        "items": [
+          {
+            "id": "MRdKgXOG",
+            "title": "Valid Palindrome",
+            "url": "https://leetcode.com/problems/valid-palindrome/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #125 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-palindrome/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jJXJ16kPFWg"
+              }
+            ]
+          },
+          {
+            "id": "mjCzu_u7",
+            "title": "3Sum",
+            "url": "https://leetcode.com/problems/3sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #15 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/3sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jzZsG8n2R9A"
+              }
+            ]
+          },
+          {
+            "id": "Au2lIHQL",
+            "title": "Container With Most Water",
+            "url": "https://leetcode.com/problems/container-with-most-water/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #11 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/container-with-most-water/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=UuiTKBwPgAo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Llx45FxE",
+        "title": "03. Sliding Window",
+        "items": [
+          {
+            "id": "XWgvC-KZ",
+            "title": "Best Time to Buy And Sell Stock",
+            "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #121 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=1pkOgXD63yU"
+              }
+            ]
+          },
+          {
+            "id": "SvsGfj8h",
+            "title": "Longest Substring Without Repeating Characters",
+            "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #3 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=wiGpQwVHdE0"
+              }
+            ]
+          },
+          {
+            "id": "RnC77al3",
+            "title": "Longest Repeating Character Replacement",
+            "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #424 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gqXU1UyA8pk"
+              }
+            ]
+          },
+          {
+            "id": "9LbwDnA3",
+            "title": "Minimum Window Substring",
+            "url": "https://leetcode.com/problems/minimum-window-substring/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #76 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/minimum-window-substring/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=jSto0O4AJbM"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "E8PenKx6",
+        "title": "04. Stack",
+        "items": [
+          {
+            "id": "zkjXVc2l",
+            "title": "Valid Parentheses",
+            "url": "https://leetcode.com/problems/valid-parentheses/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #20 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/valid-parentheses/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=WTzjTskDFMg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "NOBrTW4C",
+        "title": "05. Binary Search",
+        "items": [
+          {
+            "id": "ULXF-Hrb",
+            "title": "Find Minimum In Rotated Sorted Array",
+            "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #153 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=nIVW4P8b1VA"
+              }
+            ]
+          },
+          {
+            "id": "di6m5-Zb",
+            "title": "Search In Rotated Sorted Array",
+            "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #33 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=U8XENwh8Oy8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "LEn8No1w",
+        "title": "06. Linked List",
+        "items": [
+          {
+            "id": "ODGceZR2",
+            "title": "Reverse Linked List",
+            "url": "https://leetcode.com/problems/reverse-linked-list/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #206 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-linked-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=G0_I-ZF0S38"
+              }
+            ]
+          },
+          {
+            "id": "gzj-2poh",
+            "title": "Merge Two Sorted Lists",
+            "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #21 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XIdigk956u0"
+              }
+            ]
+          },
+          {
+            "id": "u-I4g5vz",
+            "title": "Reorder List",
+            "url": "https://leetcode.com/problems/reorder-list/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #143 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reorder-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=S5bfdUTrKLM"
+              }
+            ]
+          },
+          {
+            "id": "P3_vkRgX",
+            "title": "Remove Nth Node From End of List",
+            "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #19 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XVuQxVej6y8"
+              }
+            ]
+          },
+          {
+            "id": "-Da9sqnl",
+            "title": "Linked List Cycle",
+            "url": "https://leetcode.com/problems/linked-list-cycle/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #141 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/linked-list-cycle/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gBTe7lFR3vc"
+              }
+            ]
+          },
+          {
+            "id": "V3oQHBfE",
+            "title": "Merge K Sorted Lists",
+            "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #23 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=q5a5OiGbT6Q"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "NeBOTPhn",
+        "title": "07. Trees",
+        "items": [
+          {
+            "id": "Uj3uzKGW",
+            "title": "Invert Binary Tree",
+            "url": "https://leetcode.com/problems/invert-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #226 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/invert-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=OnSn2XEQ4MY"
+              }
+            ]
+          },
+          {
+            "id": "8kUHIts3",
+            "title": "Maximum Depth of Binary Tree",
+            "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #104 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=hTM3phVI6YQ"
+              }
+            ]
+          },
+          {
+            "id": "IZVIyCwU",
+            "title": "Same Tree",
+            "url": "https://leetcode.com/problems/same-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #100 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/same-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=vRbbcKXCxOw"
+              }
+            ]
+          },
+          {
+            "id": "YDWSP9Ns",
+            "title": "Subtree of Another Tree",
+            "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #572 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/subtree-of-another-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=E36O5SWp-LE"
+              }
+            ]
+          },
+          {
+            "id": "x_ZPTi2y",
+            "title": "Lowest Common Ancestor of a Binary Search Tree",
+            "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #235 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gs2LMfuOR9k"
+              }
+            ]
+          },
+          {
+            "id": "PbJXDhsP",
+            "title": "Binary Tree Level Order Traversal",
+            "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #102 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6ZnyEApgFYg"
+              }
+            ]
+          },
+          {
+            "id": "qoKDJetT",
+            "title": "Validate Binary Search Tree",
+            "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #98 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s6ATEkipzow"
+              }
+            ]
+          },
+          {
+            "id": "IOSICGUP",
+            "title": "Kth Smallest Element In a Bst",
+            "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #230 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5LUXSvjmGCw"
+              }
+            ]
+          },
+          {
+            "id": "a5kq9AiO",
+            "title": "Construct Binary Tree From Preorder And Inorder Traversal",
+            "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #105 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=ihj4IQGZ2zc"
+              }
+            ]
+          },
+          {
+            "id": "Y1WDzrqk",
+            "title": "Binary Tree Maximum Path Sum",
+            "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #124 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Hr5cWUld4vU"
+              }
+            ]
+          },
+          {
+            "id": "j_btKH-6",
+            "title": "Serialize And Deserialize Binary Tree",
+            "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #297 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=u4JAi2JJhI8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "y-TxJCjU",
+        "title": "08. Tries",
+        "items": [
+          {
+            "id": "s5UMLjoD",
+            "title": "Implement Trie Prefix Tree",
+            "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #208 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=oobqoCJlHA0"
+              }
+            ]
+          },
+          {
+            "id": "7--w35mP",
+            "title": "Design Add And Search Words Data Structure",
+            "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #211 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=BTf05gs_8iU"
+              }
+            ]
+          },
+          {
+            "id": "-8SUDuc0",
+            "title": "Word Search II",
+            "url": "https://leetcode.com/problems/word-search-ii/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #212 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-search-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=asbcE9mZz_U"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ix9pdbse",
+        "title": "09. Heap / Priority Queue",
+        "items": [
+          {
+            "id": "Wz6TYCap",
+            "title": "Find Median From Data Stream",
+            "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #295 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=itmhHWaHupI"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lXlM2BvF",
+        "title": "10. Backtracking",
+        "items": [
+          {
+            "id": "eCDHCmJi",
+            "title": "Combination Sum",
+            "url": "https://leetcode.com/problems/combination-sum/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #39 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/combination-sum/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=GBKI9VSKdGg"
+              }
+            ]
+          },
+          {
+            "id": "S4MaHdvk",
+            "title": "Word Search",
+            "url": "https://leetcode.com/problems/word-search/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #79 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-search/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=pfiQ_PS1g8E"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "YvyZCM1_",
+        "title": "11. Graphs",
+        "items": [
+          {
+            "id": "gm61ObJe",
+            "title": "Number of Islands",
+            "url": "https://leetcode.com/problems/number-of-islands/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #200 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-islands/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=pV2kpPD66nE"
+              }
+            ]
+          },
+          {
+            "id": "KPBOV5t4",
+            "title": "Clone Graph",
+            "url": "https://leetcode.com/problems/clone-graph/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #133 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/clone-graph/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=mQeF6bN8hMk"
+              }
+            ]
+          },
+          {
+            "id": "3YuhG_x0",
+            "title": "Pacific Atlantic Water Flow",
+            "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #417 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=s-VkcjHqkGI"
+              }
+            ]
+          },
+          {
+            "id": "-SY0fl3A",
+            "title": "Course Schedule",
+            "url": "https://leetcode.com/problems/course-schedule/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #207 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/course-schedule/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=EgI5nU9etnU"
+              }
+            ]
+          },
+          {
+            "id": "Ta3n90SL",
+            "title": "Number of Connected Components In An Undirected Graph",
+            "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #323 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=8f1XPm4WOUc"
+              }
+            ]
+          },
+          {
+            "id": "jLG5-ANY",
+            "title": "Graph Valid Tree",
+            "url": "https://leetcode.com/problems/graph-valid-tree/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #261 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/graph-valid-tree/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=bXsUuownnoQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "VKQ3OgRW",
+        "title": "12. Advanced Graphs",
+        "items": [
+          {
+            "id": "t-pTlG2p",
+            "title": "Alien Dictionary",
+            "url": "https://leetcode.com/problems/alien-dictionary/",
+            "level": "Advanced",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #269 · Hard",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/alien-dictionary/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6kTZYvNNyps"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "XYyhfAaw",
+        "title": "13. 1-D Dynamic Programming",
+        "items": [
+          {
+            "id": "UcGHbSkD",
+            "title": "Climbing Stairs",
+            "url": "https://leetcode.com/problems/climbing-stairs/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #70 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/climbing-stairs/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Y0lT9Fck7qI"
+              }
+            ]
+          },
+          {
+            "id": "pgM34hf9",
+            "title": "House Robber",
+            "url": "https://leetcode.com/problems/house-robber/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #198 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/house-robber/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=73r3KWiEvyk"
+              }
+            ]
+          },
+          {
+            "id": "LGaoUwju",
+            "title": "House Robber II",
+            "url": "https://leetcode.com/problems/house-robber-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #213 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/house-robber-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=rWAJCfYYOvM"
+              }
+            ]
+          },
+          {
+            "id": "1fN710h_",
+            "title": "Longest Palindromic Substring",
+            "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #5 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-palindromic-substring/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=XYQecbcd6_c"
+              }
+            ]
+          },
+          {
+            "id": "qhWReLzw",
+            "title": "Palindromic Substrings",
+            "url": "https://leetcode.com/problems/palindromic-substrings/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #647 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/palindromic-substrings/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=4RACzI5-du8"
+              }
+            ]
+          },
+          {
+            "id": "-UMoN1Gc",
+            "title": "Decode Ways",
+            "url": "https://leetcode.com/problems/decode-ways/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #91 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/decode-ways/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=6aEyTjOwlJU"
+              }
+            ]
+          },
+          {
+            "id": "zfNnJKqB",
+            "title": "Coin Change",
+            "url": "https://leetcode.com/problems/coin-change/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #322 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/coin-change/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=H9bfqozjoqs"
+              }
+            ]
+          },
+          {
+            "id": "hrIYFmsa",
+            "title": "Maximum Product Subarray",
+            "url": "https://leetcode.com/problems/maximum-product-subarray/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #152 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-product-subarray/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=lXVy6YWFcRM"
+              }
+            ]
+          },
+          {
+            "id": "mlwxzDIP",
+            "title": "Word Break",
+            "url": "https://leetcode.com/problems/word-break/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #139 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/word-break/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Sx9NNgInc3A"
+              }
+            ]
+          },
+          {
+            "id": "dz4nueDm",
+            "title": "Longest Increasing Subsequence",
+            "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #300 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=cjWnW0hdF1Y"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "QSMQwuhj",
+        "title": "14. 2-D Dynamic Programming",
+        "items": [
+          {
+            "id": "mJamZaNX",
+            "title": "Unique Paths",
+            "url": "https://leetcode.com/problems/unique-paths/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #62 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/unique-paths/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=IlEsdxuD4lY"
+              }
+            ]
+          },
+          {
+            "id": "ucvY-X9v",
+            "title": "Longest Common Subsequence",
+            "url": "https://leetcode.com/problems/longest-common-subsequence/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #1143 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/longest-common-subsequence/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Ua0GhsJSlWM"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Gfb5E8iF",
+        "title": "15. Greedy",
+        "items": [
+          {
+            "id": "QLX9wGaT",
+            "title": "Maximum Subarray",
+            "url": "https://leetcode.com/problems/maximum-subarray/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #53 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/maximum-subarray/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5WZl3MMT0Eg"
+              }
+            ]
+          },
+          {
+            "id": "TyPz7ism",
+            "title": "Jump Game",
+            "url": "https://leetcode.com/problems/jump-game/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #55 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/jump-game/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=Yan0cv2cLy8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H8PgOnU2",
+        "title": "16. Intervals",
+        "items": [
+          {
+            "id": "7AQKSlAe",
+            "title": "Insert Interval",
+            "url": "https://leetcode.com/problems/insert-interval/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #57 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/insert-interval/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=A8NUOmlwOlM"
+              }
+            ]
+          },
+          {
+            "id": "uMau7kVa",
+            "title": "Merge Intervals",
+            "url": "https://leetcode.com/problems/merge-intervals/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #56 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/merge-intervals/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=44H3cEC2fFM"
+              }
+            ]
+          },
+          {
+            "id": "XJ6JovCA",
+            "title": "Non Overlapping Intervals",
+            "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #435 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=nONCGxWoUfM"
+              }
+            ]
+          },
+          {
+            "id": "Ur0vC5kV",
+            "title": "Meeting Rooms",
+            "url": "https://leetcode.com/problems/meeting-rooms/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #252 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/meeting-rooms/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=PaJxqZVPhbg"
+              }
+            ]
+          },
+          {
+            "id": "iAiC7-hR",
+            "title": "Meeting Rooms II",
+            "url": "https://leetcode.com/problems/meeting-rooms-ii/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #253 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/meeting-rooms-ii/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=FdzJmTCVyJU"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q1wCkJk0",
+        "title": "17. Math & Geometry",
+        "items": [
+          {
+            "id": "Barv2jjj",
+            "title": "Rotate Image",
+            "url": "https://leetcode.com/problems/rotate-image/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #48 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/rotate-image/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=fMSJSS7eO1w"
+              }
+            ]
+          },
+          {
+            "id": "L1QlvfQT",
+            "title": "Spiral Matrix",
+            "url": "https://leetcode.com/problems/spiral-matrix/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #54 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/spiral-matrix/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=BJnMZNwUk1M"
+              }
+            ]
+          },
+          {
+            "id": "uQUTVbk-",
+            "title": "Set Matrix Zeroes",
+            "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #73 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/set-matrix-zeroes/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=T41rL0L3Pnw"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "PsTtcyZe",
+        "title": "18. Bit Manipulation",
+        "items": [
+          {
+            "id": "WALTwSGY",
+            "title": "Number of 1 Bits",
+            "url": "https://leetcode.com/problems/number-of-1-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #191 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/number-of-1-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=5Km3utixwZs"
+              }
+            ]
+          },
+          {
+            "id": "5OkxLFav",
+            "title": "Counting Bits",
+            "url": "https://leetcode.com/problems/counting-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #338 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/counting-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=RyBM56RIWrM"
+              }
+            ]
+          },
+          {
+            "id": "poBmGFzR",
+            "title": "Reverse Bits",
+            "url": "https://leetcode.com/problems/reverse-bits/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #190 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/reverse-bits/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=UcoN6UjAI64"
+              }
+            ]
+          },
+          {
+            "id": "E8xnH0FY",
+            "title": "Missing Number",
+            "url": "https://leetcode.com/problems/missing-number/",
+            "level": "Beginner",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #268 · Easy",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/missing-number/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=WnPLSRLSANE"
+              }
+            ]
+          },
+          {
+            "id": "kscE5c0H",
+            "title": "Sum of Two Integers",
+            "url": "https://leetcode.com/problems/sum-of-two-integers/",
+            "level": "Intermediate",
+            "status": "not_started",
+            "doneAt": null,
+            "note": "LeetCode #371 · Medium",
+            "links": [
+              {
+                "kind": "practice",
+                "site": "LeetCode",
+                "url": "https://leetcode.com/problems/sum-of-two-integers/"
+              },
+              {
+                "kind": "video",
+                "site": "YouTube",
+                "url": "https://www.youtube.com/watch?v=gVUrDV4tZfY"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "Ekk1XuQE",
     "title": "GATE CS 2027 Roadmap",
     "intro": "GATE 2027 (CS): Feb 6, 7, 13, 14, 20 & 21, 2027, conducted by IIT Madras. Marks weightage per subject is shown in brackets.",
