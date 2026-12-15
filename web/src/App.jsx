@@ -15,6 +15,7 @@ const RoleHub = lazy(() => import('./pages/RoleHub.jsx'));
 const InterviewHome = lazy(() => import('./pages/interview/InterviewHome.jsx'));
 const InterviewSession = lazy(() => import('./pages/interview/InterviewSession.jsx'));
 const Coding = lazy(() => import('./pages/Coding.jsx'));
+const WeekPrep = lazy(() => import('./pages/WeekPrep.jsx'));
 const Tasks = lazy(() => import('./pages/Tasks.jsx'));
 const Calendar = lazy(() => import('./pages/Calendar.jsx'));
 const Library = lazy(() => import('./pages/Library.jsx'));
@@ -40,6 +41,7 @@ export default function App() {
         <Route path="interview/:tab" element={<S><InterviewHome /></S>} />
         <Route path="interview/session/:id" element={<S><InterviewSession /></S>} />
         <Route path="coding" element={<S><Coding /></S>} />
+        <Route path="week" element={<S><WeekPrep /></S>} />
         <Route path="tasks" element={<S><Tasks /></S>} />
         <Route path="calendar" element={<S><Calendar /></S>} />
         <Route path="planner" element={<Navigate to="/calendar" replace />} />

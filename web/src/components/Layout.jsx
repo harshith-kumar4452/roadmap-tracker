@@ -12,6 +12,7 @@ import QuestionAnswerOutlined from '@mui/icons-material/QuestionAnswerOutlined';
 import CodeOutlined from '@mui/icons-material/CodeOutlined';
 import ChecklistOutlined from '@mui/icons-material/ChecklistOutlined';
 import CalendarMonthOutlined from '@mui/icons-material/CalendarMonthOutlined';
+import EventNoteOutlined from '@mui/icons-material/EventNoteOutlined';
 import MenuBookOutlined from '@mui/icons-material/MenuBookOutlined';
 import LinkOutlined from '@mui/icons-material/LinkOutlined';
 import WorkOutline from '@mui/icons-material/WorkOutline';
@@ -37,6 +38,7 @@ export const NAV = [
     { to: '/roles', label: 'Job roles', icon: WorkOutline },
   ] },
   { group: 'Plan', items: [
+    { to: '/week', label: 'Week prep', icon: EventNoteOutlined },
     { to: '/tasks', label: 'Tasks & routine', icon: ChecklistOutlined },
     { to: '/calendar', label: 'Calendar', icon: CalendarMonthOutlined },
   ] },

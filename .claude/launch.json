@@ -29,6 +29,18 @@
         "API_PORT": "4401"
       },
       "port": 4173
+    },
+    {
+      "name": "api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "--env-file-if-exists=.env",
+        "server.js"
+      ],
+      "env": {
+        "PORT": "4401"
+      },
+      "port": 4401
     }
   ]
 }
