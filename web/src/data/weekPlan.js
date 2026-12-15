@@ -1,3 +1,5 @@
+import { CLG_NEXT, CLG_SUBTITLE } from './clgSem6.js';
+
 // Week preparation sheet: one week of the 7-track study plan, every row linked to its source.
 // To plan a new week, copy WEEK, change the dates and the items; progress is saved per week id.
 
@@ -187,15 +189,36 @@ for (const t of WEEK.tracks) {
   t.count = n;
 }
 
-// The days of the week as { iso, label } ("Tue 15/12").
-export function weekDays(week = WEEK) {
-  const out = [];
-  const d = new Date(`${week.start}T00:00:00`);
-  const end = new Date(`${week.end}T00:00:00`);
-  while (d <= end) {
-    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-    out.push({ iso, label: `${d.toLocaleDateString('en-GB', { weekday: 'short' })} ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}` });
-    d.setDate(d.getDate() + 1);
-  }
-  return out;
+// Default syllabus: this week's topics plus what comes next, in order. The week engine
+// pulls each track's next topics from here; edit it on the page ("Edit topics").
+const DSA_NEXT = [
+  ['Recursion', 22, 2000], ['Linked List: Singly, Doubly & Basics', 25, 2001], ['Linked List: Medium & Hard', 24, 2001],
+  ['Bit Manipulation', 14, 2002], ['Greedy Algorithms', 14, 2003], ['Sliding Window & Two Pointer', 13, 2004],
+  ['Stack & Queues', 31, 2005], ['Binary Trees', 32, 2006], ['Binary Search Trees', 15, 2007], ['Heaps', 20, 2008],
+  ['Graphs: Traversals & Topological Sort', 23, 2009], ['Graphs: Shortest Path & MST', 23, 2009],
+  ['Dynamic Programming: 1D & 2D', 27, 2010], ['Dynamic Programming: Subsequences, Strings & Stocks', 26, 2010],
+  ['Tries', 7, 2011], ['Strings: Advanced Algorithms', 9, 2012], ['Maths & Number Theory', 3, 2013],
+];
+
+export function defaultSyllabus() {
+  const tracks = WEEK.tracks.map((t) => ({
+    id: t.id, title: t.title, subtitle: t.subtitle, source: t.source, perWeek: t.count,
+    groups: t.groups.map((g) => ({ title: g.title || '', items: g.items.map(({ id, title, url, total }) => (total != null ? { id, title, url, total } : { id, title, url })) })),
+  }));
+  const clg = tracks.find((t) => t.id === 'clg');
+  clg.subtitle = CLG_SUBTITLE;
+  clg.source = { label: '', url: '' }; // the semester spans several subjects; each topic links on its own
+  clg.groups[0].title = 'EMFE (PE) · Unit I: Ensembles';
+  clg.groups.push(...CLG_NEXT);
+  const dsa = tracks.find((t) => t.id === 'dsa');
+  dsa.groups.push({ title: 'Next steps', items: DSA_NEXT.map(([title, total, open], i) => ({ id: `dsa-next-${i + 1}`, title, url: `${A2Z}${open}`, total })) });
+  return { tracks };
+}
+
+// The first week as the engine stores weeks (plain data, no row numbers).
+export function firstWeek() {
+  return {
+    id: WEEK.id, start: WEEK.start, end: WEEK.end, potd: WEEK.potd, contests: WEEK.contests,
+    tracks: WEEK.tracks.map((t) => ({ id: t.id, title: t.title, subtitle: t.subtitle, source: t.source, groups: t.groups.map((g) => ({ title: g.title || '', items: g.items.map(({ id, title, url, total }) => (total != null ? { id, title, url, total } : { id, title, url })) })) })),
+  };
 }
