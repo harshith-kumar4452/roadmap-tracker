@@ -1,0 +1,2376 @@
+{
+ "corecs": [
+  {
+   "title": "OS · Operating System Basics and OS Introduction",
+   "items": [
+    {
+     "id": "corecs-os-1",
+     "title": "1.1 Why Do We Need an Operating System?",
+     "url": "https://takeuforward.org/learning/core-subject/why-do-we-need-an-operating-system?category=module-1-operating-system-basics-and-os-introduction&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-2",
+     "title": "1.2 Operating System as a Manager",
+     "url": "https://takeuforward.org/learning/core-subject/operating-system-as-a-manager?category=module-1-operating-system-basics-and-os-introduction&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-3",
+     "title": "1.3 What Happens When We Open an App?",
+     "url": "https://takeuforward.org/learning/core-subject/what-happens-when-we-open-an-app?category=module-1-operating-system-basics-and-os-introduction&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-4",
+     "title": "1.4 How Many Apps Run at the Same Time?",
+     "url": "https://takeuforward.org/learning/core-subject/how-many-apps-run-at-the-same-time?category=module-1-operating-system-basics-and-os-introduction&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-5",
+     "title": "1.5 OS and Protection",
+     "url": "https://takeuforward.org/learning/core-subject/os-and-protection?category=module-1-operating-system-basics-and-os-introduction&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-6",
+     "title": "Quiz: Basics of Operating Systems",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-1-basics-of-operating-systems"
+    }
+   ]
+  },
+  {
+   "title": "OS · Process Management",
+   "items": [
+    {
+     "id": "corecs-os-7",
+     "title": "2.1 Process Basics",
+     "url": "https://takeuforward.org/learning/core-subject/process-basics?category=module-2-process-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-8",
+     "title": "2.2 Program vs. Process vs. Thread",
+     "url": "https://takeuforward.org/learning/core-subject/program-vs-process-vs-thread?category=module-2-process-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-9",
+     "title": "2.3 Process States and Process Control Block",
+     "url": "https://takeuforward.org/learning/core-subject/process-states-and-process-control-block?category=module-2-process-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-10",
+     "title": "2.4 Process Creation and Termination",
+     "url": "https://takeuforward.org/learning/core-subject/process-creation-and-termination?category=module-2-process-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-11",
+     "title": "Quiz: Process Management",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-2-process-management"
+    }
+   ]
+  },
+  {
+   "title": "OS · CPU Scheduling Algorithms",
+   "items": [
+    {
+     "id": "corecs-os-12",
+     "title": "3.1 Scheduling Queues and Schedulers",
+     "url": "https://takeuforward.org/learning/core-subject/scheduling-queues-and-schedulers?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-13",
+     "title": "3.2 Context Switching in OS",
+     "url": "https://takeuforward.org/learning/core-subject/context-switching-in-os?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-14",
+     "title": "3.3 CPU Scheduling Basics",
+     "url": "https://takeuforward.org/learning/core-subject/cpu-scheduling-basics?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-15",
+     "title": "3.4 First Come First Serve (FCFS) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/first-come-first-serve-fcfs-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-16",
+     "title": "3.5 Shortest Job First (SJF) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/shortest-job-first-sjf-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-17",
+     "title": "3.6 Shortest Remaining Time First (SRTF) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/shortest-remaining-time-first-srtf-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-18",
+     "title": "3.7 Highest Response Ratio Next (HRRN) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/highest-response-ratio-next-hrrn-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-19",
+     "title": "3.8 Round Robin (RR) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/round-robin-rr-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-20",
+     "title": "3.9 Priority Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/priority-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-21",
+     "title": "3.10 Multilevel Queue (MLQ) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/multilevel-queue-mlq-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-22",
+     "title": "3.11 Multilevel Feedback Queue (MLFQ) Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/multilevel-feedback-queue-mlfq-scheduling?category=module-3-cpu-scheduling-algorithms-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-23",
+     "title": "Single-Threaded CPU",
+     "url": "https://leetcode.com/problems/single-threaded-cpu/"
+    },
+    {
+     "id": "corecs-os-24",
+     "title": "Task Scheduler",
+     "url": "https://leetcode.com/problems/task-scheduler/"
+    },
+    {
+     "id": "corecs-os-25",
+     "title": "Process Tasks Using Servers",
+     "url": "https://leetcode.com/problems/process-tasks-using-servers/"
+    }
+   ]
+  },
+  {
+   "title": "OS · Kernel, OS Structures & Advanced Scheduling",
+   "items": [
+    {
+     "id": "corecs-os-26",
+     "title": "4.1 Kernel in OS",
+     "url": "https://takeuforward.org/learning/core-subject/kernel-in-os?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-27",
+     "title": "4.2 Types of Operating Systems",
+     "url": "https://takeuforward.org/learning/core-subject/types-of-operating-systems?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-28",
+     "title": "4.3 Types of Kernel Structures",
+     "url": "https://takeuforward.org/learning/core-subject/types-of-kernel-structures?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-29",
+     "title": "4.4 Why OS Schedulers Can't Implement Textbook Scheduling Algorithms",
+     "url": "https://takeuforward.org/learning/core-subject/why-os-schedulers-cant-implement-textbook-scheduling-algorithms?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-30",
+     "title": "4.5 Multicore Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/multicore-scheduling?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-31",
+     "title": "4.6 Load Balancing in OS",
+     "url": "https://takeuforward.org/learning/core-subject/load-balancing-in-os?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-32",
+     "title": "4.7 CPU Affinity, Cache Locality, and NUMA",
+     "url": "https://takeuforward.org/learning/core-subject/cpu-affinity-cache-locality-and-numa?category=module-4-kernel-os-structures-and-advanced-scheduling&source=operating-system-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "OS · Threads and Multithreading",
+   "items": [
+    {
+     "id": "corecs-os-33",
+     "title": "5.1 Threads in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/threads-in-operating-system?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-34",
+     "title": "5.2 Threads vs Processes",
+     "url": "https://takeuforward.org/learning/core-subject/threads-vs-processes?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-35",
+     "title": "5.3 What Memory Is Shared Between Threads?",
+     "url": "https://takeuforward.org/learning/core-subject/what-memory-is-shared-between-threads?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-36",
+     "title": "5.4 User-Level Threads vs Kernel-Level Threads",
+     "url": "https://takeuforward.org/learning/core-subject/user-level-threads-vs-kernel-level-threads?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-37",
+     "title": "5.5 Multithreading Models in OS",
+     "url": "https://takeuforward.org/learning/core-subject/multithreading-models-in-os?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-38",
+     "title": "5.6 POSIX Threads",
+     "url": "https://takeuforward.org/learning/core-subject/posix-threads?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-39",
+     "title": "5.7 Thread Pools",
+     "url": "https://takeuforward.org/learning/core-subject/thread-pools?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-40",
+     "title": "5.8 Concurrency vs Parallelism",
+     "url": "https://takeuforward.org/learning/core-subject/concurrency-vs-parallelism?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-41",
+     "title": "5.9 Multiprogramming vs Multitasking vs Multiprocessing vs Multithreading",
+     "url": "https://takeuforward.org/learning/core-subject/multiprogramming-vs-multitasking-vs-multiprocessing-vs-multithreading?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-42",
+     "title": "5.10 Thread Safety, Reentrancy, and Race Condition",
+     "url": "https://takeuforward.org/learning/core-subject/thread-safety-reentrancy-and-race-condition?category=module-5-threads-and-multithreading-in-operating-system&source=operating-system-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "OS · Process Synchronization and Concurrency Control",
+   "items": [
+    {
+     "id": "corecs-os-43",
+     "title": "6.1 Race Conditions in Operating Systems",
+     "url": "https://takeuforward.org/learning/core-subject/race-conditions-in-operating-systems?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-44",
+     "title": "6.2 Critical Section Problem and Mutual Exclusion",
+     "url": "https://takeuforward.org/learning/core-subject/critical-section-problem-and-mutual-exclusion?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-45",
+     "title": "6.3 Dekker’s Algorithm",
+     "url": "https://takeuforward.org/learning/core-subject/dekkers-algorithm?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-46",
+     "title": "6.4 Peterson’s Algorithm",
+     "url": "https://takeuforward.org/learning/core-subject/petersons-algorithm?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-47",
+     "title": "6.5 Bakery Algorithm",
+     "url": "https://takeuforward.org/learning/core-subject/bakery-algorithm?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-48",
+     "title": "6.6 Hardware Synchronization Principles",
+     "url": "https://takeuforward.org/learning/core-subject/hardware-synchronization-principles?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-49",
+     "title": "6.7 Test-and-Set",
+     "url": "https://takeuforward.org/learning/core-subject/test-and-set?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-50",
+     "title": "6.8 Compare-and-Swap",
+     "url": "https://takeuforward.org/learning/core-subject/compare-and-swap?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-51",
+     "title": "6.9 Locks, Mutexes, and Types of Locks",
+     "url": "https://takeuforward.org/learning/core-subject/locks-mutexes-and-types-of-locks?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-52",
+     "title": "6.10 Semaphores",
+     "url": "https://takeuforward.org/learning/core-subject/semaphores?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-53",
+     "title": "6.11 Mutex vs Semaphores",
+     "url": "https://takeuforward.org/learning/core-subject/mutex-vs-semaphores?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-54",
+     "title": "6.12 Producer-Consumer Problem",
+     "url": "https://takeuforward.org/learning/core-subject/producer-consumer-problem-pre?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-55",
+     "title": "6.13 Condition Variables in OS",
+     "url": "https://takeuforward.org/learning/core-subject/condition-variables-in-os?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-56",
+     "title": "6.14 Monitoring in OS",
+     "url": "https://takeuforward.org/learning/core-subject/monitoring-in-os?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-57",
+     "title": "6.15 Readers-Writers Problem",
+     "url": "https://takeuforward.org/learning/core-subject/readers-writers-problem?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-58",
+     "title": "6.16 Sleeping Barber Problem",
+     "url": "https://takeuforward.org/learning/core-subject/sleeping-barber-problem?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-59",
+     "title": "6.17 Dining Philosophers Problem",
+     "url": "https://takeuforward.org/learning/core-subject/dining-philosophers-problem?category=module-6-process-synchronization-and-concurrency-control&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-60",
+     "title": "Quiz: Synchronization and Concurrency",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-3-synchronization-and-concurrency"
+    },
+    {
+     "id": "corecs-os-61",
+     "title": "Print in Order",
+     "url": "https://leetcode.com/problems/print-in-order/"
+    },
+    {
+     "id": "corecs-os-62",
+     "title": "Print FooBar Alternately",
+     "url": "https://leetcode.com/problems/print-foobar-alternately/"
+    },
+    {
+     "id": "corecs-os-63",
+     "title": "Print Zero Even Odd",
+     "url": "https://leetcode.com/problems/print-zero-even-odd/"
+    },
+    {
+     "id": "corecs-os-64",
+     "title": "Fizz Buzz Multithreaded",
+     "url": "https://leetcode.com/problems/fizz-buzz-multithreaded/"
+    },
+    {
+     "id": "corecs-os-65",
+     "title": "Building H2O",
+     "url": "https://leetcode.com/problems/building-h2o/"
+    }
+   ]
+  },
+  {
+   "title": "OS · Deadlock, Starvation & Concurrency Bugs",
+   "items": [
+    {
+     "id": "corecs-os-66",
+     "title": "7.1 Deadlock in Operating Systems",
+     "url": "https://takeuforward.org/learning/core-subject/deadlock-in-operating-systems?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-67",
+     "title": "7.2 Conditions for Deadlock",
+     "url": "https://takeuforward.org/learning/core-subject/conditions-for-deadlock?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-68",
+     "title": "7.3 Resource Allocation Graph",
+     "url": "https://takeuforward.org/learning/core-subject/resource-allocation-graph?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-69",
+     "title": "7.4 Wait-for Graph, Safe State, and Unsafe State",
+     "url": "https://takeuforward.org/learning/core-subject/wait-for-graph-safe-state-and-unsafe-state?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-70",
+     "title": "7.5 Deadlock Prevention",
+     "url": "https://takeuforward.org/learning/core-subject/deadlock-prevention?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-71",
+     "title": "7.6 Deadlock Avoidance",
+     "url": "https://takeuforward.org/learning/core-subject/deadlock-avoidance?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-72",
+     "title": "7.7 Banker’s Algorithm",
+     "url": "https://takeuforward.org/learning/core-subject/bankers-algorithm-pre?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-73",
+     "title": "7.8 Deadlock Detection",
+     "url": "https://takeuforward.org/learning/core-subject/deadlock-detection?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-74",
+     "title": "7.9 Deadlock Recovery",
+     "url": "https://takeuforward.org/learning/core-subject/deadlock-recovery?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-75",
+     "title": "7.10 Starvation vs Deadlock vs Livelock",
+     "url": "https://takeuforward.org/learning/core-subject/starvation-vs-deadlock-vs-livelock?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-76",
+     "title": "7.11 Priority Inversion",
+     "url": "https://takeuforward.org/learning/core-subject/priority-inversion-pre?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-77",
+     "title": "7.12 Debugging Concurrency Bugs",
+     "url": "https://takeuforward.org/learning/core-subject/debugging-concurrency-bugs?category=module-7-deadlock-starvation-and-concurrency-bugs&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-78",
+     "title": "The Dining Philosophers",
+     "url": "https://leetcode.com/problems/the-dining-philosophers/"
+    }
+   ]
+  },
+  {
+   "title": "OS · System Calls and Inter-Process Communication",
+   "items": [
+    {
+     "id": "corecs-os-79",
+     "title": "8.1 System Calls in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/system-calls-in-operating-system?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-80",
+     "title": "8.2 Types of System Calls",
+     "url": "https://takeuforward.org/learning/core-subject/types-of-system-calls?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-81",
+     "title": "8.3 Traps, Interrupts, and Exceptions",
+     "url": "https://takeuforward.org/learning/core-subject/traps-interrupts-and-exceptions?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-82",
+     "title": "8.4 fork, exec, wait, and exit",
+     "url": "https://takeuforward.org/learning/core-subject/fork-exec-wait-and-exit?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-83",
+     "title": "8.5 Program Loading, Linking, and Dynamic Libraries",
+     "url": "https://takeuforward.org/learning/core-subject/program-loading-linking-and-dynamic-libraries?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-84",
+     "title": "8.6 Zombie and Orphan Processes",
+     "url": "https://takeuforward.org/learning/core-subject/zombie-and-orphan-processes?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-85",
+     "title": "8.7 Daemon Processes",
+     "url": "https://takeuforward.org/learning/core-subject/daemon-processes?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-86",
+     "title": "8.8 Inter-Process Communication (IPC)",
+     "url": "https://takeuforward.org/learning/core-subject/inter-process-communication-ipc?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-87",
+     "title": "8.9 Pipes and Named Pipes",
+     "url": "https://takeuforward.org/learning/core-subject/pipes-and-named-pipes?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-88",
+     "title": "8.10 Message Queues",
+     "url": "https://takeuforward.org/learning/core-subject/message-queues?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-89",
+     "title": "8.11 Shared Memory",
+     "url": "https://takeuforward.org/learning/core-subject/shared-memory?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-90",
+     "title": "8.12 Memory-Mapped Files and mmap",
+     "url": "https://takeuforward.org/learning/core-subject/memory-mapped-files-and-mmap?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-91",
+     "title": "8.13 Signals in Operating Systems",
+     "url": "https://takeuforward.org/learning/core-subject/signals-in-operating-systems?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-92",
+     "title": "8.14 Sockets in Operating Systems",
+     "url": "https://takeuforward.org/learning/core-subject/sockets-in-operating-systems?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-93",
+     "title": "8.15 IPC Decision Guide",
+     "url": "https://takeuforward.org/learning/core-subject/ipc-decision-guide?category=module-8-system-calls-and-inter-process-communication&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-94",
+     "title": "Quiz: Inter-Process Communication (IPC)",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-7-inter-process-communication"
+    }
+   ]
+  },
+  {
+   "title": "OS · Memory Management",
+   "items": [
+    {
+     "id": "corecs-os-95",
+     "title": "9.1 Address Space in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/address-space-in-operating-system?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-96",
+     "title": "9.2 Stack, Heap, Code, and Data Segments",
+     "url": "https://takeuforward.org/learning/core-subject/stack-heap-code-and-data-segments?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-97",
+     "title": "9.3 Memory Allocation APIs: malloc, free, brk, and mmap",
+     "url": "https://takeuforward.org/learning/core-subject/memory-allocation-apis-malloc-free-brk-and-mmap?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-98",
+     "title": "9.4 Logical Address vs. Physical Address and MMU",
+     "url": "https://takeuforward.org/learning/core-subject/logical-address-vs-physical-address-and-mmu?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-99",
+     "title": "9.5 Swapping in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/swapping-in-operating-system?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-100",
+     "title": "9.6 Contiguous Memory Allocation",
+     "url": "https://takeuforward.org/learning/core-subject/contiguous-memory-allocation?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-101",
+     "title": "9.7 Fixed vs. Variable Partitioning",
+     "url": "https://takeuforward.org/learning/core-subject/fixed-vs-variable-partitioning?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-102",
+     "title": "9.8 First Fit, Best Fit, Worst Fit, and Next Fit",
+     "url": "https://takeuforward.org/learning/core-subject/first-fit-best-fit-worst-fit-and-next-fit?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-103",
+     "title": "9.9 Internal vs. External Fragmentation",
+     "url": "https://takeuforward.org/learning/core-subject/internal-vs-external-fragmentation?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-104",
+     "title": "9.10 Compaction and Buddy System",
+     "url": "https://takeuforward.org/learning/core-subject/compaction-and-buddy-system?category=module-9-memory-management-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-105",
+     "title": "Quiz: Memory Management",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-4-memory-management"
+    },
+    {
+     "id": "corecs-os-106",
+     "title": "Design Memory Allocator",
+     "url": "https://leetcode.com/problems/design-memory-allocator/"
+    }
+   ]
+  },
+  {
+   "title": "OS · Paging and Virtual Memory",
+   "items": [
+    {
+     "id": "corecs-os-107",
+     "title": "10.1 Paging in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/paging-in-operating-system?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-108",
+     "title": "10.2 Paging vs Segmentation",
+     "url": "https://takeuforward.org/learning/core-subject/paging-vs-segmentation?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-109",
+     "title": "10.3 Pages, Frames, Page Tables, and PTEs",
+     "url": "https://takeuforward.org/learning/core-subject/pages-frames-page-tables-and-ptes?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-110",
+     "title": "10.4 PTE Numerical",
+     "url": "https://takeuforward.org/learning/core-subject/pte-numerical?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-111",
+     "title": "10.5 Multilevel Paging",
+     "url": "https://takeuforward.org/learning/core-subject/multilevel-paging?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-112",
+     "title": "10.6 Inverted Page Table",
+     "url": "https://takeuforward.org/learning/core-subject/inverted-page-table?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-113",
+     "title": "10.7 TLB in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/tlb-in-operating-system?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-114",
+     "title": "10.8 Effective Access Time with TLB",
+     "url": "https://takeuforward.org/learning/core-subject/effective-access-time-with-tlb?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-115",
+     "title": "10.9 Virtual Memory in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/virtual-memory-in-operating-system?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-116",
+     "title": "10.10 Demand Paging",
+     "url": "https://takeuforward.org/learning/core-subject/demand-paging?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-117",
+     "title": "10.11 Page Fault in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/page-fault-in-operating-system?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-118",
+     "title": "10.12 Copy-on-Write and Lazy Allocation",
+     "url": "https://takeuforward.org/learning/core-subject/copy-on-write-and-lazy-allocation?category=module-10-paging-and-virtual-memory-in-operating-system&source=operating-system-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "OS · Page Replacement Algorithms and Thrashing",
+   "items": [
+    {
+     "id": "corecs-os-119",
+     "title": "11.1 Page Replacement Algorithms",
+     "url": "https://takeuforward.org/learning/core-subject/page-replacement-algorithms-pre?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-120",
+     "title": "11.2 FIFO Page Replacement",
+     "url": "https://takeuforward.org/learning/core-subject/fifo-page-replacement?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-121",
+     "title": "11.3 Optimal Page Replacement",
+     "url": "https://takeuforward.org/learning/core-subject/optimal-page-replacement?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-122",
+     "title": "11.4 LRU Page Replacement",
+     "url": "https://takeuforward.org/learning/core-subject/lru-page-replacement?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-123",
+     "title": "11.5 LFU and MFU Page Replacement",
+     "url": "https://takeuforward.org/learning/core-subject/lfu-and-mfu-page-replacement?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-124",
+     "title": "11.6 Second-Chance and Clock Page Replacement",
+     "url": "https://takeuforward.org/learning/core-subject/second-chance-and-clock-page-replacement?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-125",
+     "title": "11.7 Belady's Anomaly",
+     "url": "https://takeuforward.org/learning/core-subject/beladys-anomaly-pre?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-126",
+     "title": "11.8 Thrashing and Working Set Model",
+     "url": "https://takeuforward.org/learning/core-subject/thrashing-and-working-set-model?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-127",
+     "title": "11.9 Frame Allocation Strategies",
+     "url": "https://takeuforward.org/learning/core-subject/frame-allocation-strategies?category=module-11-page-replacement-algorithms-and-thrashing&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-128",
+     "title": "LRU Cache",
+     "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    {
+     "id": "corecs-os-129",
+     "title": "LFU Cache",
+     "url": "https://leetcode.com/problems/lfu-cache/"
+    }
+   ]
+  },
+  {
+   "title": "OS · File System",
+   "items": [
+    {
+     "id": "corecs-os-130",
+     "title": "12.1 File System in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/file-system-in-operating-system-pre?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-131",
+     "title": "12.2 Files, Directories, and Paths",
+     "url": "https://takeuforward.org/learning/core-subject/files-directories-and-paths?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-132",
+     "title": "12.3 File Descriptor in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/file-descriptor-in-operating-system?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-133",
+     "title": "12.4 File Access Methods",
+     "url": "https://takeuforward.org/learning/core-subject/file-access-methods?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-134",
+     "title": "12.5 Inode, FCB, and File Metadata",
+     "url": "https://takeuforward.org/learning/core-subject/inode-fcb-and-file-metadata?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-135",
+     "title": "12.6 Hard Link vs Soft Link",
+     "url": "https://takeuforward.org/learning/core-subject/hard-link-vs-soft-link?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-136",
+     "title": "12.7 File Permissions and ACLs",
+     "url": "https://takeuforward.org/learning/core-subject/file-permissions-and-acls?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-137",
+     "title": "12.8 Directory Structure in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/directory-structure-in-operating-system?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-138",
+     "title": "12.9 File Allocation Methods",
+     "url": "https://takeuforward.org/learning/core-subject/file-allocation-methods?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-139",
+     "title": "12.10 Contiguous, Linked, and Indexed File Allocation",
+     "url": "https://takeuforward.org/learning/core-subject/contiguous-linked-and-indexed-file-allocation?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-140",
+     "title": "12.11 Free Space Management",
+     "url": "https://takeuforward.org/learning/core-subject/free-space-management?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-141",
+     "title": "12.12 Caching and Buffering in File Systems",
+     "url": "https://takeuforward.org/learning/core-subject/caching-and-buffering-in-file-systems?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-142",
+     "title": "12.13 Journaling and Crash Consistency",
+     "url": "https://takeuforward.org/learning/core-subject/journaling-and-crash-consistency?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-143",
+     "title": "12.14 Backup, Recovery, and Network File Systems",
+     "url": "https://takeuforward.org/learning/core-subject/backup-recovery-and-network-file-systems?category=module-12-file-system-in-operating-system&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-144",
+     "title": "Quiz: File Systems",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-5-file-systems"
+    },
+    {
+     "id": "corecs-os-145",
+     "title": "Simplify Path",
+     "url": "https://leetcode.com/problems/simplify-path/"
+    },
+    {
+     "id": "corecs-os-146",
+     "title": "Find Duplicate File in System",
+     "url": "https://leetcode.com/problems/find-duplicate-file-in-system/"
+    }
+   ]
+  },
+  {
+   "title": "OS · Storage Management, Disk Scheduling & I/O Systems",
+   "items": [
+    {
+     "id": "corecs-os-147",
+     "title": "13.1 HDD vs SSD",
+     "url": "https://takeuforward.org/learning/core-subject/hdd-vs-ssd?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-148",
+     "title": "13.2 Disk Structure: Tracks, Sectors, Cylinders, Blocks, and Pages",
+     "url": "https://takeuforward.org/learning/core-subject/disk-structure-tracks-sectors-cylinders-blocks-and-pages?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-149",
+     "title": "13.3 Disk Access Time",
+     "url": "https://takeuforward.org/learning/core-subject/disk-access-time?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-150",
+     "title": "13.4 Disk Scheduling Algorithms",
+     "url": "https://takeuforward.org/learning/core-subject/disk-scheduling-algorithms-pre?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-151",
+     "title": "13.5 FCFS Disk Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/fcfs-disk-scheduling?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-152",
+     "title": "13.6 SSTF Disk Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/sstf-disk-scheduling?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-153",
+     "title": "13.7 SCAN and C-SCAN Disk Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/scan-and-c-scan-disk-scheduling?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-154",
+     "title": "13.8 LOOK and C-LOOK Disk Scheduling",
+     "url": "https://takeuforward.org/learning/core-subject/look-and-c-look-disk-scheduling?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-155",
+     "title": "13.9 RAID in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/raid-in-operating-system?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-156",
+     "title": "13.10 Fragmentation, Swap Space, and Bad Blocks",
+     "url": "https://takeuforward.org/learning/core-subject/fragmentation-swap-space-and-bad-blocks?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-157",
+     "title": "13.11 Device Drivers in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/device-drivers-in-operating-system?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-158",
+     "title": "13.12 Interrupts in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/interrupts-in-operating-system?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-159",
+     "title": "13.13 DMA in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/dma-in-operating-system?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-160",
+     "title": "13.14 Polling vs Interrupts and Blocking vs Non-Blocking I/O",
+     "url": "https://takeuforward.org/learning/core-subject/polling-vs-interrupts-and-blocking-vs-non-blocking-io?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-161",
+     "title": "13.15 Spooling vs Buffering in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/spooling-vs-buffering-in-operating-system?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-162",
+     "title": "13.16 Event-Based I/O and Network I/O Path",
+     "url": "https://takeuforward.org/learning/core-subject/event-based-io-and-network-io-path?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-163",
+     "title": "13.17 Booting, BIOS vs UEFI, and Bootloader",
+     "url": "https://takeuforward.org/learning/core-subject/booting-bios-vs-uefi-and-bootloader?category=module-13-storage-management-disk-scheduling-and-io-systems&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-164",
+     "title": "Quiz: Disk Management and Scheduling",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-6-disk-management-and-scheduling"
+    }
+   ]
+  },
+  {
+   "title": "OS · OS Security, Virtualization, Containers & Interview Revision",
+   "items": [
+    {
+     "id": "corecs-os-165",
+     "title": "14.1 Users, Groups, Authentication, and Authorization",
+     "url": "https://takeuforward.org/learning/core-subject/users-groups-authentication-and-authorization?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-166",
+     "title": "14.2 Access Control Models: ACLs, Access Matrix, and Capabilities",
+     "url": "https://takeuforward.org/learning/core-subject/access-control-models-acls-access-matrix-and-capabilities?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-167",
+     "title": "14.3 Privilege Separation, Sandboxing, and File System Encryption",
+     "url": "https://takeuforward.org/learning/core-subject/privilege-separation-sandboxing-and-file-system-encryption?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-168",
+     "title": "14.4 Common OS Security Risks",
+     "url": "https://takeuforward.org/learning/core-subject/common-os-security-risks?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-169",
+     "title": "14.5 Virtual Machines and Hypervisors",
+     "url": "https://takeuforward.org/learning/core-subject/virtual-machines-and-hypervisors?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-170",
+     "title": "14.6 Containers in Operating System",
+     "url": "https://takeuforward.org/learning/core-subject/containers-in-operating-system?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-171",
+     "title": "14.7 Containers vs Virtual Machines",
+     "url": "https://takeuforward.org/learning/core-subject/containers-vs-virtual-machines?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-172",
+     "title": "14.8 Namespaces and cgroups",
+     "url": "https://takeuforward.org/learning/core-subject/namespaces-and-cgroups?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-173",
+     "title": "14.9 OS Observability and Performance Debugging",
+     "url": "https://takeuforward.org/learning/core-subject/os-observability-and-performance-debugging?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-174",
+     "title": "14.10 Modern OS Trends: eBPF, Serverless, and Sandboxed Runtimes",
+     "url": "https://takeuforward.org/learning/core-subject/modern-os-trends-ebpf-serverless-and-sandboxed-runtimes?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-175",
+     "title": "14.11 OS Concepts in Backend Systems and Databases",
+     "url": "https://takeuforward.org/learning/core-subject/os-concepts-in-backend-systems-and-databases?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-176",
+     "title": "14.12 CPU Scheduling Exam Add-ons: Convoy Effect, LJF, and LRTF",
+     "url": "https://takeuforward.org/learning/core-subject/cpu-scheduling-exam-add-ons-convoy-effect-ljf-and-lrtf?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-177",
+     "title": "14.13 Must-Know OS Interview and Exam Checklist",
+     "url": "https://takeuforward.org/learning/core-subject/must-know-os-interview-and-exam-checklist?category=module-14-os-security-virtualization-containers-and-interview-revision&source=operating-system-by-striver"
+    },
+    {
+     "id": "corecs-os-178",
+     "title": "Quiz: System and Performance",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-8-system-and-performance"
+    },
+    {
+     "id": "corecs-os-179",
+     "title": "Quiz: Advanced Topics",
+     "url": "https://takeuforward.org/quiz/core-subject/quiz-9-advanced-topics"
+    }
+   ]
+  },
+  {
+   "title": "CN · CN Foundations",
+   "items": [
+    {
+     "id": "corecs-cn-1",
+     "title": "1.1 Why Networks exists",
+     "url": "https://takeuforward.org/learning/core-subject/why-networks-exists?category=module-1-cn-foundations&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-2",
+     "title": "1.2 Network Types",
+     "url": "https://takeuforward.org/learning/core-subject/network-types?category=module-1-cn-foundations&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-3",
+     "title": "1.3 Internet and Backbone Networks",
+     "url": "https://takeuforward.org/learning/core-subject/internet-and-backbone-networks?category=module-1-cn-foundations&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-4",
+     "title": "1.4 Clients, Servers and Peers",
+     "url": "https://takeuforward.org/learning/core-subject/clients-servers-and-peers?category=module-1-cn-foundations&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-5",
+     "title": "1.5 How data moves in packets",
+     "url": "https://takeuforward.org/learning/core-subject/how-data-moves-in-packets?category=module-1-cn-foundations&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Models",
+   "items": [
+    {
+     "id": "corecs-cn-6",
+     "title": "2.1 Why do we need layered Architecture",
+     "url": "https://takeuforward.org/learning/core-subject/why-do-we-need-layered-architecture?category=module-2-network-models&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-7",
+     "title": "2.2 OSI Model",
+     "url": "https://takeuforward.org/learning/core-subject/osi-model?category=module-2-network-models&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-8",
+     "title": "2.3 How Data Travels Up the OSI Model",
+     "url": "https://takeuforward.org/learning/core-subject/how-data-travels-up-the-osi-model?category=module-2-network-models&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-9",
+     "title": "2.4 TCP/IP Model",
+     "url": "https://takeuforward.org/learning/core-subject/tcpip-model?category=module-2-network-models&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-10",
+     "title": "2.5 OSI vs TCP/IP",
+     "url": "https://takeuforward.org/learning/core-subject/osi-vs-tcpip?category=module-2-network-models&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-11",
+     "title": "2.6 Encapsulation and Decapsulation",
+     "url": "https://takeuforward.org/learning/core-subject/encapsulation-and-decapsulation?category=module-2-network-models&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Physical and Data Link Layer",
+   "items": [
+    {
+     "id": "corecs-cn-12",
+     "title": "3.1 Physical Layer",
+     "url": "https://takeuforward.org/learning/core-subject/physical-layer?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-13",
+     "title": "3.2 Transmission Media",
+     "url": "https://takeuforward.org/learning/core-subject/transmission-media?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-14",
+     "title": "3.3 Twisted Pair Cable",
+     "url": "https://takeuforward.org/learning/core-subject/twisted-pair-cable?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-15",
+     "title": "3.4 Fiber Optic Cable",
+     "url": "https://takeuforward.org/learning/core-subject/fiber-optic-cable?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-16",
+     "title": "3.5 Coaxial Cable",
+     "url": "https://takeuforward.org/learning/core-subject/coaxial-cable?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-17",
+     "title": "3.6 Full duplex vs Half duplex",
+     "url": "https://takeuforward.org/learning/core-subject/full-duplex-vs-half-duplex?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-18",
+     "title": "3.7 Network Device",
+     "url": "https://takeuforward.org/learning/core-subject/network-device?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-19",
+     "title": "3.8 Mac address",
+     "url": "https://takeuforward.org/learning/core-subject/mac-address-?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-20",
+     "title": "3.9 Error Detection",
+     "url": "https://takeuforward.org/learning/core-subject/error-detection?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-21",
+     "title": "3.10 Medium Access and CSMA",
+     "url": "https://takeuforward.org/learning/core-subject/medium-access-and-csma?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-22",
+     "title": "3.11 Address Resolution Protocol",
+     "url": "https://takeuforward.org/learning/core-subject/address-resolution-protocol?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-23",
+     "title": "3.12 Network Access Control",
+     "url": "https://takeuforward.org/learning/core-subject/network-access-control?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-24",
+     "title": "3.13 Why do we need STP?",
+     "url": "https://takeuforward.org/learning/core-subject/why-do-we-need-stp?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-25",
+     "title": "3.14 Spanning Tree Protocol (STP)",
+     "url": "https://takeuforward.org/learning/core-subject/spanning-tree-protocol-stp?category=module-3-physical-and-data-link-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-26",
+     "title": "Hamming Distance",
+     "url": "https://leetcode.com/problems/hamming-distance/"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Topologies and VLANs",
+   "items": [
+    {
+     "id": "corecs-cn-27",
+     "title": "4.1 Network Topologies and VLANs Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/network-topologies-and-vlans-introduction?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-28",
+     "title": "4.2 Physical Topologies",
+     "url": "https://takeuforward.org/learning/core-subject/physical-topologies?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-29",
+     "title": "4.3 Hybrid Topology",
+     "url": "https://takeuforward.org/learning/core-subject/hybrid-topology?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-30",
+     "title": "4.4 Logical Topologies",
+     "url": "https://takeuforward.org/learning/core-subject/logical-topologies?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-31",
+     "title": "4.5 Ethernet Switching",
+     "url": "https://takeuforward.org/learning/core-subject/ethernet-switching?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-32",
+     "title": "4.6 Virtual LANs",
+     "url": "https://takeuforward.org/learning/core-subject/virtual-lans?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-33",
+     "title": "4.7 Switching vs Routing",
+     "url": "https://takeuforward.org/learning/core-subject/switching-vs-routing?category=module-4-network-topologies-and-vlans&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-34",
+     "title": "Min Cost to Connect All Points",
+     "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Layer: IP Addressing",
+   "items": [
+    {
+     "id": "corecs-cn-35",
+     "title": "5.1 Introduction to Network Layer",
+     "url": "https://takeuforward.org/learning/core-subject/introduction-to-network-layer?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-36",
+     "title": "5.2 IPv4 Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/ipv4-introduction?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-37",
+     "title": "5.3 IPv4 Datagram",
+     "url": "https://takeuforward.org/learning/core-subject/ipv4-datagram?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-38",
+     "title": "5.4 IP Addressing Modes",
+     "url": "https://takeuforward.org/learning/core-subject/ip-addressing-modes?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-39",
+     "title": "5.5 Private vs Public IP",
+     "url": "https://takeuforward.org/learning/core-subject/private-vs-public-ip?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-40",
+     "title": "5.6 Classful Addressing",
+     "url": "https://takeuforward.org/learning/core-subject/classful-addressing?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-41",
+     "title": "5.7 Subnetting",
+     "url": "https://takeuforward.org/learning/core-subject/subnetting?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-42",
+     "title": "5.8 Common Interview Questions",
+     "url": "https://takeuforward.org/learning/core-subject/common-interview-questions?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-43",
+     "title": "5.9 CIDR - Classless Addressing",
+     "url": "https://takeuforward.org/learning/core-subject/cidr-classless-addressing?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-44",
+     "title": "5.10 IPv6 Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/ipv6-introduction?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-45",
+     "title": "5.11 IPv6 Datagram",
+     "url": "https://takeuforward.org/learning/core-subject/ipv6-datagram?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-46",
+     "title": "5.12 IPv6 over IPv4",
+     "url": "https://takeuforward.org/learning/core-subject/ipv6-over-ipv4?category=module-5-network-layer-ip-addressing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-47",
+     "title": "IP Address Validation",
+     "url": "https://www.hackerrank.com/challenges/ip-address-validation/problem"
+    },
+    {
+     "id": "corecs-cn-48",
+     "title": "Validate IP Address",
+     "url": "https://leetcode.com/problems/validate-ip-address/"
+    },
+    {
+     "id": "corecs-cn-49",
+     "title": "Restore IP Addresses",
+     "url": "https://leetcode.com/problems/restore-ip-addresses/"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Layer: Routing",
+   "items": [
+    {
+     "id": "corecs-cn-50",
+     "title": "6.1 Router vs Forwarding",
+     "url": "https://takeuforward.org/learning/core-subject/router-vs-forwarding?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-51",
+     "title": "6.2 Routing Tables Basics",
+     "url": "https://takeuforward.org/learning/core-subject/routing-tables-basics?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-52",
+     "title": "6.3 Static Routing",
+     "url": "https://takeuforward.org/learning/core-subject/static-routing?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-53",
+     "title": "6.4 Dynamic Routing",
+     "url": "https://takeuforward.org/learning/core-subject/dynamic-routing?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-54",
+     "title": "6.5 Distance Vector Routing and RIP",
+     "url": "https://takeuforward.org/learning/core-subject/distance-vector-routing-and-rip?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-55",
+     "title": "6.6 Routing Loop and Prevention",
+     "url": "https://takeuforward.org/learning/core-subject/routing-loop-and-prevention?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-56",
+     "title": "6.7 Link State Routing and OSPF",
+     "url": "https://takeuforward.org/learning/core-subject/link-state-routing-and-ospf?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-57",
+     "title": "6.8 Hybrid Routing and EIGRP",
+     "url": "https://takeuforward.org/learning/core-subject/hybrid-routing-and-eigrp?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-58",
+     "title": "6.9 Border Gateway Protocol",
+     "url": "https://takeuforward.org/learning/core-subject/border-gateway-protocol?category=module-6-network-layer-routing&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-59",
+     "title": "Network Delay Time",
+     "url": "https://leetcode.com/problems/network-delay-time/"
+    },
+    {
+     "id": "corecs-cn-60",
+     "title": "Cheapest Flights Within K Stops",
+     "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+    },
+    {
+     "id": "corecs-cn-61",
+     "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+     "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/"
+    },
+    {
+     "id": "corecs-cn-62",
+     "title": "Critical Connections in a Network",
+     "url": "https://leetcode.com/problems/critical-connections-in-a-network/"
+    }
+   ]
+  },
+  {
+   "title": "CN · Transport Layer",
+   "items": [
+    {
+     "id": "corecs-cn-63",
+     "title": "7.1 Transport Layer Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/transport-layer-introduction?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-64",
+     "title": "7.2 Port and Sockets",
+     "url": "https://takeuforward.org/learning/core-subject/port-and-sockets?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-65",
+     "title": "7.3 UDP",
+     "url": "https://takeuforward.org/learning/core-subject/udp?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-66",
+     "title": "7.4 TCP-I: Connection Setup and Numbering",
+     "url": "https://takeuforward.org/learning/core-subject/tcp-i-connection-setup-and-numbering?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-67",
+     "title": "7.5 TCP-II: Reliability, Flow Control and Sliding Window",
+     "url": "https://takeuforward.org/learning/core-subject/tcp-ii-reliability-flow-control-and-sliding-window?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-68",
+     "title": "7.6 TCP-III: Congestion Control and Connection Closing",
+     "url": "https://takeuforward.org/learning/core-subject/tcp-iii-congestion-control-and-connection-closing?category=module-7-transport-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-69",
+     "title": "7.7 When to choose TCP/UDP",
+     "url": "https://takeuforward.org/learning/core-subject/when-to-choose-tcpudp?category=module-7-transport-layer&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Application Layer",
+   "items": [
+    {
+     "id": "corecs-cn-70",
+     "title": "8.1 Application Layer Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/application-layer-introduction?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-71",
+     "title": "8.2 HTTP-Request Response Model",
+     "url": "https://takeuforward.org/learning/core-subject/http-request-response-model?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-72",
+     "title": "8.3 HTTP methods and status codes",
+     "url": "https://takeuforward.org/learning/core-subject/http-methods-and-status-codes?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-73",
+     "title": "8.4 HTTP Versions",
+     "url": "https://takeuforward.org/learning/core-subject/http-versions?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-74",
+     "title": "8.5 HTTP/3 and QUIC",
+     "url": "https://takeuforward.org/learning/core-subject/http3-and-quic?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-75",
+     "title": "8.6 HTTPS and TLS",
+     "url": "https://takeuforward.org/learning/core-subject/https-and-tls?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-76",
+     "title": "8.7 Cookies, Sessions, and tokens",
+     "url": "https://takeuforward.org/learning/core-subject/cookies-sessions-and-tokens?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-77",
+     "title": "8.8 Rest API’s",
+     "url": "https://takeuforward.org/learning/core-subject/rest-apis?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-78",
+     "title": "8.9 WebSockets",
+     "url": "https://takeuforward.org/learning/core-subject/websockets?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-79",
+     "title": "8.10 File Transfer Protocol",
+     "url": "https://takeuforward.org/learning/core-subject/file-transfer-protocol?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-80",
+     "title": "8.11 Email Protocols",
+     "url": "https://takeuforward.org/learning/core-subject/email-protocols?category=module-8-application-layer&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-81",
+     "title": "Encode and Decode TinyURL",
+     "url": "https://leetcode.com/problems/encode-and-decode-tinyurl/"
+    },
+    {
+     "id": "corecs-cn-82",
+     "title": "REST API",
+     "url": "https://exercism.org/tracks/javascript/exercises/rest-api"
+    }
+   ]
+  },
+  {
+   "title": "CN · NAT and Internet Edge Networking",
+   "items": [
+    {
+     "id": "corecs-cn-83",
+     "title": "9.1 NAT and Why do we need it?",
+     "url": "https://takeuforward.org/learning/core-subject/nat-and-why-we-need-it?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-84",
+     "title": "9.2 NAT Packet Flow",
+     "url": "https://takeuforward.org/learning/core-subject/nat-packet-flow?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-85",
+     "title": "9.3 Types of NAT",
+     "url": "https://takeuforward.org/learning/core-subject/types-of-nat?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-86",
+     "title": "9.4 SNAT, DNAT and Port Forwarding",
+     "url": "https://takeuforward.org/learning/core-subject/snat-dnat-and-port-forwarding?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-87",
+     "title": "9.5 NAT Limitations",
+     "url": "https://takeuforward.org/learning/core-subject/nat-limitations?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-88",
+     "title": "9.6 DNS",
+     "url": "https://takeuforward.org/learning/core-subject/dns?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-89",
+     "title": "9.7 DNS Record Types",
+     "url": "https://takeuforward.org/learning/core-subject/dns-record-types?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-90",
+     "title": "9.8 DNS Security",
+     "url": "https://takeuforward.org/learning/core-subject/dns-security?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-91",
+     "title": "9.9 DNSSEC",
+     "url": "https://takeuforward.org/learning/core-subject/dnssec?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-92",
+     "title": "9.10 Dynamic Host Configuration Protocol (DHCP)",
+     "url": "https://takeuforward.org/learning/core-subject/dynamic-host-configuration-protocol-dhcp?category=module-9-nat-and-internet-edge-networking&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Switching Techniques",
+   "items": [
+    {
+     "id": "corecs-cn-93",
+     "title": "10.1 What is Switching and Why?",
+     "url": "https://takeuforward.org/learning/core-subject/what-is-switching-and-why?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-94",
+     "title": "10.2 Fundamental Switching Techniques",
+     "url": "https://takeuforward.org/learning/core-subject/fundamental-switching-techniques?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-95",
+     "title": "10.3 Circuit Switching",
+     "url": "https://takeuforward.org/learning/core-subject/circuit-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-96",
+     "title": "10.4 Packet Switching",
+     "url": "https://takeuforward.org/learning/core-subject/packet-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-97",
+     "title": "10.5 Datagram Packet Switching",
+     "url": "https://takeuforward.org/learning/core-subject/datagram-packet-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-98",
+     "title": "10.6 Virtual Circuit Packet Switching",
+     "url": "https://takeuforward.org/learning/core-subject/virtual-circuit-packet-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-99",
+     "title": "10.7 MPLS",
+     "url": "https://takeuforward.org/learning/core-subject/mpls?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-100",
+     "title": "10.8 Circuit Switching vs. Virtual Packet Switching",
+     "url": "https://takeuforward.org/learning/core-subject/circuit-switching-vs-virtual-packet-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-101",
+     "title": "10.9 Message Switching",
+     "url": "https://takeuforward.org/learning/core-subject/message-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-102",
+     "title": "10.10 Why Packet Switching became backbone of Internet",
+     "url": "https://takeuforward.org/learning/core-subject/why-packet-switching-became-backbone-of-internet?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-103",
+     "title": "10.11 Comparisons between all 3",
+     "url": "https://takeuforward.org/learning/core-subject/comparisons-between-all-3?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-104",
+     "title": "10.12 FAQs - Switching",
+     "url": "https://takeuforward.org/learning/core-subject/faqs-switching?category=module-10-switching-techniques&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Security",
+   "items": [
+    {
+     "id": "corecs-cn-105",
+     "title": "11.1 Why Network Security?",
+     "url": "https://takeuforward.org/learning/core-subject/why-network-security?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-106",
+     "title": "11.2 CIA Triad",
+     "url": "https://takeuforward.org/learning/core-subject/cia-triad?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-107",
+     "title": "11.3 AAA Framework",
+     "url": "https://takeuforward.org/learning/core-subject/aaa-framework?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-108",
+     "title": "11.4 Common Network Security Threats",
+     "url": "https://takeuforward.org/learning/core-subject/common-network-security-threats?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-109",
+     "title": "11.5 Firewalls and Types",
+     "url": "https://takeuforward.org/learning/core-subject/firewalls-and-types?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-110",
+     "title": "11.6 Firewall Type Comparison - L3, L4, and L7",
+     "url": "https://takeuforward.org/learning/core-subject/firewall-type-comparison-l3-l4-and-l7?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-111",
+     "title": "11.7 IDPS",
+     "url": "https://takeuforward.org/learning/core-subject/idps?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-112",
+     "title": "11.8 VPNs",
+     "url": "https://takeuforward.org/learning/core-subject/vpns?category=module-11-network-security&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-113",
+     "title": "11.9 Zero Trust Architecture",
+     "url": "https://takeuforward.org/learning/core-subject/zero-trust-architecture?category=module-11-network-security&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Cryptography and Secure Protocols",
+   "items": [
+    {
+     "id": "corecs-cn-114",
+     "title": "12.1 Introduction of Cryptography",
+     "url": "https://takeuforward.org/learning/core-subject/introduction-of-cryptography?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-115",
+     "title": "12.2 Security Goals of Cryptography",
+     "url": "https://takeuforward.org/learning/core-subject/security-goals-of-cryptography?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-116",
+     "title": "12.3 Basic Cryptography Terms",
+     "url": "https://takeuforward.org/learning/core-subject/basic-cryptography-terms?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-117",
+     "title": "12.4 Symmetric Encryption",
+     "url": "https://takeuforward.org/learning/core-subject/symmetric-encryption?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-118",
+     "title": "12.5 Asymmetric Cryptography",
+     "url": "https://takeuforward.org/learning/core-subject/asymmetric-cryptography?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-119",
+     "title": "12.6 Diffie Hellman Key Exchange Method",
+     "url": "https://takeuforward.org/learning/core-subject/diffie-hellman-key-exchange-method?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-120",
+     "title": "12.7 Hybrid Encryption",
+     "url": "https://takeuforward.org/learning/core-subject/hybrid-encryption?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-121",
+     "title": "12.8 Hash Functions",
+     "url": "https://takeuforward.org/learning/core-subject/hash-functions?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-122",
+     "title": "12.9 MAC and HMAC",
+     "url": "https://takeuforward.org/learning/core-subject/mac-and-hmac?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-123",
+     "title": "12.10 Digital Signatures",
+     "url": "https://takeuforward.org/learning/core-subject/digital-signatures?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-124",
+     "title": "12.11 Certificate Authority and Chain of Trust",
+     "url": "https://takeuforward.org/learning/core-subject/certificate-authority-and-chain-of-trust?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-125",
+     "title": "12.12 Public Key Infrastructure",
+     "url": "https://takeuforward.org/learning/core-subject/public-key-infrastructure?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-126",
+     "title": "12.13 Certificate Pinning",
+     "url": "https://takeuforward.org/learning/core-subject/certificate-pinning?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-127",
+     "title": "12.14 TLS and SSL",
+     "url": "https://takeuforward.org/learning/core-subject/tls-and-ssl?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-128",
+     "title": "12.15 TLS Handshake and Forward Secrecy",
+     "url": "https://takeuforward.org/learning/core-subject/tls-handshake-and-forward-secrecy?category=module-12-cryptography-and-secure-protocols&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-129",
+     "title": "Security Functions",
+     "url": "https://www.hackerrank.com/challenges/security-tutorial-functions/problem"
+    },
+    {
+     "id": "corecs-cn-130",
+     "title": "Security Functions II",
+     "url": "https://www.hackerrank.com/challenges/security-function-ii/problem"
+    },
+    {
+     "id": "corecs-cn-131",
+     "title": "Security Bijective Functions",
+     "url": "https://www.hackerrank.com/challenges/security-bijective-functions/problem"
+    },
+    {
+     "id": "corecs-cn-132",
+     "title": "Security Function Inverses",
+     "url": "https://www.hackerrank.com/challenges/security-inverse-of-a-function/problem"
+    },
+    {
+     "id": "corecs-cn-133",
+     "title": "Security Permutations",
+     "url": "https://www.hackerrank.com/challenges/security-tutorial-permutations/problem"
+    },
+    {
+     "id": "corecs-cn-134",
+     "title": "Security Involution",
+     "url": "https://www.hackerrank.com/challenges/security-involution/problem"
+    },
+    {
+     "id": "corecs-cn-135",
+     "title": "Security - Message Space and Ciphertext Space",
+     "url": "https://www.hackerrank.com/challenges/security-message-space-and-ciphertext-space/problem"
+    },
+    {
+     "id": "corecs-cn-136",
+     "title": "Security Key Spaces",
+     "url": "https://www.hackerrank.com/challenges/security-key-spaces/problem"
+    },
+    {
+     "id": "corecs-cn-137",
+     "title": "Security Encryption Scheme",
+     "url": "https://www.hackerrank.com/challenges/security-encryption-scheme/problem"
+    },
+    {
+     "id": "corecs-cn-138",
+     "title": "Decode the Message",
+     "url": "https://leetcode.com/problems/decode-the-message/"
+    },
+    {
+     "id": "corecs-cn-139",
+     "title": "Rotational Cipher",
+     "url": "https://exercism.org/tracks/javascript/exercises/rotational-cipher"
+    },
+    {
+     "id": "corecs-cn-140",
+     "title": "Diffie-Hellman",
+     "url": "https://exercism.org/tracks/javascript/exercises/diffie-hellman"
+    },
+    {
+     "id": "corecs-cn-141",
+     "title": "Keyword Transposition Cipher",
+     "url": "https://www.hackerrank.com/challenges/keyword-transposition-cipher/problem"
+    },
+    {
+     "id": "corecs-cn-142",
+     "title": "Affine Cipher",
+     "url": "https://exercism.org/tracks/javascript/exercises/affine-cipher"
+    },
+    {
+     "id": "corecs-cn-143",
+     "title": "Simple Cipher",
+     "url": "https://exercism.org/tracks/javascript/exercises/simple-cipher"
+    },
+    {
+     "id": "corecs-cn-144",
+     "title": "PRNG Sequence Guessing",
+     "url": "https://www.hackerrank.com/challenges/prng-sequence-guessing/problem"
+    },
+    {
+     "id": "corecs-cn-145",
+     "title": "Basic Cryptanalysis",
+     "url": "https://www.hackerrank.com/challenges/basic-cryptanalysis/problem"
+    }
+   ]
+  },
+  {
+   "title": "CN · Wireless Networking",
+   "items": [
+    {
+     "id": "corecs-cn-146",
+     "title": "13.1 Wireless Networking Introduction",
+     "url": "https://takeuforward.org/learning/core-subject/wireless-networking-introduction?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-147",
+     "title": "13.2 Basics of Wireless Networking",
+     "url": "https://takeuforward.org/learning/core-subject/basics-of-wireless-networking?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-148",
+     "title": "13.3 Wi-Fi Joining Flow",
+     "url": "https://takeuforward.org/learning/core-subject/wi-fi-joining-flow?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-149",
+     "title": "13.4 WPA and WPA/WPA-2/WPA-3 Security Handshake",
+     "url": "https://takeuforward.org/learning/core-subject/wpa-and-wpawpa-2wpa-3-security-handshake?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-150",
+     "title": "13.5 IEEE 802.11 and Wi-Fi Generations",
+     "url": "https://takeuforward.org/learning/core-subject/ieee-80211-and-wi-fi-generations?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-151",
+     "title": "13.6 Why Wi-Fi speed drops in Real Life",
+     "url": "https://takeuforward.org/learning/core-subject/why-wi-fi-speed-drops-in-real-life?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-152",
+     "title": "13.7 How Wi-Fi avoids Collisions",
+     "url": "https://takeuforward.org/learning/core-subject/how-wi-fi-avoids-collisions?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-153",
+     "title": "13.8 Wi-Fi Frame Types",
+     "url": "https://takeuforward.org/learning/core-subject/wi-fi-frame-types?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-154",
+     "title": "13.9 Wi-Fi Security",
+     "url": "https://takeuforward.org/learning/core-subject/wi-fi-security?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-155",
+     "title": "13.10 Packet Flow: Opening a website over Wi-Fi",
+     "url": "https://takeuforward.org/learning/core-subject/packet-flow-opening-a-website-over-wi-fi?category=module-13-wireless-networking&source=computer-networks-by-striver"
+    }
+   ]
+  },
+  {
+   "title": "CN · Network Performance",
+   "items": [
+    {
+     "id": "corecs-cn-156",
+     "title": "14.1 Introduction to Network Performance",
+     "url": "https://takeuforward.org/learning/core-subject/introduction-to-network-performance?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-157",
+     "title": "14.2 Metrics Deep Dive",
+     "url": "https://takeuforward.org/learning/core-subject/metrics-deep-dive?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-158",
+     "title": "14.3 Data Transfer and Bottlenecks, BDP",
+     "url": "https://takeuforward.org/learning/core-subject/data-transfer-and-bottlenecks-bdp?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-159",
+     "title": "14.4 Latency Sources, Delay, and TTFB",
+     "url": "https://takeuforward.org/learning/core-subject/latency-sources-delay-and-ttfb?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-160",
+     "title": "14.5 Congestion, Bufferbloat, and Congestion Collapse Loop",
+     "url": "https://takeuforward.org/learning/core-subject/congestion-bufferbloat-and-congestion-collapse-loop?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-161",
+     "title": "14.6 QoS, Traffic Shaping, and Policing",
+     "url": "https://takeuforward.org/learning/core-subject/qos-traffic-shaping-and-policing?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-162",
+     "title": "14.7 Rate Limiting",
+     "url": "https://takeuforward.org/learning/core-subject/rate-limiting?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-163",
+     "title": "14.8 Fixed Window Counter - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/fixed-window-counter-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-164",
+     "title": "14.9 Sliding Window Log - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/sliding-window-log-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-165",
+     "title": "14.10 Sliding Window Counter - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/sliding-window-counter-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-166",
+     "title": "14.11 Token Bucket - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/token-bucket-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-167",
+     "title": "14.12 Leaky Bucket - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/leaky-bucket-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-168",
+     "title": "14.13 Concurrency Limiter - Rate Limiting Algo",
+     "url": "https://takeuforward.org/learning/core-subject/concurrency-limiter-rate-limiting-algo?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-169",
+     "title": "14.14 Load Balancing Fundamentals",
+     "url": "https://takeuforward.org/learning/core-subject/load-balancing-fundamentals?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-170",
+     "title": "14.15 L4 vs L7 Load Balancers",
+     "url": "https://takeuforward.org/learning/core-subject/l4-vs-l7-load-balancers?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-171",
+     "title": "14.16 Load Balancing Algorithms",
+     "url": "https://takeuforward.org/learning/core-subject/load-balancing-algorithms?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-172",
+     "title": "14.17 CDN Caching and Lifestyle",
+     "url": "https://takeuforward.org/learning/core-subject/cdn-caching-and-lifestyle?category=module-14-network-performance&source=computer-networks-by-striver"
+    },
+    {
+     "id": "corecs-cn-173",
+     "title": "Number of Recent Calls",
+     "url": "https://leetcode.com/problems/number-of-recent-calls/"
+    }
+   ]
+  }
+ ],
+ "fullstack": [
+  {
+   "title": "React · Phase 1: React foundations (Beginner)",
+   "items": [
+    {
+     "id": "fullstack-react-1",
+     "title": "1. React JS roadmap",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=1"
+    },
+    {
+     "id": "fullstack-react-2",
+     "title": "2. Create react projects",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=2"
+    },
+    {
+     "id": "fullstack-react-3",
+     "title": "3. Understand the react flow and structure",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=3"
+    },
+    {
+     "id": "fullstack-react-4",
+     "title": "4. Create your own react library and JSX",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=4"
+    },
+    {
+     "id": "fullstack-react-5",
+     "title": "5. Why you need hooks and project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=5"
+    },
+    {
+     "id": "fullstack-react-6",
+     "title": "6. Virtual DOM, Fibre and reconciliation",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=6"
+    },
+    {
+     "id": "fullstack-react-7",
+     "title": "7. Tailwind and Props in reactjs",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=7"
+    },
+    {
+     "id": "fullstack-react-8",
+     "title": "8. React interview question on counter",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=8"
+    },
+    {
+     "id": "fullstack-react-9",
+     "title": "9. Building a react project: bgChanger",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=9"
+    },
+    {
+     "id": "fullstack-react-10",
+     "title": "Build: Temperature Converter",
+     "url": "https://roadmap.sh/projects/temperature-converter"
+    },
+    {
+     "id": "fullstack-react-11",
+     "title": "Build: Build an Age Calculator App with JavaScript",
+     "url": "https://roadmap.sh/projects/age-calculator"
+    },
+    {
+     "id": "fullstack-react-12",
+     "title": "Build: Build an Accordion Component with JavaScript",
+     "url": "https://roadmap.sh/projects/accordion"
+    },
+    {
+     "id": "fullstack-react-13",
+     "title": "Build: Build a Flash Cards App",
+     "url": "https://roadmap.sh/projects/flash-cards"
+    }
+   ]
+  },
+  {
+   "title": "React · Phase 2: Hooks, routing and state (Intermediate)",
+   "items": [
+    {
+     "id": "fullstack-react-14",
+     "title": "10. useEffect, useRef and useCallback with 1 project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=10"
+    },
+    {
+     "id": "fullstack-react-15",
+     "title": "11. Custom hooks: currency project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=11"
+    },
+    {
+     "id": "fullstack-react-16",
+     "title": "12. React router crash course",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=12"
+    },
+    {
+     "id": "fullstack-react-17",
+     "title": "13. Context API crash course with 2 projects",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=13"
+    },
+    {
+     "id": "fullstack-react-18",
+     "title": "14. Context API with local storage project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=14"
+    },
+    {
+     "id": "fullstack-react-19",
+     "title": "15. Redux Toolkit crash course",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=15"
+    },
+    {
+     "id": "fullstack-react-20",
+     "title": "Build: Build a Restricted Textarea with JavaScript",
+     "url": "https://roadmap.sh/projects/restricted-textarea"
+    },
+    {
+     "id": "fullstack-react-21",
+     "title": "Build: Weather App",
+     "url": "https://roadmap.sh/projects/weather-app"
+    },
+    {
+     "id": "fullstack-react-22",
+     "title": "Build: Build a GitHub Repository Finder with JavaScript and GitHub API",
+     "url": "https://roadmap.sh/projects/github-random-repo"
+    },
+    {
+     "id": "fullstack-react-23",
+     "title": "Build: Quiz App",
+     "url": "https://roadmap.sh/projects/quiz-app"
+    }
+   ]
+  },
+  {
+   "title": "React · Phase 3: Mega project with Appwrite (Intermediate)",
+   "items": [
+    {
+     "id": "fullstack-react-24",
+     "title": "16. Choice for the Mega Project in React",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=16"
+    },
+    {
+     "id": "fullstack-react-25",
+     "title": "17. Our mega project in React: the hard way",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=17"
+    },
+    {
+     "id": "fullstack-react-26",
+     "title": "18. Appwrite backend for react project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=18"
+    },
+    {
+     "id": "fullstack-react-27",
+     "title": "19. ENV and Appwrite in React project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=19"
+    },
+    {
+     "id": "fullstack-react-28",
+     "title": "20. Build authentication service with Appwrite",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=20"
+    },
+    {
+     "id": "fullstack-react-29",
+     "title": "21. Appwrite database, file upload and custom queries",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=21"
+    },
+    {
+     "id": "fullstack-react-30",
+     "title": "22. Configure Redux Toolkit in big projects",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=22"
+    },
+    {
+     "id": "fullstack-react-31",
+     "title": "23. Production grade react components",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=23"
+    },
+    {
+     "id": "fullstack-react-32",
+     "title": "24. React hook form in production",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=24"
+    },
+    {
+     "id": "fullstack-react-33",
+     "title": "25. Adding form and slug values",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=25"
+    },
+    {
+     "id": "fullstack-react-34",
+     "title": "26. Building pages",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=26"
+    },
+    {
+     "id": "fullstack-react-35",
+     "title": "27. CORS and debugging in React project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=27"
+    },
+    {
+     "id": "fullstack-react-36",
+     "title": "28. How to deploy react app to production",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=28"
+    },
+    {
+     "id": "fullstack-react-37",
+     "title": "29. Assignments for your react course",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=29"
+    },
+    {
+     "id": "fullstack-react-38",
+     "title": "30. React series ends here",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=30"
+    }
+   ]
+  },
+  {
+   "title": "React · Phase 4: Interview and production extras (Advanced)",
+   "items": [
+    {
+     "id": "fullstack-react-39",
+     "title": "31. Connect frontend and backend: Fullstack Proxy and CORS",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=31"
+    },
+    {
+     "id": "fullstack-react-40",
+     "title": "32. You dont need state for this: interview question",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=32"
+    },
+    {
+     "id": "fullstack-react-41",
+     "title": "33. Testing your datatype skills in react interviews",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=33"
+    },
+    {
+     "id": "fullstack-react-42",
+     "title": "34. Handle APIs like a pro: custom react query, Axios, race condition",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=34"
+    },
+    {
+     "id": "fullstack-react-43",
+     "title": "35. A common production mistake in react",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoDqgPchmvIsL4hTnJIrtige&index=35"
+    },
+    {
+     "id": "fullstack-react-44",
+     "title": "Item List Manager",
+     "url": "https://www.hackerrank.com/challenges/item-list-manager/problem"
+    },
+    {
+     "id": "fullstack-react-45",
+     "title": "Slideshow",
+     "url": "https://www.hackerrank.com/challenges/react-slideshow-1/problem"
+    },
+    {
+     "id": "fullstack-react-46",
+     "title": "Code Review Feedback",
+     "url": "https://www.hackerrank.com/challenges/code-review-feedback/problem"
+    },
+    {
+     "id": "fullstack-react-47",
+     "title": "Blog Post",
+     "url": "https://www.hackerrank.com/challenges/blog-post/problem"
+    },
+    {
+     "id": "fullstack-react-48",
+     "title": "CryptoRank Exchange",
+     "url": "https://www.hackerrank.com/challenges/cryptorank-exchange/problem"
+    },
+    {
+     "id": "fullstack-react-49",
+     "title": "Contact Form",
+     "url": "https://www.hackerrank.com/challenges/react-contact-form/problem"
+    },
+    {
+     "id": "fullstack-react-50",
+     "title": "Employee Validation",
+     "url": "https://www.hackerrank.com/challenges/employee-validation/problem"
+    },
+    {
+     "id": "fullstack-react-51",
+     "title": "Patient Medical Records",
+     "url": "https://www.hackerrank.com/challenges/patient-medical-records/problem"
+    },
+    {
+     "id": "fullstack-react-52",
+     "title": "Word Omitter",
+     "url": "https://www.hackerrank.com/challenges/react-word-omitter/problem"
+    },
+    {
+     "id": "fullstack-react-53",
+     "title": "Article Sorting",
+     "url": "https://www.hackerrank.com/challenges/react-article-sorting/problem"
+    }
+   ]
+  },
+  {
+   "title": "Node.js · Orientation",
+   "items": [
+    {
+     "id": "fullstack-node-1",
+     "title": "1. Javascript Backend Roadmap",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=1"
+    },
+    {
+     "id": "fullstack-node-2",
+     "title": "2. How to deploy backend code in production",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=2"
+    },
+    {
+     "id": "fullstack-node-3",
+     "title": "3. How to connect frontend and backend (Proxy and CORS)",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=3"
+    },
+    {
+     "id": "fullstack-node-4",
+     "title": "4. Taking backend to next level",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=4"
+    },
+    {
+     "id": "fullstack-node-5",
+     "title": "Build: Personal Blog",
+     "url": "https://roadmap.sh/projects/personal-blog"
+    }
+   ]
+  },
+  {
+   "title": "Node.js · Project and Database",
+   "items": [
+    {
+     "id": "fullstack-node-6",
+     "title": "5. Data modelling with Mongoose",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=5"
+    },
+    {
+     "id": "fullstack-node-7",
+     "title": "6. Ecommerce and Hospital management data modelling",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=6"
+    },
+    {
+     "id": "fullstack-node-8",
+     "title": "7. How to setup a professional backend project",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=7"
+    },
+    {
+     "id": "fullstack-node-9",
+     "title": "8. How to connect database in MERN with debugging",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=8"
+    },
+    {
+     "id": "fullstack-node-10",
+     "title": "Build: Blogging Platform API",
+     "url": "https://roadmap.sh/projects/blogging-platform-api"
+    },
+    {
+     "id": "fullstack-node-11",
+     "title": "Build: E-Commerce API",
+     "url": "https://roadmap.sh/projects/ecommerce-api"
+    }
+   ]
+  },
+  {
+   "title": "Node.js · APIs and Auth",
+   "items": [
+    {
+     "id": "fullstack-node-12",
+     "title": "9. Custom API response and error handling",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=9"
+    },
+    {
+     "id": "fullstack-node-13",
+     "title": "10. User and video model with hooks and JWT",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=10"
+    },
+    {
+     "id": "fullstack-node-14",
+     "title": "11. How to upload file in backend (Multer)",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=11"
+    },
+    {
+     "id": "fullstack-node-15",
+     "title": "12. HTTP crash course: methods and headers",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=12"
+    },
+    {
+     "id": "fullstack-node-16",
+     "title": "13. Router and controller with debugging",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=13"
+    },
+    {
+     "id": "fullstack-node-17",
+     "title": "14. Logic building: Register controller",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=14"
+    },
+    {
+     "id": "fullstack-node-18",
+     "title": "15. How to use Postman for backend",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=15"
+    },
+    {
+     "id": "fullstack-node-19",
+     "title": "16. Access and refresh token, middleware and cookies",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=16"
+    },
+    {
+     "id": "fullstack-node-20",
+     "title": "17. Access token and refresh token in backend",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=17"
+    },
+    {
+     "id": "fullstack-node-21",
+     "title": "18. Writing update controllers for user",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=18"
+    },
+    {
+     "id": "fullstack-node-22",
+     "title": "Build: Todo List API",
+     "url": "https://roadmap.sh/projects/todo-list-api"
+    },
+    {
+     "id": "fullstack-node-23",
+     "title": "Build: Expense Tracker API",
+     "url": "https://roadmap.sh/projects/expense-tracker-api"
+    },
+    {
+     "id": "fullstack-node-24",
+     "title": "Build: Image Processing Service",
+     "url": "https://roadmap.sh/projects/image-processing-service"
+    }
+   ]
+  },
+  {
+   "title": "Node.js · MongoDB Advanced",
+   "items": [
+    {
+     "id": "fullstack-node-25",
+     "title": "19. Understand the subscription schema",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=19"
+    },
+    {
+     "id": "fullstack-node-26",
+     "title": "20. MongoDB aggregation pipelines",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=20"
+    },
+    {
+     "id": "fullstack-node-27",
+     "title": "21. Sub pipelines and routes",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=21"
+    },
+    {
+     "id": "fullstack-node-28",
+     "title": "23. MongoDB models for like, playlist and tweet",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=23"
+    },
+    {
+     "id": "fullstack-node-29",
+     "title": "Build: Movie Reservation System",
+     "url": "https://roadmap.sh/projects/movie-reservation-system"
+    }
+   ]
+  },
+  {
+   "title": "Node.js · Wrap-up",
+   "items": [
+    {
+     "id": "fullstack-node-30",
+     "title": "22. Summary of the backend series",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=22"
+    },
+    {
+     "id": "fullstack-node-31",
+     "title": "24. Build in public and open source",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=24"
+    },
+    {
+     "id": "fullstack-node-32",
+     "title": "25. Backend series final video",
+     "url": "https://www.youtube.com/watch?list=PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW&index=25"
+    }
+   ]
+  }
+ ]
+}

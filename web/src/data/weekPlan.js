@@ -1,4 +1,5 @@
 import { CLG_NEXT, CLG_SUBTITLE } from './clgSem6.js';
+import { NEXT } from './nextTopics.js';
 
 // Week preparation sheet: one week of the 7-track study plan, every row linked to its source.
 // To plan a new week, copy WEEK, change the dates and the items; progress is saved per week id.
@@ -205,6 +206,12 @@ export function defaultSyllabus() {
     id: t.id, title: t.title, subtitle: t.subtitle, source: t.source, perWeek: t.count,
     groups: t.groups.map((g) => ({ title: g.title || '', items: g.items.map(({ id, title, url, total }) => (total != null ? { id, title, url, total } : { id, title, url })) })),
   }));
+  for (const t of tracks) {
+    const next = NEXT[t.id];
+    if (!next) continue;
+    t.groups.push(...next.groups);
+    if (next.subtitle) t.subtitle = next.subtitle;
+  }
   const clg = tracks.find((t) => t.id === 'clg');
   clg.subtitle = CLG_SUBTITLE;
   clg.source = { label: '', url: '' }; // the semester spans several subjects; each topic links on its own
