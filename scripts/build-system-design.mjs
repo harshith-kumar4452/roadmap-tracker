@@ -307,7 +307,7 @@ if (isMain) {
   const { subject, stats } = build(roadmaps);
   const text = `${JSON.stringify(subject, null, 1)}\n`;
   if (process.argv.includes('--check')) {
-    const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
+    const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8').replace(/\r\n/g, '\n') : '';
     if (current !== text) { console.error('web/src/subjects/system-design.json is out of date. Run: node scripts/build-system-design.mjs'); process.exit(1); }
     console.log('system-design.json is up to date');
   } else {
