@@ -46,7 +46,7 @@ export default function App() {
         <Route path="coding" element={<S><Coding /></S>} />
         <Route path="iitm-bs" element={<S><IitmBs /></S>} />
         <Route path="subjects" element={<S><Subjects /></S>} />
-        <Route path="subjects/:id" element={<S><Subject /></S>} />
+        <Route path="subjects/:id/*" element={<S><Subject /></S>} />
         <Route path="week" element={<S><WeekPrep /></S>} />
         <Route path="tasks" element={<S><Tasks /></S>} />
         <Route path="calendar" element={<S><Calendar /></S>} />
