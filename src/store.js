@@ -24,15 +24,20 @@ export async function collection(name) {
     err.expose = true;
     throw err;
   }
-  // Reused across invocations of the same serverless instance.
-  clientPromise ??= new MongoClient(process.env.MONGODB_URI, { maxPoolSize: 5 }).connect();
+  // Reused across invocations of the same serverless instance. A failed connect is NOT kept:
+  // otherwise one blip at cold start would fail every later request on this instance.
+  clientPromise ??= new MongoClient(process.env.MONGODB_URI, { maxPoolSize: 5 }).connect().catch((err) => {
+    clientPromise = undefined;
+    throw err;
+  });
   const client = await clientPromise;
   return client.db(process.env.MONGODB_DB || 'roadmap_tracker').collection(name);
 }
 // Used by tests to let the process exit.
 export async function closeDb() {
-  if (clientPromise) (await clientPromise).close();
+  const pending = clientPromise;
   clientPromise = undefined;
+  try { (await pending)?.close(); } catch { /* never connected */ }
 }
 
 // Short-lived in-memory cache for read-heavy lookups (the database is remote, so each

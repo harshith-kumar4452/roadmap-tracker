@@ -107,17 +107,19 @@ app.use('/api/coding', codingRoutes);
 app.use('/api/cron', cronRoutes);
 app.use('/api/plans', planRoutes);
 
-// Overview lists are public; opening a specific roadmap, page, or links requires login.
-// Editing requires the owner session.
-const AUTH_GET_ROUTES = [/^\/roadmaps\/[^/]+$/, /^\/pages\/(?!counts$)[^/]+$/, /^\/resources$/];
+// Overview lists are public; opening a specific roadmap, page, or links requires login
+// (`requireLogin`, attached to each of those routes below). Editing requires the owner session.
+//
+// Access is checked as middleware ON the route itself, not by matching a regex against req.path:
+// Express matches routes case-insensitively and with an optional trailing slash, so a regex gate
+// was bypassable with /api/Roadmaps/<id> or /api/resources/.
+const requireLogin = (req, res, next) => {
+  if (!auth.isAuthenticated(req)) throw httpError(401, 'Log in to open this roadmap or view its links');
+  next();
+};
 app.use('/api', (req, res, next) => {
-  if (req.method !== 'GET') res.on('finish', store.bustCache);
-  if (req.method === 'GET') {
-    if (AUTH_GET_ROUTES.some((re) => re.test(req.path)) && !auth.isAuthenticated(req)) {
-      throw httpError(401, 'Log in to open this roadmap or view its links');
-    }
-    return next();
-  }
+  if (req.method === 'GET') return next();
+  res.on('finish', store.bustCache);
   if (!auth.isAdmin(req)) throw httpError(401, 'Log in as owner to make changes');
   next();
 });
@@ -134,7 +136,7 @@ app.post('/api/roadmaps', async (req, res) => {
   res.status(201).json(await store.createRoadmap({ title: text(req.body.title, 'Title', { max: 200 }) }));
 });
 
-app.get('/api/roadmaps/:id', async (req, res) => res.json(found(await store.getRoadmap(id(req)), 'Roadmap')));
+app.get('/api/roadmaps/:id', requireLogin, async (req, res) => res.json(found(await store.getRoadmap(id(req)), 'Roadmap')));
 
 app.patch('/api/roadmaps/:id', async (req, res) => {
   const b = req.body;
@@ -214,7 +216,7 @@ app.get('/api/pages', async (req, res) => res.json(await store.listPages(kind(re
 
 // Page counts per kind (public, like the lists). Registered before /api/pages/:id.
 app.get('/api/pages/counts', async (req, res) => res.json(await store.countPages()));
-app.get('/api/pages/:id', async (req, res) => res.json(found(await store.getPage(id(req)), 'Page')));
+app.get('/api/pages/:id', requireLogin, async (req, res) => res.json(found(await store.getPage(id(req)), 'Page')));
 
 app.post('/api/pages', async (req, res) => {
   res.status(201).json(await store.createPage({ kind: kind(req.body.kind), title: text(req.body.title, 'Title', { max: 200 }) }));
@@ -346,7 +348,7 @@ app.get('/api/profile/stats', async (req, res) => {
 
 // ---------- resources ----------
 
-app.get('/api/resources', async (req, res) => res.json(await store.listResources()));
+app.get('/api/resources', requireLogin, async (req, res) => res.json(await store.listResources()));
 
 const linkBody = (b, required) => ({
   title: text(b.title, 'Title', { required, max: 200 }),
