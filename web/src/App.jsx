@@ -16,6 +16,7 @@ const InterviewHome = lazy(() => import('./pages/interview/InterviewHome.jsx'));
 const InterviewSession = lazy(() => import('./pages/interview/InterviewSession.jsx'));
 const Coding = lazy(() => import('./pages/Coding.jsx'));
 const WeekPrep = lazy(() => import('./pages/WeekPrep.jsx'));
+const IitmBs = lazy(() => import('./pages/IitmBs.jsx'));
 const Subjects = lazy(() => import('./pages/Subjects.jsx'));
 const Subject = lazy(() => import('./pages/Subjects.jsx').then((m) => ({ default: m.Subject })));
 const Tasks = lazy(() => import('./pages/Tasks.jsx'));
@@ -43,6 +44,7 @@ export default function App() {
         <Route path="interview/:tab" element={<S><InterviewHome /></S>} />
         <Route path="interview/session/:id" element={<S><InterviewSession /></S>} />
         <Route path="coding" element={<S><Coding /></S>} />
+        <Route path="iitm-bs" element={<S><IitmBs /></S>} />
         <Route path="subjects" element={<S><Subjects /></S>} />
         <Route path="subjects/:id" element={<S><Subject /></S>} />
         <Route path="week" element={<S><WeekPrep /></S>} />
