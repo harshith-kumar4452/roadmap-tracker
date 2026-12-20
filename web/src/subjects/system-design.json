@@ -1,0 +1,4407 @@
+{
+ "id": "system-design",
+ "title": "System Design",
+ "summary": "High-level and low-level design in one path. Follow the core topics in order; open \"More depth\" in any module for alternate videos, papers, extra practice and projects.",
+ "sources": [
+  "System Design: Missing Topics and Video Map",
+  "System Design Roadmap 3 (Microsoft SDE course)",
+  "System Design (LLD) Roadmap (Coder Army)",
+  "System Design Roadmap (October version)",
+  "System Design Roadmap – HLD & LLD",
+  "System Design Roadmap 2 (video list)",
+  "Arpit System Design Map",
+  "HLD Build Projects Roadmap"
+ ],
+ "parts": [
+  {
+   "id": "hld",
+   "title": "High-level design (HLD)",
+   "blurb": "Systems at scale: networks, storage, caches, queues, and how real products are put together.",
+   "resources": [
+    {
+     "label": "System Design Primer (GitHub): the exercises linked below come from here",
+     "url": "https://github.com/donnemartin/system-design-primer"
+    }
+   ],
+   "modules": [
+    {
+     "id": "h-intro",
+     "title": "Interview approach and scale basics",
+     "blurb": "How to run a design interview, estimate capacity, and scale from one server to millions of users.",
+     "items": [
+      {
+       "id": "msCxtgq6",
+       "title": "Scalability and System Design Basics: scale from zero to a million users",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=rExh5cPMZcI"
+      },
+      {
+       "id": "FW5JG0CI",
+       "title": "Back-of-the-envelope estimation, capacity planning",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=WZjSFNPS9Lo",
+       "members": true
+      },
+      {
+       "id": "1_1Q7ZJr",
+       "title": "Design Scale to millions of users on AWS",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/scaling_aws/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "JQq7-sOP",
+       "title": "How does a system grow from one server to a million users?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "ZePo36_P",
+       "title": "Estimate the storage for 100 million users posting one photo a day.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "K-4ToqWj",
+       "title": "System Design was HARD until I Learned these 10 Concepts",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=DqJORL6X3qk",
+       "level": "Beginner"
+      },
+      {
+       "id": "uGSebo94",
+       "title": "Complete System Design Roadmap to crack FAANG interviews in 60 days",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=yCzyTijM97Q",
+       "level": "Beginner"
+      },
+      {
+       "id": "QvTYBpVQ",
+       "title": "1000+ hours on System Design explained (crash course)",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=iG5MiPFdk-o",
+       "level": "Beginner"
+      },
+      {
+       "id": "8KiBB1fn",
+       "title": "Complete System Design crash course: must-know concepts for interviews",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=3O2k54JqkLY",
+       "level": "Beginner"
+      },
+      {
+       "id": "QyXmwPR2",
+       "title": "What questions do you ask first in a system design interview?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Beginner"
+      },
+      {
+       "id": "z6d4NJyg",
+       "title": "How do you estimate QPS and storage for a new system?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "XpA9LcDX",
+       "title": "Scaling - Vertical vs Horizontal",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=xpDnVSmNFX0",
+       "level": "Beginner"
+      },
+      {
+       "id": "fo3SKR42",
+       "title": "Vertical vs horizontal scaling.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "lLbWC1p9",
+       "title": "Scalability & System Design Basics",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=EWS_CIxttVw",
+       "level": "Beginner"
+      },
+      {
+       "id": "HplHmkRx",
+       "title": "Vertical vs horizontal scaling: trade-offs.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "KcANJ_Po",
+       "title": "System Design Interview Strategy",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=CtmBGH8MkX4",
+       "level": "Advanced"
+      },
+      {
+       "id": "S8sHVm26",
+       "title": "How do you do a back-of-the-envelope estimate for storage and QPS?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "MSqL78P6",
+       "title": "Everything You NEED to KNOW About Web Applications",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=_higfXfhjdo"
+      },
+      {
+       "id": "TFe7eVU2",
+       "title": "7 System Design Concepts Explained in 10 Minutes",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Qd9tJ3H_hPE"
+      },
+      {
+       "id": "isPH4fAk",
+       "title": "8 Most Important System Design Concepts You Should Know",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=BTjxUS_PylA"
+      },
+      {
+       "id": "3KulX2tW",
+       "title": "20 System Design Concepts You Must Know - Final Part",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=uq-JpclPQV4"
+      },
+      {
+       "id": "CooNN6Gs",
+       "title": "System Design Was HARD - Until You Knew the Trade-Offs",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=1nENigGr-a0"
+      },
+      {
+       "id": "c922nhFE",
+       "title": "System Design Was HARD - Until You Knew the Trade-Offs, Part 2",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=2g1G8Jr88xU"
+      },
+      {
+       "id": "CsSM_2xn",
+       "title": "Big-O Notation in 3 Minutes",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=x2CRZaN2xgM"
+      },
+      {
+       "id": "TiJsYtZy",
+       "title": "System Design Interview – BIGGEST Mistakes to Avoid",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=OvufRkoD-D0"
+      },
+      {
+       "id": "byJQh9pE",
+       "title": "1 Year Of YouTube - Best System Design Series",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=q2MWdzhMq6A"
+      },
+      {
+       "id": "1r40jtbo",
+       "title": "The Most Beloved Burger for Developers",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=7swoLEqABhQ"
+      },
+      {
+       "id": "qH8h7Gbw",
+       "title": "What do scalability, availability and reliability mean?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "W_bvfCGy",
+       "title": "Latency vs throughput: how do they trade off?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "h-net",
+     "title": "Networking and the web",
+     "blurb": "What happens on a request: DNS, TCP/UDP, HTTP versions, TLS.",
+     "items": [
+      {
+       "id": "yuWeusI-",
+       "title": "Network Protocols (Hindi)",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=JwTiZ9ENquI"
+      },
+      {
+       "id": "eCDh6osN",
+       "title": "Network Protocols (English dubbed)",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=S6KQkIxNm_k",
+       "members": true
+      },
+      {
+       "id": "tWrBpWhs",
+       "title": "How DNS works",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=QVdX34quUgU",
+       "members": true
+      },
+      {
+       "id": "FaB8HsrK",
+       "title": "DNS, IP & Networking Basics",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=SHkbPm1Wrno",
+       "level": "Beginner"
+      },
+      {
+       "id": "H4PMInyy",
+       "title": "What happens when a client calls an API over HTTP?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "IeZE2ilK",
+       "title": "Networking Fundamentals",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=sMHzfigUxz4",
+       "level": "Beginner"
+      },
+      {
+       "id": "XVgpOhd5",
+       "title": "Latency Numbers Programmer Should Know: Crash Course System Design #1",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=FqR5vESuKe0"
+      },
+      {
+       "id": "5TzB2QZN",
+       "title": "What is OSI Model - Real World Examples",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=0y6FtKsg6J4"
+      },
+      {
+       "id": "QFJZZl0R",
+       "title": "Everything You Need to Know About DNS: Crash Course System Design #4",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=27r4Bzuj5NQ"
+      },
+      {
+       "id": "3Rn-uIyX",
+       "title": "HTTP vs HTTPS Explained",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=WvSVSbGo0wI"
+      },
+      {
+       "id": "uuwOC8sC",
+       "title": "HTTP Status Codes Explained In 5 Minutes",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=qmpUfWN7hh4"
+      },
+      {
+       "id": "zGi6Ql0Z",
+       "title": "HTTP 1 Vs HTTP 2 Vs HTTP 3!",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=UMwQjFzTQXw"
+      },
+      {
+       "id": "_0082wfP",
+       "title": "HTTP/1 to HTTP/2 to HTTP/3",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=a-sBfyiXysI"
+      },
+      {
+       "id": "ZSsgcVJA",
+       "title": "How SSH Really Works",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=rlMfRa7vfO8"
+      },
+      {
+       "id": "a3z_hTck",
+       "title": "TCP vs UDP for a video call.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Beginner"
+      },
+      {
+       "id": "SWI5rJ4y",
+       "title": "Roughly how long do a memory read, an SSD read and a cross-continent round trip take?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "17u-EPfk",
+       "title": "Build: Basic DNS Setup",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/basic-dns",
+       "level": "Beginner"
+      },
+      {
+       "id": "fh6MWYOP",
+       "title": "What happens when you type a URL into your browser",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "4uWIcqhS",
+       "title": "How DNS really works and how it scales",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "FYp8DNtv",
+       "title": "What exactly is the HTTP protocol and how to write one",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "LsxRsiPe",
+       "title": "Everything about HTTP streaming (Airbnb)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "n30LWgFL",
+       "title": "How does DNS resolution scale to billions of lookups (caching, TTLs, anycast)?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "nOmJzAbg",
+       "title": "Why do browsers keep HTTP connections alive, and what is head-of-line blocking?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "h-api",
+     "title": "APIs, rate limiting and real-time communication",
+     "blurb": "REST, GraphQL and gRPC, pagination, idempotency, rate limiters, polling vs WebSockets.",
+     "items": [
+      {
+       "id": "WwtIr15V",
+       "title": "Rate Limiting and Idempotency",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=X5daFTDfy2g",
+       "members": true
+      },
+      {
+       "id": "Xs5q7DAV",
+       "title": "Design Idempotent POST API",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=15",
+       "members": true
+      },
+      {
+       "id": "Cp3VRjRh",
+       "title": "Rate Limiter design",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=14",
+       "members": true
+      },
+      {
+       "id": "-kZ9Mmpv",
+       "title": "REST API",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://exercism.org/tracks/javascript/exercises/rest-api",
+       "level": "Intermediate"
+      },
+      {
+       "id": "RO2htJxb",
+       "title": "How do you design an idempotent POST API?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "zYwf18DI",
+       "title": "Rate limiting: token bucket vs sliding window",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=COQNpbNGFJU",
+       "level": "Intermediate"
+      },
+      {
+       "id": "jTYpOeSb",
+       "title": "Polling vs Server-Sent Events vs WebSockets",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=IIhXKoomoNY",
+       "level": "Intermediate"
+      },
+      {
+       "id": "fEXI5oes",
+       "title": "Token bucket vs sliding window rate limiting.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "V3_607iP",
+       "title": "Number of Recent Calls",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/number-of-recent-calls/",
+       "level": "Beginner"
+      },
+      {
+       "id": "TETRrHi9",
+       "title": "APIs & REST Fundamentals",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+       "level": "Beginner"
+      },
+      {
+       "id": "v-Rdvq8T",
+       "title": "Rate Limiting & Throttling",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=CW4gVlU0xtU",
+       "level": "Intermediate"
+      },
+      {
+       "id": "6hT5C5bw",
+       "title": "API Design & Versioning",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=DQ57zYedMdQ",
+       "level": "Intermediate"
+      },
+      {
+       "id": "lm9WT7Ly",
+       "title": "REST vs GraphQL vs gRPC: when would you use each?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "7kmieEp2",
+       "title": "How do you make an API idempotent?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "B0iRn6qQ",
+       "title": "Design a rate limiter for an API gateway.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "ng65QCcP",
+       "title": "APIs Explained in 6 Minutes!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=hltLrjabkiY"
+      },
+      {
+       "id": "zDrjOgk5",
+       "title": "Top 6 Most Popular API Architecture Styles",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=4vLxWqE94l4"
+      },
+      {
+       "id": "MWxvqeZJ",
+       "title": "Top 6 Most Popular API Architecture Styles (alt)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=PNRbanEKGtw"
+      },
+      {
+       "id": "yYG3o4m2",
+       "title": "Top 9 Most Popular API Protocols",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=zY2DMpCUfCg"
+      },
+      {
+       "id": "Eo-E9d25",
+       "title": "What Is GraphQL? REST vs. GraphQL",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=yWzKJPw_VzM"
+      },
+      {
+       "id": "1FnoG69j",
+       "title": "What is RPC? gRPC Introduction.",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=gnchfOojMk4"
+      },
+      {
+       "id": "PR4xQf4B",
+       "title": "Top 3 Things You Should Know About Webhooks!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=x_jjhcDrISk"
+      },
+      {
+       "id": "zJoHJFmF",
+       "title": "API Vs SDK! What's the difference?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=GhX8sNyFo5w"
+      },
+      {
+       "id": "cLEpsDjT",
+       "title": "API Pagination: Making Billions of Products Scrolling Possible",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=14K_a2kKTxU"
+      },
+      {
+       "id": "T8r6r46k",
+       "title": "Top 7 Ways to 10x Your API Performance",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=zvWKqUiovAM"
+      },
+      {
+       "id": "Cp7irZuJ",
+       "title": "Top 9 Most Popular Types of API Testing",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=qquIJ1Ivusg"
+      },
+      {
+       "id": "rFsAyexq",
+       "title": "REST vs GraphQL vs gRPC vs WebSocket.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "IYK2MdZb",
+       "title": "How do you design pagination for an API?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "xxguuAHm",
+       "title": "Inside the Stripe rate limiter architecture",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "vLgiPscQ",
+       "title": "A bug in the GitHub rate limiter",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "Iwj4BrK3",
+       "title": "Designing idempotent API endpoints for payments at Stripe",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      }
+     ]
+    },
+    {
+     "id": "h-lb",
+     "title": "Load balancing, proxies and gateways",
+     "blurb": "Spreading traffic: L4 vs L7, algorithms, reverse proxies and API gateways.",
+     "items": [
+      {
+       "id": "9VzvygMB",
+       "title": "Proxy vs Reverse Proxy",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=yeaPUFaXgdA",
+       "members": true
+      },
+      {
+       "id": "ImQagbrT",
+       "title": "Load Balancer and algorithms",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=19",
+       "members": true
+      },
+      {
+       "id": "NZoLGbNk",
+       "title": "Process Tasks Using Servers",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/process-tasks-using-servers/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "0qe35kfg",
+       "title": "Find Servers That Handled Most Number of Requests",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/",
+       "level": "Advanced"
+      },
+      {
+       "id": "pTIFgOhS",
+       "title": "Layer 4 vs layer 7 load balancing.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "5YG0DG87",
+       "title": "Load Balancing",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=K0Ta65OqQkY",
+       "level": "Beginner"
+      },
+      {
+       "id": "h4ZZGJAw",
+       "title": "What does a load balancer do when a server dies?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "c8LiWXpv",
+       "title": "Load Balancing & Proxies",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=LQuuoHTyYz8",
+       "level": "Beginner"
+      },
+      {
+       "id": "JfqH3o6g",
+       "title": "What does a load balancer do, and what algorithms can it use?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "AxFFOtbL",
+       "title": "Top 6 Load Balancing Algorithms Every Developer Should Know",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=dBmxNsS3BGE"
+      },
+      {
+       "id": "kasU8o_l",
+       "title": "Proxy vs Reverse Proxy (Real-world Examples)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=4NB0NDtOwIQ"
+      },
+      {
+       "id": "4JkMLTPd",
+       "title": "What is API Gateway?",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=6ULyxuHKxg8"
+      },
+      {
+       "id": "ozYfyqHB",
+       "title": "Reverse Proxy vs API Gateway vs Load Balancer",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=RqfaTIWc3LQ"
+      },
+      {
+       "id": "2H4Ow_EW",
+       "title": "Round robin vs least connections vs consistent hashing for load balancing.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "wi3BH_15",
+       "title": "API gateway vs reverse proxy.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "hjToZ_zw",
+       "title": "Understanding proxy, forward proxy and reverse proxy",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "zCS-nhSk",
+       "title": "What are L4 load balancers and how do they work",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "vTQE1V1V",
+       "title": "Forward proxy vs reverse proxy: where does each sit?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "1sHTH-fl",
+       "title": "Load balancers are not magic: dissecting the Atlassian outage",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      }
+     ]
+    },
+    {
+     "id": "h-cache",
+     "title": "Caching and CDNs",
+     "blurb": "Cache patterns, eviction, invalidation, thundering herd, Redis and CDNs.",
+     "items": [
+      {
+       "id": "ZabrWIyN",
+       "title": "Distributed Cache: cache-aside, write-through, write-back",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=20",
+       "members": true
+      },
+      {
+       "id": "0vvlkzQJ",
+       "title": "Thundering Herd Effect",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=28",
+       "members": true
+      },
+      {
+       "id": "eitdAyYL",
+       "title": "LRU Cache",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/lru-cache/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "hwlEtUrw",
+       "title": "LFU Cache",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/lfu-cache/",
+       "level": "Advanced"
+      },
+      {
+       "id": "KMPekYpE",
+       "title": "Cache-aside vs write-through vs write-back.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "NiPHqZXM",
+       "title": "Design Redis: RESP, event loop and data storage",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=XJVl6BsV0_0",
+       "level": "Advanced"
+      },
+      {
+       "id": "7rm43InD",
+       "title": "Build Redis: a TCP server that answers PING",
+       "kind": "project",
+       "tier": "core",
+       "url": "https://app.codecrafters.io/courses/redis/stages/jm1",
+       "level": "Intermediate"
+      },
+      {
+       "id": "3Cd6SYjS",
+       "title": "Caching Fundamentals",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=1NngTUYPdpI",
+       "level": "Beginner"
+      },
+      {
+       "id": "iVlQ_wDV",
+       "title": "CDN & Content Delivery",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=b4_6thkYZXs",
+       "level": "Intermediate"
+      },
+      {
+       "id": "F-1i_jTl",
+       "title": "Caching (Redis & Cache Strategies)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=dGAgxozNWFE",
+       "level": "Beginner"
+      },
+      {
+       "id": "bWbZQJdx",
+       "title": "Explain cache-aside, write-through and write-back caching.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "3aUl27wD",
+       "title": "Caching Pitfalls Every Developer Should Know",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=wh98s0XhMmQ"
+      },
+      {
+       "id": "C4yC9ZmY",
+       "title": "What Is A CDN? How Does It Work?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=RI9np1LWzqw"
+      },
+      {
+       "id": "uVTTSyIp",
+       "title": "What Is Redis Really About? Why Is It So Popular?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=z_NbVtbgBJw"
+      },
+      {
+       "id": "-M0Tzvfy",
+       "title": "System Design: Why is single-threaded Redis so fast?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=5TRFpFBccQM"
+      },
+      {
+       "id": "-QGDlYZm",
+       "title": "Top 5 Redis Use Cases",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=a4yX7RUgTxI"
+      },
+      {
+       "id": "Lt8-T19l",
+       "title": "What can go wrong with caching (stale data, stampede, penetration)?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "DkiS4VSF",
+       "title": "What does a CDN cache, and how is it invalidated?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "24jbaOkX",
+       "title": "Cache invalidation using SNS + SQS at Atlassian",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "F14kuWVI",
+       "title": "Thundering herd problem and how not to do API retries",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "iAM--ACC",
+       "title": "How PayPal beat the thundering herd problem",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "CAFjKNCQ",
+       "title": "What is the thundering herd problem, and how do you avoid it when a hot key expires?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "MejpoLq1",
+       "title": "How would you invalidate caches across many services when data changes?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    },
+    {
+     "id": "h-db",
+     "title": "Databases and storage",
+     "blurb": "SQL vs NoSQL, indexes, query planning, sharding and storage engines.",
+     "items": [
+      {
+       "id": "fyN73m7B",
+       "title": "Database Indexing and Storage Internals",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=6ZquiVH8AGU"
+      },
+      {
+       "id": "NOePUy-c",
+       "title": "SQL vs NoSQL",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=12",
+       "members": true
+      },
+      {
+       "id": "qdJQvTzq",
+       "title": "Database Indexing",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=22"
+      },
+      {
+       "id": "hx3f6AYY",
+       "title": "Databases - SQL vs NoSQL",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=QzLhb1WBFjQ",
+       "level": "Beginner"
+      },
+      {
+       "id": "PdEl1eCI",
+       "title": "SQL vs NoSQL.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "ZDC86Xfn",
+       "title": "Database Indexing & Query Performance",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=BHCSL_ZifI0",
+       "level": "Intermediate"
+      },
+      {
+       "id": "i0yB0C3T",
+       "title": "Sharding & Partitioning",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=wXvljefXyEo",
+       "level": "Intermediate"
+      },
+      {
+       "id": "5RaWprbB",
+       "title": "Databases: SQL, NoSQL & ACID",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=GAe5oB742dw",
+       "level": "Beginner"
+      },
+      {
+       "id": "xqJCp4t7",
+       "title": "SQL vs NoSQL: how do you choose for a new service?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "fmn-rQgW",
+       "title": "Secret To Optimizing SQL Queries - Understand The SQL Execution Order",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=BHwzDmr6d7s"
+      },
+      {
+       "id": "ne4PkYa8",
+       "title": "10 Key Data Structures We Use Every Day",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=ouipSd_5ivQ"
+      },
+      {
+       "id": "3c5-zt0-",
+       "title": "10+ Key Memory & Storage Systems: Crash Course System Design #5",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=lX4CrbXMsNQ"
+      },
+      {
+       "id": "-AHBl005",
+       "title": "What is a Data Lakehouse?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=taSmwcqdkQk"
+      },
+      {
+       "id": "laJgDLUO",
+       "title": "How do you scale a database: replicas, caching, sharding, partitioning?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "g2VORSIW",
+       "title": "In what order does SQL logically execute a query?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "mvbQtBUa",
+       "title": "Picking the right string column datatype: CHAR vs VARCHAR vs TEXT",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "MsMTFFrs",
+       "title": "PostgreSQL connection management and per-client process model",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "BKG3-BqQ",
+       "title": "How PostgreSQL generates query execution plans",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "t486-1VF",
+       "title": "How nested loop, hash and merge joins work",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "UApdA8FI",
+       "title": "Everything about Read Uncommitted isolation level",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "84jwVwFe",
+       "title": "Bitcask: a log-structured KV store",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "GlDDsF6f",
+       "title": "Inverted index: the data structure behind search engines",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "9I6t8m74",
+       "title": "How indexes work in distributed databases",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "DdwLKtPa",
+       "title": "Understanding database trade-offs: the RUM conjecture",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "Aoqq_8t4",
+       "title": "Storage-compute separation (Aurora paper, section 1)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "MDiisrOg",
+       "title": "Aurora durability with quorum writes (section 2)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "kHRfynRb",
+       "title": "CHAR vs VARCHAR vs TEXT in PostgreSQL: does the choice change performance?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "LJowZ7tq",
+       "title": "Why does PostgreSQL use a process per connection, and why add a pooler like PgBouncer?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "L5Rw1Lhi",
+       "title": "How does MVCC keep old row versions, and why does PostgreSQL need VACUUM?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "lzg487XE",
+       "title": "How does an inverted index make full-text search fast?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    },
+    {
+     "id": "h-dist",
+     "title": "Distributed systems: consistency, hashing, replication, consensus",
+     "blurb": "CAP, consistent hashing, replication, quorums, distributed transactions, leader election.",
+     "items": [
+      {
+       "id": "h-XJGtru",
+       "title": "Distributed Transactions and Concurrency Control: 2PC/3PC/SAGA, optimistic & pessimistic locking, 2PL",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=ET_DnJgfplY"
+      },
+      {
+       "id": "HThwJvko",
+       "title": "Consensus and leader election (Raft, Paxos)",
+       "kind": "read",
+       "tier": "core",
+       "links": [
+        {
+         "label": "Raft visualisation",
+         "url": "https://raft.github.io/"
+        }
+       ]
+      },
+      {
+       "id": "VClb9U7Y",
+       "title": "2PC vs 3PC vs saga for distributed transactions.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "hdBtyhZO",
+       "title": "Optimistic vs pessimistic locking.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "SL1qWuBw",
+       "title": "Two Phase Locking",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=24"
+      },
+      {
+       "id": "2uAJgdXI",
+       "title": "CAP Theorem",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=4"
+      },
+      {
+       "id": "J2TXQceG",
+       "title": "Concurrency Control: optimistic and pessimistic locking",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=23"
+      },
+      {
+       "id": "P-DdDNMh",
+       "title": "Distributed Transactions: 2PC, 3PC, SAGA",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=21",
+       "members": true
+      },
+      {
+       "id": "b6yF08mf",
+       "title": "Consistent Hashing",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=8"
+      },
+      {
+       "id": "sx05XmfX",
+       "title": "Design a Key-Value Store",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=11",
+       "members": true
+      },
+      {
+       "id": "FqKVu2aY",
+       "title": "Time Based Key-Value Store",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/time-based-key-value-store/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "jZiBgzQv",
+       "title": "Strong vs eventual consistency, with examples.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "mGCiyiOI",
+       "title": "Database replication (replication lag, sync vs async)",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=fsZA4K0E3kQ",
+       "level": "Intermediate"
+      },
+      {
+       "id": "KhCazVMN",
+       "title": "Leader election from scratch (Bully vs Ring)",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=OV6-u5Jyog0",
+       "level": "Intermediate"
+      },
+      {
+       "id": "SeY0kIXq",
+       "title": "Consistent hashing explained",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=glShRZhRszA",
+       "level": "Intermediate"
+      },
+      {
+       "id": "G4oXp30y",
+       "title": "Synchronous vs asynchronous replication, and what is replication lag?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "Ic_PPUJ6",
+       "title": "Design distributed locks",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=PO0Jf5R4MK4",
+       "level": "Advanced"
+      },
+      {
+       "id": "QMTCoi2x",
+       "title": "Replication & Consistency",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=m4q7VkgDWrM",
+       "level": "Intermediate"
+      },
+      {
+       "id": "kS-HhPup",
+       "title": "CAP Theorem",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=BHqjEjzAicA",
+       "level": "Intermediate"
+      },
+      {
+       "id": "BTUVxfp5",
+       "title": "Sharding vs partitioning vs replication.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "VgIXAX0p",
+       "title": "Explain the CAP theorem.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "74ilwBaN",
+       "title": "Distributed Consensus & Leader Election",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=GeGxgmPTe4c",
+       "level": "Advanced"
+      },
+      {
+       "id": "ptyTaOjZ",
+       "title": "How does leader election work, for example in Raft?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "ZBH8ScvU",
+       "title": "Consistent Hashing",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=zaRkONvyGr8",
+       "level": "Intermediate"
+      },
+      {
+       "id": "AhYaEvl5",
+       "title": "Sharding & Replication",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=_1IKwnbscQU",
+       "level": "Intermediate"
+      },
+      {
+       "id": "iHy6u1YU",
+       "title": "What is consistent hashing and why is it used for sharding and caches?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "rrAmL5Y0",
+       "title": "Leader-follower vs leader-less replication.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "OAcwhVoW",
+       "title": "Explain the CAP theorem and give examples of CP and AP systems.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "zNG2mKJS",
+       "title": "How does the saga pattern handle a transaction that spans several services?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "OMAA-JA2",
+       "title": "BASE vs ACID.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "k_bHIv0I",
+       "title": "Consistent hashing and its implementation",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "FlTERi5Z",
+       "title": "The Google File System: paper explained",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "PiWdlwyK",
+       "title": "Amazon DynamoDB: paper explained",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "t2LtWbkK",
+       "title": "Everything about CockroachDB (with Ben Darnell)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "kHUh693e",
+       "title": "DragonflyDB architecture, DashTables and distributed transactions",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "kQEGoN-L",
+       "title": "How does consistent hashing reduce data movement when nodes are added?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "9PnWZgyl",
+       "title": "What are the key design choices in GFS (a single master, large chunks, append-heavy workloads)?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "GNv6pwBS",
+       "title": "How do quorums (N, R, W) in Dynamo-style systems trade consistency for availability?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    },
+    {
+     "id": "h-avail",
+     "title": "Availability and fault tolerance",
+     "blurb": "Keeping systems up: redundancy, retries, circuit breakers, bulkheads.",
+     "items": [
+      {
+       "id": "BrXR5tm3",
+       "title": "High Availability and Resilience",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=16",
+       "members": true
+      },
+      {
+       "id": "RkNhssdB",
+       "title": "Rate Limiter as fault tolerance",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=36",
+       "members": true
+      },
+      {
+       "id": "eLgXiOkr",
+       "title": "Bulkhead Pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=37",
+       "members": true
+      },
+      {
+       "id": "UOVaI4Hn",
+       "title": "Retry Pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=38",
+       "members": true
+      },
+      {
+       "id": "rGJ15S4R",
+       "title": "Circuit Breaker",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=39",
+       "members": true
+      },
+      {
+       "id": "PH5Za9Be",
+       "title": "Circuit breaker vs retry vs bulkhead.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "2a05cOOd",
+       "title": "Availability & Fault Tolerance",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=3Lis4w4_bBc",
+       "level": "Intermediate"
+      },
+      {
+       "id": "PRrgQHsw",
+       "title": "Why should retries use exponential backoff with jitter?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "h-msg",
+     "title": "Messaging, streaming and event-driven design",
+     "blurb": "Queues, Kafka, pub/sub, delivery guarantees and event-driven architecture.",
+     "items": [
+      {
+       "id": "lNo4qbZ9",
+       "title": "Messaging Queues and Event-Driven Architecture: distributed MQ, dual write problem",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=oVZtzZVe9Dg"
+      },
+      {
+       "id": "aVdktt2o",
+       "title": "Event-driven architecture explained end-to-end",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=ub7Sp6vC_j8",
+       "level": "Intermediate"
+      },
+      {
+       "id": "Av0GnfGS",
+       "title": "What is event-driven architecture?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "8TfoljOk",
+       "title": "Message Queues & Async Processing",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=oUJbuFMyBDk",
+       "level": "Intermediate"
+      },
+      {
+       "id": "knrjTMwH",
+       "title": "Why put a message queue between services?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "5cRUsSox",
+       "title": "System Design: Apache Kafka In 3 Minutes",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=HZklgPkboro"
+      },
+      {
+       "id": "kxhPGh2J",
+       "title": "Apache Kafka Fundamentals You Should Know",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=-RDyEFvnTXI"
+      },
+      {
+       "id": "c2IWu-Ug",
+       "title": "System Design: Why is Kafka so Popular?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=yIAcHMJzqJc"
+      },
+      {
+       "id": "ND9Ckfse",
+       "title": "System Design: Why is Kafka Popular?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=7_wkWQ9rB5I"
+      },
+      {
+       "id": "CfFW4jQK",
+       "title": "System Design: Why is Kafka fast?",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=UNUz1-msbOM"
+      },
+      {
+       "id": "A-CBXiAk",
+       "title": "Top Kafka Use Cases You Should Know",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Ajz6dBp_EB4"
+      },
+      {
+       "id": "PsEbALk-",
+       "title": "Kafka vs. RabbitMQ vs. Messaging Middleware vs. Pulsar",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=x4k1XEjNzYQ"
+      },
+      {
+       "id": "kk7WBsjv",
+       "title": "What is Data Pipeline? - Why Is It So Popular?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=kGT4PcTEPP8"
+      },
+      {
+       "id": "0TGJQObT",
+       "title": "Kafka vs RabbitMQ.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "KgfVRU4G",
+       "title": "Why is Kafka fast (sequential I/O, zero copy, batching)?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "AXhSTWwm",
+       "title": "Build Kafka: producing messages (Produce)",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://app.codecrafters.io/courses/kafka/stages/xz1",
+       "level": "Intermediate"
+      },
+      {
+       "id": "Etl0yJkF",
+       "title": "Build Kafka: consuming messages (Fetch)",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://app.codecrafters.io/courses/kafka/stages/gs0",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "h-micro",
+     "title": "Microservices and architecture patterns",
+     "blurb": "When to split a monolith; saga, CQRS, service mesh, discovery and the dual-write problem.",
+     "items": [
+      {
+       "id": "RPFMXqox",
+       "title": "Service Mesh and API Gateway",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=dkgxvnk8cWw"
+      },
+      {
+       "id": "S8f2bBEf",
+       "title": "Microservices Design Patterns Part 1: decomposition",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=5"
+      },
+      {
+       "id": "xX2B3_5x",
+       "title": "SAGA, Strangler, CQRS",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=6"
+      },
+      {
+       "id": "b_KCCOy3",
+       "title": "API Gateway as single entry point",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=29"
+      },
+      {
+       "id": "92B2tAF_",
+       "title": "Service Mesh",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=30",
+       "members": true
+      },
+      {
+       "id": "6wyjfM28",
+       "title": "How many microservices are too many?",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=32",
+       "members": true
+      },
+      {
+       "id": "n9rNljXg",
+       "title": "Dual Write Problem",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=34",
+       "members": true
+      },
+      {
+       "id": "AB7Q3Tfi",
+       "title": "Service Discovery with Eureka",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=35",
+       "members": true
+      },
+      {
+       "id": "KwW91uYZ",
+       "title": "What problem does CQRS solve?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "eQydlha3",
+       "title": "What does a service mesh add?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "NBdc-rdg",
+       "title": "Microservices vs Monolith",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=qYhRvH9tJKw",
+       "level": "Advanced"
+      },
+      {
+       "id": "SpwGRpWF",
+       "title": "When should you move from a monolith to microservices?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "m0D3STta",
+       "title": "Microservices",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=lTAcCNbJ7KE",
+       "level": "Advanced"
+      },
+      {
+       "id": "XqS9m8rj",
+       "title": "Monolith vs microservices: when should you split, and what new problems appear?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "oecWY4FT",
+       "title": "Top 7 Most-Used Distributed System Patterns",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=nH4qjmP2KEE"
+      },
+      {
+       "id": "Bfb-hRdH",
+       "title": "Everything You NEED to Know About Client Architecture Patterns",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=I5c7fBgvkNY"
+      },
+      {
+       "id": "FrKDETrd",
+       "title": "What are saga, CQRS, event sourcing and sidecar?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "v-5oCu-j",
+       "title": "Why might a team move from microservices back to a monolith?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "o-4CsBst",
+       "title": "Atlassian sidecar pattern and latency reduction",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      }
+     ]
+    },
+    {
+     "id": "h-sec",
+     "title": "Security and authentication",
+     "blurb": "Sessions vs JWT, OAuth 2.0, encryption, and the common web attacks.",
+     "items": [
+      {
+       "id": "1n5HyH7s",
+       "title": "OAuth 2.0 explained",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=25",
+       "members": true
+      },
+      {
+       "id": "4qLYF_7-",
+       "title": "Symmetric and asymmetric encryption",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=26",
+       "members": true
+      },
+      {
+       "id": "kvPOLgiX",
+       "title": "JWT explained",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=27",
+       "members": true
+      },
+      {
+       "id": "VZw1wJXd",
+       "title": "Attacks: CSRF, XSS, CORS, SQL injection",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=33",
+       "members": true
+      },
+      {
+       "id": "87Hb8Ckv",
+       "title": "Design Authentication Manager",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/design-authentication-manager/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "pw6XFi-S",
+       "title": "How do CSRF, XSS and SQL injection attacks work?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "vIzIIXn1",
+       "title": "Security - Auth, Encryption & Tokens",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=6WZ6S-qmtqY",
+       "level": "Advanced"
+      },
+      {
+       "id": "L5jg1SJN",
+       "title": "How do OAuth 2.0 and JWT fit together?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "BZD5ga7F",
+       "title": "Authentication & Security",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=P2CPd9ynFLg",
+       "level": "Advanced"
+      },
+      {
+       "id": "MQxLlsp3",
+       "title": "System Design: How to store passwords in the database?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=zt8Cocdy15c"
+      },
+      {
+       "id": "xI-2KfSB",
+       "title": "Session Vs JWT: The Differences You May Not Know!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=fyTxwIa-1U0"
+      },
+      {
+       "id": "bFm5MJ9S",
+       "title": "OAuth 2 Explained In Simple Terms",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=ZV5yTm4pT8g"
+      },
+      {
+       "id": "wjtV7tOS",
+       "title": "Session vs JWT.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "J2XgXB73",
+       "title": "Explain the OAuth 2.0 authorization code flow.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "1hEn70QU",
+       "title": "JunoDB overview, architecture, scaling, availability and security",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      }
+     ]
+    },
+    {
+     "id": "h-ops",
+     "title": "Cloud, containers and deployment",
+     "blurb": "Docker, Kubernetes, CI/CD, deployment strategies and observability.",
+     "items": [
+      {
+       "id": "Z9xGVTPt",
+       "title": "Observability - Logging, Metrics & Tracing",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=p_q-n09B8KA",
+       "level": "Advanced"
+      },
+      {
+       "id": "3jrFLyFU",
+       "title": "Logs vs metrics vs traces.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "1YZimAvW",
+       "title": "Vertical Vs Horizontal Scaling: Key Differences You Should Know",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=dvRFHG2-uYs"
+      },
+      {
+       "id": "GFvW0z8i",
+       "title": "Big Misconceptions about Bare Metal, Virtual Machines, and Containers",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=Jz8Gs4UHTO8"
+      },
+      {
+       "id": "HevMmRW5",
+       "title": "System Design: Why Is Docker Important?",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=QEzbZKtLi-g"
+      },
+      {
+       "id": "sCuwcZFy",
+       "title": "Is Docker Still Relevant?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Cs2j-Rjqg94"
+      },
+      {
+       "id": "Xqu2J_zx",
+       "title": "Kubernetes Explained in 6 Minutes - k8s Architecture",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=TlHvYWVUZyc"
+      },
+      {
+       "id": "h2SGzYNF",
+       "title": "Why is Kubernetes Popular - What is Kubernetes?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=lv0DdVLZuHc"
+      },
+      {
+       "id": "NFxmAk0d",
+       "title": "But What Is Cloud Native Really All About?",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=p-88GN1WVs8"
+      },
+      {
+       "id": "AmGBKB0W",
+       "title": "Bare metal vs virtual machines vs containers.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "jjA4Tttg",
+       "title": "What does Kubernetes do for you?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "2InoxjpD",
+       "title": "Build: Multi-Container Application",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/multi-container-service",
+       "level": "Intermediate"
+      },
+      {
+       "id": "FnkH_LME",
+       "title": "Build: Dockerized Service Deployment",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/dockerized-service-deployment",
+       "level": "Intermediate"
+      },
+      {
+       "id": "zLw50TeV",
+       "title": "CI/CD In 5 Minutes - Is It Worth The Hassle: Crash Course System Design #2",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=42UP1fxi2SY"
+      },
+      {
+       "id": "VYOeDBIT",
+       "title": "Top 5 Most-Used Deployment Strategies",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=AWVTKBUnoIg"
+      },
+      {
+       "id": "d2reDeHr",
+       "title": "How Big Tech Ships Code to Production",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=xSPA2yBgDgA"
+      },
+      {
+       "id": "D_CnUhiN",
+       "title": "DevOps vs SRE vs Platform Engineering - Clear Big Misconceptions",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=an8SrFtJBdM"
+      },
+      {
+       "id": "ou0ps1kv",
+       "title": "CI vs CD.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "XyCGcd9b",
+       "title": "Blue-green vs canary vs rolling deployment.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "9rpcQkvn",
+       "title": "Build: GitHub Actions Deployment Workflow",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/github-actions-deployment-workflow",
+       "level": "Intermediate"
+      },
+      {
+       "id": "KyWxofyj",
+       "title": "Build: Blue-Green Deployment",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/blue-green-deployment",
+       "level": "Advanced"
+      },
+      {
+       "id": "tRSCK9ZA",
+       "title": "Stripe canonical log lines for structured logging",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      }
+     ]
+    },
+    {
+     "id": "h-case",
+     "title": "HLD case studies",
+     "blurb": "Full designs: URL shortener, chat, feed, video, ride sharing, plus how real companies scaled.",
+     "items": [
+      {
+       "id": "Dme-JJzP",
+       "title": "Encode and Decode TinyURL",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "VoyX_3i0",
+       "title": "URL Shortening Service",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=9",
+       "members": true
+      },
+      {
+       "id": "yevNsVdY",
+       "title": "WhatsApp chat application",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=13",
+       "members": true
+      },
+      {
+       "id": "DwMc0k-O",
+       "title": "Distributed Messaging Queue like Kafka and RabbitMQ",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=17"
+      },
+      {
+       "id": "R72yBzQB",
+       "title": "Design Twitter",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/design-twitter/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "5R0bhBJ8",
+       "title": "Design Pastebin / Bit.ly",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/pastebin/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "XpV3wxDj",
+       "title": "Design Twitter timeline and search",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "XlnSuVFu",
+       "title": "Design Web crawler",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/web_crawler/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "XfL25Fji",
+       "title": "Design Social network graph",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/social_graph/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "hRaG4lIZ",
+       "title": "Design Key-value cache for search queries",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/query_cache/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "sdaJZF5_",
+       "title": "Design Amazon's sales rank by category",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/sales_rank/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "obTIJTuH",
+       "title": "Design Mint.com",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/mint/README.md",
+       "level": "Advanced"
+      },
+      {
+       "id": "MbXuevgO",
+       "title": "Design WhatsApp: message delivery, online status and group chats.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "umkEkQ8D",
+       "title": "Design Google Docs",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=nePAYwfniOY",
+       "level": "Advanced"
+      },
+      {
+       "id": "vTyC5mpA",
+       "title": "Uber system design: ride sharing at scale",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=Tq72Pq0entg",
+       "level": "Advanced"
+      },
+      {
+       "id": "51PiTZbj",
+       "title": "Design Instagram Reels",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=l_ame7Nmm1U",
+       "level": "Advanced"
+      },
+      {
+       "id": "Eh7aViPF",
+       "title": "Design Google Docs: how do you handle concurrent edits?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "0BfLC8cl",
+       "title": "Design Uber: how do you match riders with nearby drivers?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "kn6nGlrG",
+       "title": "Design Instagram Reels: storage, feed and video delivery.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "TDD_5NDU",
+       "title": "Case Study - URL Shortener",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=HHUi8F_qAXM",
+       "level": "Advanced"
+      },
+      {
+       "id": "pw4-GZme",
+       "title": "Case Study - Chat System",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=vvhC64hQZMk",
+       "level": "Advanced"
+      },
+      {
+       "id": "Wp5cSpWF",
+       "title": "Case Study - News Feed",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=QmX2NPkJTKg",
+       "level": "Advanced"
+      },
+      {
+       "id": "nnAMAEIC",
+       "title": "Case Study - Video Streaming Platform",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=7AMRfNKwuYo",
+       "level": "Advanced"
+      },
+      {
+       "id": "3obcIs2d",
+       "title": "Capacity Estimation & Location Services",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=0myM0k1mjZw",
+       "level": "Advanced"
+      },
+      {
+       "id": "rmDUaNSL",
+       "title": "Design a URL shortener: API, storage, ID generation and scaling.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "0JfZuFt7",
+       "title": "Demystifying the Unusual Evolution of the Netflix API Architecture",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Uu32ggF-DWg"
+      },
+      {
+       "id": "TiY2nMl_",
+       "title": "Uncovering Stack Overflow's Shocking Architecture",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=fKc050dvNIE"
+      },
+      {
+       "id": "o-LVbhz6",
+       "title": "How Discord Stores TRILLIONS of Messages",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=O3PwuzCvAjI"
+      },
+      {
+       "id": "w2YbMr8v",
+       "title": "Amazon Prime Video Ditches AWS Serverless, Saves 90%",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=JTp0TY_2hXM"
+      },
+      {
+       "id": "JEYo_C7m",
+       "title": "How Disney Hotstar Captures One Billion Emojis!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=UN1kW5AHid4"
+      },
+      {
+       "id": "BZPF414C",
+       "title": "Trillions of Web Pages: Where Does Google Store Them?",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=nBvDtj-p6VM"
+      },
+      {
+       "id": "javb00bt",
+       "title": "How Search Really Works",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=TByRaraQqW4"
+      },
+      {
+       "id": "ZIYbZHBL",
+       "title": "How would you store trillions of chat messages?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "vyBr8Ij_",
+       "title": "How GitHub sharded databases without downtime",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "qZ0veZ1H",
+       "title": "How Shopify avoids hot shards",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "vrQXM91V",
+       "title": "How BitBucket solved read-your-write consistency",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "K0oxjP4n",
+       "title": "How Stripe migrates millions of records with zero downtime",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "y_ILoPOu",
+       "title": "How Stripe scales MongoDB to 5 million queries per second",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "jTI5H-QE",
+       "title": "How Reddit designed its metadata store for 100k req/sec",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "kARsGBG3",
+       "title": "How Giphy uses CDN to serve 10 billion GIFs a day",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "-Tl_Lh4I",
+       "title": "How Kafka achieves exactly-once semantics",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "rNachNhH",
+       "title": "Why Trello moved from RabbitMQ to Kafka for WebSockets",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "lsbcLVbZ",
+       "title": "How Booking.com scaled its user review system",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "07dvRErB",
+       "title": "How JioCinema live streams IPL to 20 million devices",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "tTKb-JIp",
+       "title": "Overview of the Discord data platform",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "GkeYVj8i",
+       "title": "How Grab handles multi-million database transactions",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "05kdXPd1",
+       "title": "How Airbnb designed its authorization system (Himeji)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "e7djetFT",
+       "title": "How can you shard a live database without downtime?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "0d6HdqAb",
+       "title": "What is a hot shard, and how do you prevent one?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "HKcG4ASz",
+       "title": "How do you give users read-your-writes consistency with read replicas?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "nc61Frfx",
+       "title": "Designing a realtime gaming leaderboard",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "oOOzRinn",
+       "title": "Designing the Uber emergency SOS service",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "-5E3I3jo",
+       "title": "Low level design and schema modeling of API clients like Requestly",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "tqK7btQe",
+       "title": "The architecture of Yelp nrtSearch",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "J3U9xq6Y",
+       "title": "How Twitter keeps its search systems stable",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "wS_9NT5N",
+       "title": "Synonymic query expansion: lexical vs phonetic vs semantic search",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "PLmr7LZ2",
+       "title": "How Zomato improved search with NLP intent",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst"
+      },
+      {
+       "id": "gGroAIN0",
+       "title": "Design a real-time gaming leaderboard for millions of players.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "eN60Oy6k",
+       "title": "Design an emergency SOS service that must never drop a request.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lld",
+   "title": "Low-level design (LLD)",
+   "blurb": "Object-oriented design: SOLID, design patterns, concurrency, and machine-coding problems.",
+   "resources": [
+    {
+     "label": "takeUforward: Low Level Design course (all lessons)",
+     "url": "https://takeuforward.org/prep-hub/low-level-design"
+    }
+   ],
+   "modules": [
+    {
+     "id": "l-found",
+     "title": "OOP, UML, SOLID and interview approach",
+     "blurb": "The vocabulary of low-level design and how to run an LLD interview.",
+     "items": [
+      {
+       "id": "SOicZ625",
+       "title": "Introduction to System Design",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=AK0hu0Zxua4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=1",
+       "level": "Beginner",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/introduction-to-low-level-design?category=introduction-to-lld&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "MMhG-vFi",
+       "title": "OOP with real-world examples: the pillars and abstraction",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=QbGoqAgP_zg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=2",
+       "level": "Beginner",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/abstraction?category=advance-oops-features&source=oops"
+        }
+       ]
+      },
+      {
+       "id": "e4AhtNvQ",
+       "title": "Inheritance and polymorphism",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=KGOEK0-XBIg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=3",
+       "level": "Beginner",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/inheritance?category=core-principles-of-oops&source=oops"
+        }
+       ]
+      },
+      {
+       "id": "KXIxdHuP",
+       "title": "UML: class and sequence diagrams",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=nPJyyO9pb5s&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=4",
+       "level": "Beginner",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/class-uml-diagrams?category=uml&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "z9khYEW3",
+       "title": "SOLID principles, part 1",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=UsNl8kcU4UA&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=5",
+       "level": "Beginner",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/single-responsibility-principle?category=solid-principles&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "5umAfpCy",
+       "title": "SOLID principles, part 2",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=hU9koy6A2I0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=6",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/dependency-inversion-principle?category=solid-principles&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "ag7Op3tw",
+       "title": "What is the difference between abstraction and encapsulation? Give a code example of each.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Beginner"
+      },
+      {
+       "id": "hAXcVUXb",
+       "title": "Composition or inheritance: which do you prefer and why? Show a case where inheritance breaks Liskov substitution.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "-77tLMvw",
+       "title": "Explain the dependency inversion principle and how it makes a class easier to unit-test.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "YrjmCQ0k",
+       "title": "SOLID Principles with easy examples",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=XI7zep97c-Y",
+       "members": true
+      },
+      {
+       "id": "hncMSyfc",
+       "title": "Liskov Substitution Principle in Java",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=129QkkXUHeQ",
+       "members": true
+      },
+      {
+       "id": "jtysoaGy",
+       "title": "Explain the Liskov substitution principle with an example that breaks it.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "tq_DHeHF",
+       "title": "What does a class diagram show, and how do you draw composition vs aggregation?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "wzFs6Ln2",
+       "title": "Ultimate LLD and HLD Roadmap",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=rliSgjoOFTs"
+      },
+      {
+       "id": "ktCYWydo",
+       "title": "What is LLD",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=mQM3V8E13yc"
+      },
+      {
+       "id": "WItZ5lJa",
+       "title": "Mock LLD interview: Design Meeting Scheduler",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=MRx40JVmmF4"
+      },
+      {
+       "id": "ajelAEZ1",
+       "title": "What steps do you follow in a low-level design interview?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "qBZ-G1Ui",
+       "title": "LLD Intro & How to Approach an Interview",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=VdwkFAhLEHo",
+       "level": "Beginner"
+      },
+      {
+       "id": "n8hNUkaF",
+       "title": "KISS, SOLID, CAP, BASE: Important Terms You Might Not Know!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=cTyZ_hbmbDw"
+      }
+     ]
+    },
+    {
+     "id": "l-create",
+     "title": "Creational patterns",
+     "blurb": "Factory, Singleton, Builder, Prototype and friends.",
+     "items": [
+      {
+       "id": "9684cneM",
+       "title": "Factory pattern: simple factory, factory method and abstract factory",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=dMK4TbG29fk&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=9",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/factory-method?category=creational-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "a8aFLjMg",
+       "title": "Singleton pattern: thread-safe, lazy and eager",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=CD3meit-WDc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=10",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/singleton-design-pattern?category=creational-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "EWiodWjB",
+       "title": "Builder pattern: classic and step builder",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=G4Ntl9KzIxY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=28",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/builder-pattern?category=creational-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "Xx0G9ua2",
+       "title": "Prototype pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=KMQFNV8LFec&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=36",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/prototype-pattern?category=creational-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "9WIhpH8N",
+       "title": "How do you make a singleton thread-safe in Java, and what are the drawbacks of singletons?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Beginner"
+      },
+      {
+       "id": "w4lKiesM",
+       "title": "Factory method vs abstract factory: when does a simple factory stop being enough?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "jH0zCqfi",
+       "title": "When would you use the builder pattern instead of a constructor with many parameters?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "ma_mlUYH",
+       "title": "All Creational Patterns overview",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=OuNOyFg942M"
+      },
+      {
+       "id": "wpZ0Momi",
+       "title": "Factory vs Abstract Factory",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=7g9S371qzwM",
+       "members": true
+      },
+      {
+       "id": "6-a4-yOC",
+       "title": "Builder Pattern",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=qOLRxN5eVC0",
+       "members": true
+      },
+      {
+       "id": "F5H-gu5D",
+       "title": "Double-checked locking bug in Singleton and its fix",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=upfrQvOgC24"
+      },
+      {
+       "id": "8CKxZ91Z",
+       "title": "Object Pool Pattern",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=obmc24IHqew",
+       "members": true
+      },
+      {
+       "id": "HUp9CMZX",
+       "title": "Calculator with Method Chaining",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/calculator-with-method-chaining/",
+       "level": "Beginner"
+      },
+      {
+       "id": "J1l80_HX",
+       "title": "Factory vs abstract factory vs builder.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "8yD-FVNe",
+       "title": "Why is double-checked locking in a singleton broken without volatile?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    },
+    {
+     "id": "l-struct",
+     "title": "Structural patterns",
+     "blurb": "Decorator, Adapter, Facade, Composite, Proxy, Bridge, Flyweight.",
+     "items": [
+      {
+       "id": "7u1zzfC4",
+       "title": "Decorator pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=Z9rFlZClYNI&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=13",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/decorator-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "1hh9SeDC",
+       "title": "Adapter pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=FV3x69rpwm0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=16",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/adapter-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "ceCcmFPw",
+       "title": "Facade pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=0KlnSdvsojc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=17",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/facade-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "A7WD0ttE",
+       "title": "Composite pattern: build a file system",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=xaaiMGmyDJk&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=19",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/composite-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "YOZsCC4Z",
+       "title": "Proxy pattern: virtual and protection proxy",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=xuT6OOYVJTQ&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=21",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/proxy-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "MeaoRMYp",
+       "title": "Bridge pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=KVf8dwgTbiM&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=25",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/bridge-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "3QmQzAB5",
+       "title": "Flyweight pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=vNSRcegCO8E&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=30",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/flyweight-pattern?category=structural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "rYfWMxQW",
+       "title": "Decorator vs inheritance for adding behaviour: what problem does decorator solve?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "zP6o6dvA",
+       "title": "Adapter vs facade vs proxy: what does each one wrap, and why?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "oxI3gNs5",
+       "title": "How does the flyweight pattern save memory? Where is it used in practice (e.g. text editors, game particles)?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "YPxuwivl",
+       "title": "All Structural Patterns overview",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=WxGtmIBZszk"
+      },
+      {
+       "id": "bYRsTeQh",
+       "title": "Decorator",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=w6a9MXUwcfY"
+      },
+      {
+       "id": "xYC7OYtX",
+       "title": "Proxy",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=9MxHKlVc6ZM",
+       "members": true
+      },
+      {
+       "id": "9qcMjpiy",
+       "title": "Composite: File System",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=FLkCkUY7Wu0",
+       "members": true
+      },
+      {
+       "id": "0NQjMWSr",
+       "title": "Adapter",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=8wrg7IsILhQ",
+       "members": true
+      },
+      {
+       "id": "pruKRESs",
+       "title": "Facade",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=GYaBXK54eLo",
+       "members": true
+      },
+      {
+       "id": "IHOusDpx",
+       "title": "Bridge",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=SOw1_W0taBg",
+       "members": true
+      },
+      {
+       "id": "pJuCtI_7",
+       "title": "Flyweight: Word Processor",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Mwm6tB3x1do",
+       "members": true
+      },
+      {
+       "id": "NXMbq4n8",
+       "title": "Adapter vs facade vs decorator vs proxy.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "CbXWXuhG",
+       "title": "When would you use the composite pattern?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "l-behav",
+     "title": "Behavioural patterns",
+     "blurb": "Strategy, Observer, Command, State, Chain of Responsibility and the rest.",
+     "items": [
+      {
+       "id": "6I7K_BTh",
+       "title": "Strategy pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=PpKvPrl_gRg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=8",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/strategy-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "D8k_rLi1",
+       "title": "Observer pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=Jpmp4GY8r3Q&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=12",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/observer-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "jSumbLOU",
+       "title": "Command pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=cnQZsN0jxEY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=15",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/command-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "lLAvR-f9",
+       "title": "Template method pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=8-vE_bmEt18&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=20",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/template-method?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "XTN49axG",
+       "title": "Chain of responsibility: build a cash dispenser",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=LXVKB6deQMo&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=22",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/chain-of-responsibility?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "B03LXcnH",
+       "title": "Iterator pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=30fveBRLqMw&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=29",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/iterator-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "Q3skxrJy",
+       "title": "State pattern: build a vending machine",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=bJPmvie_p4w&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=32",
+       "level": "Intermediate",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/state-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "pzqpR-eo",
+       "title": "Mediator pattern: build a chat room",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=3lGIICzgyQQ&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=35",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/mediator-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "TzxJ4qUW",
+       "title": "Visitor pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=DnmsxnlCyl0&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=38",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/visitor-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "sSnV4xAk",
+       "title": "Memento pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=p8-ile_nWnY&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=39",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/memento-pattern?category=behavioural-design-patterns&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "9GrMeOMc",
+       "title": "Null object pattern and anti-patterns",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=iXHlc_S3Ae4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=40",
+       "level": "Advanced"
+      },
+      {
+       "id": "S07iy7JP",
+       "title": "Strategy vs state pattern: they look alike in UML, so what is the actual difference?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "nA3RDM6o",
+       "title": "Design a notification system with the observer pattern. How do you avoid memory leaks from listeners that are never removed?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "X5102aH6",
+       "title": "How would you implement undo/redo in a text editor? Which patterns do you combine (command, memento)?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "RX5XuFFV",
+       "title": "All Behavioral Patterns overview",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=DBDnUkTobaE"
+      },
+      {
+       "id": "aMb7ZL51",
+       "title": "Strategy",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=u8DttUrXtEw"
+      },
+      {
+       "id": "QyaO2595",
+       "title": "Observer",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=Ep9_Zcgst3U",
+       "members": true
+      },
+      {
+       "id": "0NSSoIz5",
+       "title": "Chain of Responsibility: Logging System",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=gvIn5QBdGDk"
+      },
+      {
+       "id": "owdSIZNM",
+       "title": "State: Vending Machine",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=wOXs5Z_z0Ew",
+       "members": true
+      },
+      {
+       "id": "mjNG1dRm",
+       "title": "Command: Undo and Redo",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=E1lce5CWhE0",
+       "members": true
+      },
+      {
+       "id": "NgnevaGU",
+       "title": "Iterator",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=X7shKHOaYtU",
+       "members": true
+      },
+      {
+       "id": "b78zpTAY",
+       "title": "Mediator: Online Auction",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=bKM2lFPPmmY",
+       "members": true
+      },
+      {
+       "id": "Tnkv9Why",
+       "title": "Visitor and double dispatch",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=pDsz-AuFO0g",
+       "members": true
+      },
+      {
+       "id": "nlfn8CqK",
+       "title": "Memento",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=nTo7e2lpGZ4",
+       "members": true
+      },
+      {
+       "id": "ykRVuygN",
+       "title": "Template Method",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=kwy-G1DEm0M",
+       "members": true
+      },
+      {
+       "id": "iZkP-RQ7",
+       "title": "Interpreter",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=fFlPm0pzQYI",
+       "members": true
+      },
+      {
+       "id": "XvMUNDqi",
+       "title": "Null Object",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=iDPhxhamuTo",
+       "members": true
+      },
+      {
+       "id": "8d0DWnyA",
+       "title": "Peeking Iterator",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/peeking-iterator/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "QxsxuR5t",
+       "title": "Flatten Nested List Iterator",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/flatten-nested-list-iterator/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "B9oDBbXH",
+       "title": "Binary Search Tree Iterator",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "-11cbaQ8",
+       "title": "Event Emitter",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/event-emitter/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "mKdsV7iU",
+       "title": "Design Browser History",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/design-browser-history/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "WC--MDxB",
+       "title": "Strategy vs state pattern.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "jBWURZpA",
+       "title": "How does the observer pattern work?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "7jEIXkAH",
+       "title": "How would you build undo and redo with the command pattern?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "o3OCU7zA",
+       "title": "Which design patterns would you use for a notification system that sends email, SMS and push?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      }
+     ]
+    },
+    {
+     "id": "l-conc",
+     "title": "Concurrency and multithreading",
+     "blurb": "Thread safety, locks and the classic synchronisation problems.",
+     "items": [
+      {
+       "id": "FLETro-s",
+       "title": "Concurrency Control: optimistic and pessimistic locks",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=D3XhDu--uoI"
+      },
+      {
+       "id": "lCY7UMYI",
+       "title": "Print in Order",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/print-in-order/",
+       "level": "Beginner"
+      },
+      {
+       "id": "DUhlcRJK",
+       "title": "Print FooBar Alternately",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/print-foobar-alternately/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "oHRP9EkH",
+       "title": "Print Zero Even Odd",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/print-zero-even-odd/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "TWw6PG3v",
+       "title": "Fizz Buzz Multithreaded",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/fizz-buzz-multithreaded/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "1-etIlxN",
+       "title": "Building H2O",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/building-h2o/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "bRzmCT5P",
+       "title": "The Dining Philosophers",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://leetcode.com/problems/the-dining-philosophers/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "068ta_1t",
+       "title": "How do you make a class thread-safe?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "MCjMK3Vi",
+       "title": "Concurrency Vs Parallelism!",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/watch?v=RlM9AfWf1WU"
+      }
+     ]
+    },
+    {
+     "id": "l-probs",
+     "title": "LLD interview problems and machine coding",
+     "blurb": "Parking lot, elevator, BookMyShow, Splitwise and the other usual rounds.",
+     "items": [
+      {
+       "id": "LsZKalXQ",
+       "title": "Build Google Docs: document editor",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=MT9qZFGQXOU&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=7",
+       "level": "Intermediate"
+      },
+      {
+       "id": "iWjo2vyj",
+       "title": "Build Zomato: food delivery app",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=2SAUqTn3TrU&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=11",
+       "level": "Advanced"
+      },
+      {
+       "id": "4XaJDGK5",
+       "title": "Build a notification engine",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=t-4r2AsJz_Q&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=14",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/pubsub-system-design?category=interview-problems-part-2&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "Dc-BT8iC",
+       "title": "Build Spotify: music player app",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=DkLwFqbCsu8&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=18",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/music-streaming-platform-design?category=interview-problems-part-3&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "1XpeNhcx",
+       "title": "Build a payment gateway",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=36FDqIRBGRg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=23",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/digital-wallet-design?category=interview-problems-part-3&source=low-level-design"
+        }
+       ]
+      },
+      {
+       "id": "x051Ab24",
+       "title": "Build a discount coupon engine",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=jbVevoGN_pM&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=24",
+       "level": "Advanced"
+      },
+      {
+       "id": "JMzLteLe",
+       "title": "Build Zepto: 10-minute quick commerce and inventory",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=FcbsppIX0bg&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=26",
+       "level": "Advanced"
+      },
+      {
+       "id": "QssA5ld6",
+       "title": "Build Tinder: dating app",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=IcgLSo6--ok&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=27",
+       "level": "Advanced"
+      },
+      {
+       "id": "Bd1pUXlb",
+       "title": "Build Splitwise: expense splitting app",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=cWtBZUAQpcc&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=31",
+       "level": "Advanced"
+      },
+      {
+       "id": "nYm9QYMW",
+       "title": "Build Tic Tac Toe",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=BGFzYjGtRP4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=33",
+       "level": "Intermediate"
+      },
+      {
+       "id": "EFrOhlIn",
+       "title": "Build Snake and Ladder",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=1NJB54UB8nE&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=34",
+       "level": "Intermediate"
+      },
+      {
+       "id": "9rDuIIH7",
+       "title": "Build Chess",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=eULHvaMZUks&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&index=37",
+       "level": "Advanced"
+      },
+      {
+       "id": "fUx8EV09",
+       "title": "Design a parking lot in 45 minutes: list the entities, their relationships and the pricing strategy.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      },
+      {
+       "id": "V1cUyxVo",
+       "title": "Design Splitwise: how do you model expenses, splits and simplify the debts between users?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "qR1h3NA8",
+       "title": "In a machine-coding round, how do you split the time between requirements, class design, code and tests?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "WcyJLZCd",
+       "title": "Parking Lot",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=MtjZf7291zc",
+       "members": true
+      },
+      {
+       "id": "RY1X9naH",
+       "title": "Tic Tac Toe",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=x8N3fINNdTE",
+       "members": true
+      },
+      {
+       "id": "SwyxI3dy",
+       "title": "Elevator System",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=9ORcPv_Tbz8",
+       "members": true
+      },
+      {
+       "id": "XUVAsreY",
+       "title": "Car Rental System",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=J4GO6hmR6TA",
+       "members": true
+      },
+      {
+       "id": "m8Ck94vi",
+       "title": "Snake and Ladder",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=88bcV-XV0wo",
+       "members": true
+      },
+      {
+       "id": "sKtsd5oI",
+       "title": "BookMyShow",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=wCyzvDn3Pp8",
+       "members": true
+      },
+      {
+       "id": "X8Ck2o25",
+       "title": "ATM",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=JH7gcXeR3ds",
+       "members": true
+      },
+      {
+       "id": "4A0sfhYh",
+       "title": "Chess Game mock interview",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=kk6QkWxz5jM"
+      },
+      {
+       "id": "t9EAR8G3",
+       "title": "Splitwise",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=I4xf4STXgmU",
+       "members": true
+      },
+      {
+       "id": "_RyTPSrG",
+       "title": "Splitwise debt simplification algorithm",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=6UeDb7ORVPI"
+      },
+      {
+       "id": "ADubeZUf",
+       "title": "Cricbuzz",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=P0TJIONZi8E",
+       "members": true
+      },
+      {
+       "id": "GzrNusBu",
+       "title": "Inventory Management System",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=DDKdMTFNvxc",
+       "members": true
+      },
+      {
+       "id": "obnlB2e3",
+       "title": "Apply coupons on shopping cart",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=EfQesfKZ3Jw",
+       "members": true
+      },
+      {
+       "id": "jm1O2_kq",
+       "title": "Payment Gateway",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=Qcr3FhS2vDQ",
+       "members": true
+      },
+      {
+       "id": "NZOD2tCd",
+       "title": "Design Parking Lot",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/parking-lot-lld-part-1",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/parking-lot-lld-part-1"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/parking-lot-lld-part-2"
+        }
+       ]
+      },
+      {
+       "id": "BoKPxqzQ",
+       "title": "Design Logging Framework",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/designing-logging-framework-part-1",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/designing-logging-framework-part-1"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/designing-logging-framework-part-2"
+        }
+       ]
+      },
+      {
+       "id": "PBKKnNV4",
+       "title": "Design Traffic Signal System",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/traffic-signal-system-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/traffic-signal-system-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/traffic-signal-system-code"
+        }
+       ]
+      },
+      {
+       "id": "1OVuoIt0",
+       "title": "Design Vending Machine",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/vending-machine-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/vending-machine-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/vending-machine-code"
+        }
+       ]
+      },
+      {
+       "id": "ka3vVVc-",
+       "title": "Design Task Management System",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/task-management-system-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/task-management-system-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/task-management-system-code"
+        }
+       ]
+      },
+      {
+       "id": "5S_Y4keE",
+       "title": "Design Pub-Sub System",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/pubsub-system-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/pubsub-system-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/pubsub-system-code"
+        }
+       ]
+      },
+      {
+       "id": "fg4RmllJ",
+       "title": "Design ATM Machine",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/atm-machine-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/atm-machine-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/atm-machine-code"
+        }
+       ]
+      },
+      {
+       "id": "d903y1bX",
+       "title": "Design Hotel Management System",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/hotel-management-system-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/hotel-management-system-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/hotel-management-system-code"
+        }
+       ]
+      },
+      {
+       "id": "NGsYNmPa",
+       "title": "Design Elevator System",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/elevator-system-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/elevator-system-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/elevator-system-code"
+        }
+       ]
+      },
+      {
+       "id": "TZkhsQw8",
+       "title": "Design Digital Wallet",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/digital-wallet-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/digital-wallet-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/digital-wallet-code"
+        }
+       ]
+      },
+      {
+       "id": "iE2LN98h",
+       "title": "Design Ride Booking App",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/ride-booking-app-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/ride-booking-app-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/ride-booking-app-code"
+        }
+       ]
+      },
+      {
+       "id": "VsBL-G7r",
+       "title": "Design Music Streaming Platform",
+       "kind": "practice",
+       "tier": "core",
+       "url": "https://takeuforward.org/learning/design/music-streaming-platform-design",
+       "level": "Advanced",
+       "links": [
+        {
+         "label": "TUF practice",
+         "url": "https://takeuforward.org/learning/design/music-streaming-platform-design"
+        },
+        {
+         "label": "TUF notes",
+         "url": "https://takeuforward.org/learning/design/music-streaming-platform-code"
+        }
+       ]
+      },
+      {
+       "id": "YFNaLndD",
+       "title": "Design Parking System",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/design-parking-system/",
+       "level": "Beginner"
+      },
+      {
+       "id": "Z6NkxfuU",
+       "title": "Design HashMap",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/design-hashmap/",
+       "level": "Beginner"
+      },
+      {
+       "id": "pqzLQJSS",
+       "title": "Snakes and Ladders",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/snakes-and-ladders/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "VApH_JGE",
+       "title": "Design Underground System",
+       "kind": "practice",
+       "tier": "deep",
+       "url": "https://leetcode.com/problems/design-underground-system/",
+       "level": "Intermediate"
+      },
+      {
+       "id": "K3Na22q7",
+       "title": "Design Tic-Tac-Toe so checking for a winner is O(1) per move.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "Sv2L8c3r",
+       "title": "Design BookMyShow seat booking so two users can never book the same seat.",
+       "kind": "question",
+       "tier": "core",
+       "level": "Advanced"
+      },
+      {
+       "id": "uLBlERj-",
+       "title": "Design a parking lot system: classes, relationships and key methods.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    },
+    {
+     "id": "l-best",
+     "title": "Best practices",
+     "blurb": "Dependency injection, error handling and MVC.",
+     "items": [
+      {
+       "id": "TAPa4CIO",
+       "title": "MVC and HashMap internals",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=AsAymWn7D40"
+      },
+      {
+       "id": "D2GgdsZ5",
+       "title": "MVC Design Pattern",
+       "kind": "video",
+       "tier": "core",
+       "url": "https://www.youtube.com/watch?v=lJBbvb7p__o",
+       "members": true
+      },
+      {
+       "id": "Oxeq_Sq7",
+       "title": "What is MVC, and why separate the three parts?",
+       "kind": "question",
+       "tier": "core",
+       "level": "Intermediate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build projects",
+   "optional": true,
+   "blurb": "Optional, hands-on builds that turn the concepts into working systems. Not part of the core progress.",
+   "modules": [
+    {
+     "id": "p-build",
+     "title": "Build projects",
+     "blurb": "Real-time apps, SaaS and AI products, infrastructure, and roadmap.sh projects.",
+     "items": [
+      {
+       "id": "_6ADVAM0",
+       "title": "Build: Caching Proxy",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/caching-server",
+       "level": "Intermediate"
+      },
+      {
+       "id": "R2Cou1h_",
+       "title": "Build: URL Shortening Service",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/url-shortening-service",
+       "level": "Intermediate"
+      },
+      {
+       "id": "s2nNZboc",
+       "title": "Build: Real-time Leaderboard System",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/realtime-leaderboard-system",
+       "level": "Advanced"
+      },
+      {
+       "id": "dO81IDIh",
+       "title": "Build: Static Site Server",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/static-site-server",
+       "level": "Beginner"
+      },
+      {
+       "id": "6724IOv4",
+       "title": "Code a simple Full Stack app with me (beginner friendly)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Beginner"
+      },
+      {
+       "id": "WRoo6XxP",
+       "title": "Code a simple real-time quiz application (beginner friendly)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Beginner"
+      },
+      {
+       "id": "DdW_PVgH",
+       "title": "I coded Chess.com clone in 4 hours (beginner friendly)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Beginner"
+      },
+      {
+       "id": "e0EfDS2D",
+       "title": "I coded Codeforces.com in under 4 hours",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Beginner"
+      },
+      {
+       "id": "fZT_U_qF",
+       "title": "How does a frontend talk to a backend, and what is CORS?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Beginner"
+      },
+      {
+       "id": "ysD0YKds",
+       "title": "How would you keep a live quiz in sync for many players?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "s3-tpNe5",
+       "title": "Build: Personal Blog",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/personal-blog",
+       "level": "Beginner"
+      },
+      {
+       "id": "i82m4oeP",
+       "title": "Build: Quiz App",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/quiz-app",
+       "level": "Intermediate"
+      },
+      {
+       "id": "R3JwfQ0-",
+       "title": "Friday night: build and deploy a multiplayer chess platform",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "gcD_SKrL",
+       "title": "Coding Dream11 in 3 hours",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "95pJVepM",
+       "title": "I built a Metaverse game in 8 hours (MERN, WebSockets)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "_lmdr9V_",
+       "title": "Build and deploy a Google Meet / Omegle clone (WebRTC)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "UeU5ha4e",
+       "title": "How do you validate chess moves so a client cannot cheat?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "vVILnL7t",
+       "title": "How do you scale WebSocket servers behind a load balancer?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "Ze0rL7a2",
+       "title": "How would you build a live fantasy-sports scoreboard for millions of users?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "DdS5y_nV",
+       "title": "Build: Broadcast Server",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/broadcast-server",
+       "level": "Intermediate"
+      },
+      {
+       "id": "BeW9rhZH",
+       "title": "Coding a SaaS platform in 6 hours (Next.js, Tailwind, Prisma, Postgres)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "rqKa2jS0",
+       "title": "I made a website that makes websites",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "wEZTNLv_",
+       "title": "I built an AI photo-generating project in 8 hours",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "RjnnHMyT",
+       "title": "I built Perplexity from scratch",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "mGt5S3EQ",
+       "title": "Building an AI interviewer from scratch in 3 hours",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "OrJJ-z-c",
+       "title": "I recreated Higgsfield from scratch in 2 hours",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Intermediate"
+      },
+      {
+       "id": "gKr2zK8N",
+       "title": "How do you design multi-tenant data so one customer never sees another's?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "oBJdhz1P",
+       "title": "How do you run long AI generation jobs without blocking the request?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "bsF2N4rO",
+       "title": "How would you bill users by usage?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Intermediate"
+      },
+      {
+       "id": "V-Lk1aAo",
+       "title": "Build: Image Processing Service",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/image-processing-service",
+       "level": "Advanced"
+      },
+      {
+       "id": "Umm6kJ9y",
+       "title": "Build: E-Commerce API",
+       "kind": "project",
+       "tier": "deep",
+       "url": "https://roadmap.sh/projects/ecommerce-api",
+       "level": "Advanced"
+      },
+      {
+       "id": "EwYCYZWh",
+       "title": "Code along: I built Vercel in 4 hours (system design, AWS, Redis, S3)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "wrJnaqqe",
+       "title": "Code with me: Repl.it beginner to advance (Kubernetes, Docker, Node.js)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Beginner"
+      },
+      {
+       "id": "JADkcuUe",
+       "title": "Live code and deploy a Leetcode clone (end to end)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "7bVjsfPy",
+       "title": "I coded Zerodha's trading algorithm in 1 hour",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "XxXaOSmS",
+       "title": "I coded WazirX in 6 hours: a centralised exchange",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "c3_HLoVz",
+       "title": "Code a trading/market making bot with me (backend heavy)",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "sLwrMZqZ",
+       "title": "Creating a trading bot in 5 hours like N8N",
+       "kind": "video",
+       "tier": "deep",
+       "url": "https://www.youtube.com/playlist?list=PLVKLWop9wWA8rdaNPIsG6r4a6QZClCH-M",
+       "level": "Advanced"
+      },
+      {
+       "id": "OKkGlXdg",
+       "title": "Design a Vercel-like deploy system: build, store artifacts, serve by subdomain.",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "vTEuYwWd",
+       "title": "How would you isolate untrusted user code in an online IDE?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      },
+      {
+       "id": "f8hAOF5u",
+       "title": "How do Kubernetes pods, deployments and services fit together?",
+       "kind": "question",
+       "tier": "deep",
+       "level": "Advanced"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

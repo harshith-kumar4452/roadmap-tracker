@@ -8,6 +8,7 @@ import { useTheme } from '@mui/material/styles';
 import MenuIcon from '@mui/icons-material/Menu';
 import HomeOutlined from '@mui/icons-material/HomeOutlined';
 import MapOutlined from '@mui/icons-material/MapOutlined';
+import SchoolOutlined from '@mui/icons-material/SchoolOutlined';
 import QuestionAnswerOutlined from '@mui/icons-material/QuestionAnswerOutlined';
 import CodeOutlined from '@mui/icons-material/CodeOutlined';
 import ChecklistOutlined from '@mui/icons-material/ChecklistOutlined';
@@ -32,6 +33,7 @@ const DRAWER = 248;
 export const NAV = [
   { group: 'Learn', items: [
     { to: '/', label: 'Home', icon: HomeOutlined, end: true },
+    { to: '/subjects', label: 'Subjects', icon: SchoolOutlined },
     { to: '/roadmaps', label: 'Roadmaps', icon: MapOutlined },
     { to: '/interview', label: 'Interview prep', icon: QuestionAnswerOutlined },
     { to: '/coding', label: 'Daily coding', icon: CodeOutlined },
